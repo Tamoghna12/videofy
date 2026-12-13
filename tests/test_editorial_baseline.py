@@ -129,7 +129,9 @@ class EditorialBaselineTests(unittest.TestCase):
         baseline_path = root / "editorial" / "baselines" / "viewer_baseline_2026-09-30.yaml"
         baseline = yaml.safe_load(baseline_path.read_text(encoding="utf-8"))
         strategy = yaml.safe_load((root / "editorial" / "strategy.yaml").read_text(encoding="utf-8"))
-        self.assertEqual(validate_baseline(baseline, strategy, workspace_root=root, check_assets=True), [])
+        # Rendered edit/ deliverables are gitignored on fresh CI checkouts
+        has_local_assets = (root / "edit").is_dir()
+        self.assertEqual(validate_baseline(baseline, strategy, workspace_root=root, check_assets=has_local_assets), [])
 
 
 if __name__ == "__main__":

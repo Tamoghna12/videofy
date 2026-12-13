@@ -6,10 +6,13 @@ import tempfile
 import unittest
 from pathlib import Path
 
+import pytest
+
 import render_template
 from video_templates.mcp_bridge import validate_deliverable
 
 
+@pytest.mark.render
 @unittest.skipUnless(os.environ.get("VIDEOFY_RUN_RENDER_TESTS") == "1", "render smoke tests are opt-in")
 class SyntheticRenderSmokeTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "FFmpeg is required")

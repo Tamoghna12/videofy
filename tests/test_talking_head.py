@@ -3,9 +3,11 @@
 from __future__ import annotations
 
 import json
+import shutil
 import subprocess
 from pathlib import Path
 
+import pytest
 from PIL import Image
 
 from video_templates.app.cli import main as cli_main
@@ -182,11 +184,13 @@ def test_hyperframes_config_export_and_discovery(tmp_path: Path):
     assert discovered[0]["is_still"] is True
 
 
-def test_propose_edit_plan_validates_under_recipe_v2(tmp_path: Path):
+def test_propose_edit_plan_validates_under_recipe_v2(tmp_path: Path, monkeypatch):
     topic_dir = tmp_path / "ai_hooks_topic"
     topic_dir.mkdir()
-    _make_synthetic_aroll(topic_dir / "aroll_main.mp4", duration=5.0)
+    (topic_dir / "aroll_main.mp4").write_bytes(b"0" * 1024)
     _make_png(topic_dir / "slide_01.png", (640, 480), (40, 80, 140, 255))
+    monkeypatch.setattr("video_templates.core.talking_head.probe_clip_duration", lambda _p: 5.0)
+    monkeypatch.setattr("video_templates.core.talking_head.has_audio_stream", lambda _p: True)
 
     mock_transcript = {
         "duration": 5.0,
@@ -219,20 +223,27 @@ def test_propose_edit_plan_validates_under_recipe_v2(tmp_path: Path):
     assert report.valid, f"Validation errors: {report.errors}"
 
 
-def test_talking_head_reel_preview_render_and_cli_talk_plan(tmp_path: Path):
-    topic_dir = tmp_path / "demo_topic"
-    topic_dir.mkdir()
-    _make_synthetic_aroll(topic_dir / "aroll.mp4", duration=4.5)
-    _make_png(topic_dir / "slide_01.png", (640, 480), (30, 120, 180, 255))
-    hf_dir = topic_dir / "hyperframes_overlays"
-    _make_png(hf_dir / "hook_card.png", (540, 180), (240, 180, 40, 220))
+def test_single_file_talk_plan_broll_safety_and_cli(tmp_path: Path, monkeypatch):
+    # Pure-Python CI-safe test (no FFmpeg required)
+    mixed_dir = tmp_path / "mixed_drive"
+    mixed_dir.mkdir()
+    aroll = mixed_dir / "my_clip.mp4"
+    aroll.write_bytes(b"0" * 1024)
+    _make_png(mixed_dir / "unrelated_photo_1.png", (400, 300), (100, 100, 100, 255))
+    _make_png(mixed_dir / "unrelated_photo_2.png", (400, 300), (120, 120, 120, 255))
+    monkeypatch.setattr("video_templates.core.talking_head.probe_clip_duration", lambda _p: 12.0)
+    monkeypatch.setattr("video_templates.core.talking_head.has_audio_stream", lambda _p: True)
 
-    # 1. Verify CLI `talk-plan` subcommand works cleanly offline
+    plan = propose_talking_head_edit_plan(aroll, use_whisper=False)
+    assert plan["grade"] == "talking_head_studio"
+    assert plan["hyperframes"]["auto_render"] is True
+    assert plan["b_roll_inserts"] == []
+
     plan_yaml = tmp_path / "demo_plan.yaml"
     rc = cli_main(
         [
             "talk-plan",
-            str(topic_dir),
+            str(mixed_dir),
             "-o",
             str(plan_yaml),
             "--title",
@@ -249,7 +260,18 @@ def test_talking_head_reel_preview_render_and_cli_talk_plan(tmp_path: Path):
     assert loaded_plan["hyperframes"]["auto_render"] is True
     assert (tmp_path / "demo_talking_head_hyperframes" / "hyperframes_cues.json").is_file()
 
-    # 2. Render synthetic preview via talking_head_reel preset
+
+@pytest.mark.render
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="FFmpeg required for render tests")
+def test_talking_head_reel_preview_render(tmp_path: Path):
+    topic_dir = tmp_path / "demo_topic"
+    topic_dir.mkdir()
+    _make_synthetic_aroll(topic_dir / "aroll.mp4", duration=4.5)
+    _make_png(topic_dir / "slide_01.png", (640, 480), (30, 120, 180, 255))
+    hf_dir = topic_dir / "hyperframes_overlays"
+    _make_png(hf_dir / "hook_card.png", (540, 180), (240, 180, 40, 220))
+
+    # Render synthetic preview via talking_head_reel preset
     out_mp4 = tmp_path / "demo_out.preview.mp4"
     cache_dir = tmp_path / ".cache"
     render_fn = PRESETS["talking_head_reel"]
@@ -312,7 +334,9 @@ def test_talking_head_reel_preview_render_and_cli_talk_plan(tmp_path: Path):
     assert res2["segment_cache"]["misses"] == 0
 
 
-def test_new_motion_graphic_templates_and_single_file_safety(tmp_path: Path):
+@pytest.mark.render
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="FFmpeg required for motion-graphics MOV encode")
+def test_new_motion_graphic_templates_render_movs(tmp_path: Path):
     for expected_kind in ("checklist", "comparison", "stat_counter", "notification_stack", "overload_meter"):
         assert expected_kind in AVAILABLE_MOTION_GRAPHIC_KINDS
 
@@ -355,16 +379,4 @@ def test_new_motion_graphic_templates_and_single_file_safety(tmp_path: Path):
         mov = overlays_dir / f"{cid}.mov"
         assert mov.is_file() and mov.stat().st_size > 2_000
     assert (overlays_dir / "hyperframes_manifest.json").is_file()
-
-    # Single-file talk-plan should NOT pull unrelated photos from a mixed directory
-    mixed_dir = tmp_path / "mixed_drive"
-    mixed_dir.mkdir()
-    aroll = _make_synthetic_aroll(mixed_dir / "my_clip.mp4", duration=12.0)
-    _make_png(mixed_dir / "unrelated_photo_1.png", (400, 300), (100, 100, 100, 255))
-    _make_png(mixed_dir / "unrelated_photo_2.png", (400, 300), (120, 120, 120, 255))
-
-    plan = propose_talking_head_edit_plan(aroll, use_whisper=False)
-    assert plan["grade"] == "talking_head_studio"
-    assert plan["hyperframes"]["auto_render"] is True
-    assert plan["b_roll_inserts"] == []
 

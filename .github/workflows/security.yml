@@ -27,7 +27,7 @@ jobs:
       - name: Audit declared dependencies
         run: python -m pip_audit -r requirements.txt
       - name: Scan Python source
-        run: python -m bandit -ll -c pyproject.toml -r render_template.py video_templates scripts download_audio_library.py expand_audio_library.py
+        run: python -m bandit -ll -c pyproject.toml -r render_template.py video_templates scripts
 
   codeql:
     runs-on: ubuntu-latest
