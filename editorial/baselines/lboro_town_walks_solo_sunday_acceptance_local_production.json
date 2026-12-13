@@ -1,0 +1,60 @@
+{
+  "measured_at_utc": "2026-10-04T17:06:10.019741+00:00",
+  "phase": 3,
+  "gate": "passed",
+  "checks": {
+    "project_saved_clean": true,
+    "segment_count": true,
+    "audio_tracks": true,
+    "subtitle_track": true,
+    "subtitle_cues": true,
+    "contact_sheet": true,
+    "qsv_offered": true,
+    "export_created": true,
+    "export_duration": true,
+    "export_video": true,
+    "export_audio": true,
+    "export_qsv": true,
+    "deliverable_validation": true
+  },
+  "project": {
+    "path": "D:\\vlogging_automation\\phase3\\drift-workspaces\\lboro_town_walks_solo_sunday_acceptance.drift",
+    "counts": {
+      "video_tracks": 1,
+      "audio_tracks": 3,
+      "subtitle_tracks": 1,
+      "video_clips": 8,
+      "subtitle_cues": 8
+    },
+    "revision": 0
+  },
+  "contact_sheet": "D:\\vlogging_automation\\phase3\\drift-workspaces\\lboro_town_walks_solo_sunday_acceptance_contact.jpg",
+  "export": {
+    "path": "D:\\vlogging_automation\\phase3\\drift-workspaces\\lboro_town_walks_solo_sunday_acceptance_export.mp4",
+    "duration_seconds": 41.583,
+    "width": 1080,
+    "height": 1920,
+    "fps": "23952/997",
+    "video_codec": "h264",
+    "video_encoder": null,
+    "audio_codec": "aac"
+  },
+  "export_request": {
+    "video_encoder": "h264_qsv",
+    "drift_offered_encoder": true,
+    "container_encoder_tag": null
+  },
+  "export_status": {
+    "busy": false,
+    "message": "Export complete",
+    "ok": true,
+    "progress": 1
+  },
+  "deliverable_validation": {
+    "valid": true,
+    "duration": 41.583,
+    "resolution": "1080x1920",
+    "fps": 24.0,
+    "size_mb": 51.03
+  }
+}

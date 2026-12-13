@@ -1,0 +1,46 @@
+recipe_version: 2
+name: "Photo Story — Beat-Synced 9:16 Photo Reel"
+description: "Reusable beat-synced photo-dump vertical reel with Ken Burns motion and mechanical shutter cues."
+preset: "photo_trendy_reel"
+aspect: "9:16"
+beat_sync: true
+black_bars: false
+
+editorial:
+  audience:
+    primary: "Photography and visual diary enthusiasts"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "A crisp, beat-synced visual highlights roll of favorite frames from the trip."
+  hook:
+    primary: "Ten frames that sum up an unforgettable weekend on the coast."
+    alternatives:
+      - "A quick roll of frames worth saving from this trip."
+      - "Light, texture, and motion captured in one short weekend roll."
+  payoff: "Every frame holds a texture you almost miss in real time."
+  viewer_value:
+    type: "travel_recommendation"
+    takeaway: "Walk side streets right after rain for the cleanest reflections and color."
+  target_duration_seconds: 22
+
+footage_dir: "raw_footage/my_trip/photos"
+output_file: "edit/reels_9x16/my_trip_photo_reel.mp4"
+qc_file: "edit/verify/qc_sheet_my_trip_photo_reel.png"
+
+grade: "maritime_film"
+lut: null
+music: "memory_reboot.mp3"
+sfx: "camera_shutter_snap.mp3"
+music_rights:
+  asset: "memory_reboot.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md"
+
+photo_duration: 1.3
+max_duration: 24.0
+title: "MOMENTS IN FOCUS"
+subtitle: "PHOTO ROLL"
+outro_title: "FRAME BY FRAME"
+outro_subtitle: "Save for inspiration"
+handle: ""

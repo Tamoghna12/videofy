@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-08",
+  "generated_at": "2026-11-13",
   "sfx": [
     {
       "id": "whoosh_fast",
@@ -7,10 +7,10 @@
       "category": "transitions",
       "filename": "sfx/transitions/whoosh_fast.mp3",
       "mood": "fast, impact, punchy",
-      "duration": 0.55,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 0.49,
+      "license": "CC0 1.0",
+      "author": "qubodup",
+      "source": "https://freesound.org/people/qubodup/sounds/60026"
     },
     {
       "id": "whoosh_cinematic_deep",
@@ -18,10 +18,10 @@
       "category": "transitions",
       "filename": "sfx/transitions/whoosh_cinematic_deep.mp3",
       "mood": "heavy, cinematic, atmospheric",
-      "duration": 1.3,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 1.23,
+      "license": "CC0 1.0",
+      "author": "Sheyvan",
+      "source": "https://freesound.org/people/Sheyvan/sounds/569414"
     },
     {
       "id": "whip_pan_swish",
@@ -29,10 +29,10 @@
       "category": "transitions",
       "filename": "sfx/transitions/whip_pan_swish.mp3",
       "mood": "speed, whip, quick",
-      "duration": 0.35,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 0.42,
+      "license": "CC0 1.0",
+      "author": "qubodup",
+      "source": "https://freesound.org/people/qubodup/sounds/60002"
     },
     {
       "id": "sub_bass_drop_boom",
@@ -40,10 +40,10 @@
       "category": "transitions",
       "filename": "sfx/transitions/sub_bass_drop_boom.mp3",
       "mood": "sub, bass, impact, drop",
-      "duration": 2.2,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 2.44,
+      "license": "CC0 1.0",
+      "author": "uzerx",
+      "source": "https://freesound.org/people/uzerx/sounds/59540"
     },
     {
       "id": "cinematic_riser_tension",
@@ -51,10 +51,10 @@
       "category": "transitions",
       "filename": "sfx/transitions/cinematic_riser_tension.mp3",
       "mood": "rising, tension, trailer, buildup",
-      "duration": 3.5,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 5.8,
+      "license": "CC0 1.0",
+      "author": "Stereo Surgeon",
+      "source": "https://freesound.org/people/Stereo%20Surgeon/sounds/261415"
     },
     {
       "id": "digital_glitch_stutter",
@@ -73,10 +73,10 @@
       "category": "foley_ui",
       "filename": "sfx/foley_ui/camera_shutter_snap.mp3",
       "mood": "click, snapshot, camera, photo",
-      "duration": 0.35,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 0.3,
+      "license": "CC0 1.0",
+      "author": "roachpowder",
+      "source": "https://freesound.org/people/roachpowder/sounds/170229"
     },
     {
       "id": "camera_shutter_burst",
@@ -84,10 +84,10 @@
       "category": "foley_ui",
       "filename": "sfx/foley_ui/camera_shutter_burst.mp3",
       "mood": "burst, action, rapid, camera",
-      "duration": 0.85,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 1.43,
+      "license": "CC0 1.0",
+      "author": "TSP-Talk",
+      "source": "https://freesound.org/people/TSP-Talk/sounds/720702"
     },
     {
       "id": "vintage_vinyl_crackle",
@@ -95,10 +95,10 @@
       "category": "foley_ui",
       "filename": "sfx/foley_ui/vintage_vinyl_crackle.mp3",
       "mood": "retro, vinyl, crackle, lofi, warm",
-      "duration": 15.0,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 18.0,
+      "license": "CC0 1.0",
+      "author": "beautifuldaymonster1968",
+      "source": "https://freesound.org/people/beautifuldaymonster1968/sounds/434822"
     },
     {
       "id": "pop_bubble_ui",
@@ -106,10 +106,10 @@
       "category": "foley_ui",
       "filename": "sfx/foley_ui/pop_bubble_ui.mp3",
       "mood": "pop, bubbly, clean, minimal",
-      "duration": 0.18,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 0.31,
+      "license": "CC0 1.0",
+      "author": "el_boss",
+      "source": "https://freesound.org/people/el_boss/sounds/669918"
     },
     {
       "id": "minimal_bell_chime",
@@ -117,10 +117,10 @@
       "category": "foley_ui",
       "filename": "sfx/foley_ui/minimal_bell_chime.mp3",
       "mood": "chime, alert, bell, elegant",
-      "duration": 1.5,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 0.93,
+      "license": "CC0 1.0",
+      "author": "FirediesProductions",
+      "source": "https://freesound.org/people/FirediesProductions/sounds/556139"
     },
     {
       "id": "paper_slide_flip",
@@ -128,10 +128,10 @@
       "category": "foley_ui",
       "filename": "sfx/foley_ui/paper_slide_flip.mp3",
       "mood": "paper, texture, card, rustle",
-      "duration": 0.4,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 0.7,
+      "license": "CC0 1.0",
+      "author": "MATRIXXX_",
+      "source": "https://freesound.org/people/MATRIXXX_/sounds/397549"
     },
     {
       "id": "cozy_campfire_crackle",
@@ -139,10 +139,10 @@
       "category": "foley_ui",
       "filename": "sfx/foley_ui/cozy_campfire_crackle.mp3",
       "mood": "warm, fire, cozy, evening",
-      "duration": 25.0,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy Open Audio Engine",
-      "source": "Procedural DSP Synthesis"
+      "duration": 0.99,
+      "license": "CC0 1.0",
+      "author": "Speaker: Wodencafe Recorder: Wodencafe",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=144115285"
     },
     {
       "id": "ocean_waves_crashing",
@@ -357,114 +357,64 @@
       "author": "Johann Sebastian Bach"
     },
     {
-      "id": "beethoven_symphony_no5_allegro",
-      "name": "Beethoven - Symphony No. 5: I. Allegro con brio",
-      "category": "classical_heritage",
-      "filename": "bg_music/classical_heritage/beethoven_symphony_no5_allegro.mp3",
-      "mood": "dramatic, iconic, high tension, majestic orchestral",
-      "bpm": 108,
-      "license": "EFF Open Audio License / Musopen Public Domain",
-      "author": "Fulda Symphonic Orchestra / Simon Schindler"
+      "id": "bali_angklung_traditional",
+      "name": "Balinese Bamboo Angklung",
+      "category": "tropical_island",
+      "filename": "bg_music/tropical_island/bali_angklung_traditional.mp3",
+      "mood": "bali, bamboo, traditional, organic",
+      "bpm": 83,
+      "license": "CC-BY 4.0",
+      "author": "RTB45 (Freesound)"
     },
     {
-      "id": "beethoven_symphony_no9_ode_to_joy",
-      "name": "Beethoven - Symphony No. 9: IV. Presto (Ode to Joy)",
-      "category": "classical_heritage",
-      "filename": "bg_music/classical_heritage/beethoven_symphony_no9_ode_to_joy.mp3",
-      "mood": "triumphant, majestic, hopeful, peak emotional crescendo",
-      "bpm": 120,
-      "license": "Musopen Public Domain",
-      "author": "Musopen Symphony Orchestra"
+      "id": "tropical_guitar_keys",
+      "name": "Tropical Guitar & Keys",
+      "category": "tropical_island",
+      "filename": "bg_music/tropical_island/tropical_guitar_keys.mp3",
+      "mood": "warm, acoustic, coastal, roadtrip",
+      "bpm": 65,
+      "license": "CC0 1.0",
+      "author": "tyballer92 (Freesound)"
     },
     {
-      "id": "beethoven_symphony_no6_pastoral",
-      "name": "Beethoven - Symphony No. 6 'Pastoral': I. Allegro",
-      "category": "classical_heritage",
-      "filename": "bg_music/classical_heritage/beethoven_symphony_no6_pastoral.mp3",
-      "mood": "peaceful, countryside, joyful arrival, serene strings",
+      "id": "island_ukulele_breeze",
+      "name": "Island Ukulele Breeze",
+      "category": "tropical_island",
+      "filename": "bg_music/tropical_island/island_ukulele_breeze.mp3",
+      "mood": "sunny, ukulele, relaxed, island",
+      "bpm": 81,
+      "license": "CC0 1.0",
+      "author": "Astounded (Freesound)"
+    },
+    {
+      "id": "island_ukulele_warm",
+      "name": "Island Ukulele Warm",
+      "category": "tropical_island",
+      "filename": "bg_music/tropical_island/island_ukulele_warm.mp3",
+      "mood": "warm, ukulele, uplifting, scenic",
+      "bpm": 74,
+      "license": "CC0 1.0",
+      "author": "reasanka (Freesound)"
+    },
+    {
+      "id": "sunset_lofi_guitar",
+      "name": "Sunset Lofi Guitar",
+      "category": "lofi_chill",
+      "filename": "bg_music/lofi_chill/sunset_lofi_guitar.mp3",
+      "mood": "lofi, golden hour, acoustic, reflective",
+      "bpm": 65,
+      "license": "CC0 1.0",
+      "author": "holizna (Freesound)"
+    },
+    {
+      "id": "sunset_lofi_chill_melody",
+      "name": "Sunset Lofi Chill Melody",
+      "category": "lofi_chill",
+      "filename": "bg_music/lofi_chill/sunset_lofi_chill_melody.mp3",
+      "mood": "chillhop, twilight, evening, rhythm",
       "bpm": 96,
-      "license": "Musopen Public Domain",
-      "author": "Musopen Symphony Orchestra"
-    },
-    {
-      "id": "mozart_symphony_no40_molto_allegro",
-      "name": "Mozart - Symphony No. 40 in G minor: I. Molto allegro",
-      "category": "classical_heritage",
-      "filename": "bg_music/classical_heritage/mozart_symphony_no40_molto_allegro.mp3",
-      "mood": "urgent, dramatic minor-key, driving classical pulse",
-      "bpm": 134,
-      "license": "EFF Open Audio License / Musopen Public Domain",
-      "author": "Fulda Symphonic Orchestra / Simon Schindler"
-    },
-    {
-      "id": "mozart_symphony_no25_allegro_con_brio",
-      "name": "Mozart - Symphony No. 25 in G minor: I. Allegro con brio",
-      "category": "classical_heritage",
-      "filename": "bg_music/classical_heritage/mozart_symphony_no25_allegro_con_brio.mp3",
-      "mood": "storm and stress, syncopated, dark cinematic energy, Amadeus",
-      "bpm": 140,
-      "license": "Musopen Public Domain",
-      "author": "European Archive / Musopen"
-    },
-    {
-      "id": "mozart_eine_kleine_nachtmusik_allegro",
-      "name": "Mozart - Eine kleine Nachtmusik: I. Allegro",
-      "category": "classical_heritage",
-      "filename": "bg_music/classical_heritage/mozart_eine_kleine_nachtmusik_allegro.mp3",
-      "mood": "sparkling, elegant, upbeat classical strings, regal",
-      "bpm": 136,
-      "license": "Musopen Public Domain",
-      "author": "Musopen String Ensemble"
-    },
-    {
-      "id": "mozart_marriage_of_figaro_overture",
-      "name": "Mozart - The Marriage of Figaro: Overture",
-      "category": "classical_heritage",
-      "filename": "bg_music/classical_heritage/mozart_marriage_of_figaro_overture.mp3",
-      "mood": "high-speed, effervescent, breathless excitement, comedic brilliance",
-      "bpm": 144,
-      "license": "Musopen Public Domain",
-      "author": "Musopen Symphony Orchestra"
-    },
-    {
-      "id": "phonk_drift_tokyo_rush",
-      "name": "Phonk Drift Tokyo Rush",
-      "category": "high_speed_beats",
-      "filename": "bg_music/high_speed_beats/phonk_drift_tokyo_rush.mp3",
-      "mood": "aggressive, drift, phonk, 808 cowbell, viral fast",
-      "bpm": 150,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy DSP Engine"
-    },
-    {
-      "id": "cyberpunk_high_speed_overdrive",
-      "name": "Cyberpunk High-Speed Overdrive",
-      "category": "high_speed_beats",
-      "filename": "bg_music/high_speed_beats/cyberpunk_high_speed_overdrive.mp3",
-      "mood": "driving, cyber, fast electro, synthwave, action",
-      "bpm": 140,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy DSP Engine"
-    },
-    {
-      "id": "dnb_drum_and_bass_velocity",
-      "name": "Drum & Bass Velocity 174",
-      "category": "high_speed_beats",
-      "filename": "bg_music/high_speed_beats/dnb_drum_and_bass_velocity.mp3",
-      "mood": "ultra-fast, drum and bass, 174 bpm, breakbeat, sports",
-      "bpm": 174,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy DSP Engine"
-    },
-    {
-      "id": "hardstyle_fast_drop_adrenaline",
-      "name": "Hardstyle Fast Drop Adrenaline",
-      "category": "high_speed_beats",
-      "filename": "bg_music/high_speed_beats/hardstyle_fast_drop_adrenaline.mp3",
-      "mood": "adrenaline, 160 bpm, edm, reverse bass, high beats",
-      "bpm": 160,
-      "license": "CC0 1.0 Universal (Public Domain)",
-      "author": "Videofy DSP Engine"
+      "license": "CC0 1.0",
+      "author": "holizna (Freesound)"
     }
   ]
 }

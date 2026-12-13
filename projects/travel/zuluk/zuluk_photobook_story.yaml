@@ -1,0 +1,195 @@
+recipe_version: 2
+name: "Zuluk & East Sikkim — Family Travel Photo Book"
+description: "A photo book style travel film from Aritar and Lampokhari Lake up through winter frost and the Old Silk Route to snow-covered Thambi Viewpoint."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: false
+overlay_style: "diary"
+
+editorial:
+  audience:
+    primary: "Travelers, families, and mountain lovers experiencing the quiet magic of East Sikkim and the Old Silk Route"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience a family winter journey from the emerald waters of Aritar to the snowy heights of Zuluk and Thambi Viewpoint."
+  hook:
+    primary: "In early February, we took my parents up into East Sikkim along the Old Silk Route."
+    alternatives:
+      - "Heading into the high-altitude silence of the Himalayas with my parents."
+      - "A winter family journey from the pine lakes of Aritar to the snow-covered heights of Zuluk."
+  payoff: "Seeing my parents smiling together in the freezing mountain air... that is a memory we will hold forever."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "The greatest journeys aren't about reaching the end of the road; they're about the people standing beside you when you get there."
+  target_duration_seconds: 92
+
+footage_dir: "F:/Mobile photos/zuluk"
+output_file: "F:/Mobile photos/zuluk/output/zuluk_photobook_master.mp4"
+qc_file: "F:/Mobile photos/zuluk/output/qc_sheet_zuluk_photobook.png"
+
+grade: "himalayan_cinema"
+lut: null
+
+voice_sample: "conversational"
+voiceover_speed: 0.92
+
+music: "solas_jamie_duffy.mp3"
+music_volume: 0.50
+music_duck_ratio: 0.55
+sfx: "forest_birds_wind.mp3"
+sfx_volume: 0.35
+music_rights:
+  asset: "solas_jamie_duffy.mp3"
+  license_type: "royalty_free"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#bgm-catalog"
+max_duration: 95.0
+
+title: "Zuluk"
+subtitle: "Winter Diary // 07–10 Feb 2023"
+handle: "@tamoghna.travels"
+
+shots:
+  # Act I: Departure into the Foothills
+  - file: "_MG_0158.JPG"
+    start: 0.0
+    end: 8.5
+    place: "East Sikkim Foothills"
+    date: "07 Feb 2023"
+    caption: "East Sikkim Foothills"
+    voiceover: "In early February, we took my parents up into East Sikkim along the Old Silk Route."
+
+  - file: "_MG_0218.JPG"
+    start: 0.0
+    end: 5.0
+    place: "Mountain Rapids"
+    date: "07 Feb 2023"
+    caption: "Mountain Rapids"
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "_MG_0224.JPG"
+    start: 0.0
+    end: 4.5
+    place: "Prayer Flags"
+    date: "08 Feb 2023"
+    caption: "Prayer Flags"
+    transition: "fade"
+    transition_duration: 0.6
+
+  # Act II: Sacred Lake & Pine Forests
+  - file: "_MG_0220.JPG"
+    start: 0.0
+    end: 8.0
+    place: "Lampokhari Lake"
+    date: "08 Feb 2023"
+    caption: "Lampokhari Lake"
+    voiceover: "Our first stop was Aritar, where morning mist was still drifting over Lampokhari Lake."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "_MG_0252.JPG"
+    start: 0.0
+    end: 5.0
+    place: "Emerald Waters"
+    date: "08 Feb 2023"
+    caption: "Emerald Waters"
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "_MG_0236.JPG"
+    start: 0.0
+    end: 9.0
+    place: "Aritar Pine Walk"
+    date: "08 Feb 2023"
+    caption: "Aritar Pine Walk"
+    voiceover: "We spent hours walking the quiet paths together, watching the water turn deep emerald under the pines."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "_MG_0286.JPG"
+    start: 0.0
+    end: 5.0
+    place: "Pine Trail"
+    date: "08 Feb 2023"
+    caption: "Pine Trail"
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "_MG_0306.JPG"
+    start: 0.0
+    end: 5.5
+    place: "Aritar Monastery"
+    date: "08 Feb 2023"
+    caption: "Aritar Monastery"
+    transition: "fade"
+    transition_duration: 0.6
+
+  # Act III: The Freeze & Ascent into the Clouds
+  - file: "_MG_0345.JPG"
+    start: 0.0
+    end: 9.0
+    place: "The Winter Freeze"
+    date: "10 Feb 2023"
+    caption: "The Winter Freeze"
+    voiceover: "As we climbed higher towards Zuluk, the cold set in, locking thick winter ice onto every branch."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "_MG_0377.JPG"
+    start: 0.0
+    end: 5.0
+    place: "Frozen Leaves"
+    date: "10 Feb 2023"
+    caption: "Frozen Leaves"
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "_MG_0401.JPG"
+    start: 0.0
+    end: 8.5
+    place: "Silk Route Snow Pass"
+    date: "10 Feb 2023"
+    caption: "Silk Route Snow Pass"
+    voiceover: "Past nine thousand feet, the road opened into fresh snow, winding through the silent Himalayan passes."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "_MG_0405.JPG"
+    start: 0.0
+    end: 5.0
+    place: "High Altitude Lake"
+    date: "10 Feb 2023"
+    caption: "High Altitude Lake"
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "_MG_0413.JPG"
+    start: 0.0
+    end: 5.0
+    place: "Prayer Bells in Snow"
+    date: "10 Feb 2023"
+    caption: "Prayer Bells in Snow"
+    transition: "fade"
+    transition_duration: 0.6
+
+  # Act IV: Thambi Viewpoint & The Emotional Payoff
+  - file: "_MG_0425.JPG"
+    start: 0.0
+    end: 8.5
+    place: "Thambi Viewpoint"
+    date: "10 Feb 2023"
+    caption: "Thambi Viewpoint"
+    voiceover: "At Thambi Viewpoint, standing beside the snow-covered red pagoda, looking out across the white ridges..."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "_MG_0429.JPG"
+    start: 0.0
+    end: 11.5
+    place: "Himalayan Horizon"
+    date: "10 Feb 2023"
+    caption: "Himalayan Horizon"
+    voiceover: "Seeing my parents smiling together in the freezing mountain air... that is a memory we will hold forever."
+    transition: "fade"
+    transition_duration: 0.8

@@ -1,0 +1,67 @@
+name: "Canterbury Summer Part 1: The Emerald Path"
+preset: "cinematic_landscape"
+title: "THE EMERALD PATH"
+subtitle: "PART 1: WESTGATE GARDENS // ESSAYS ALONG THE STOUR"
+outro_title: "PART 1: THE EMERALD PATH"
+outro_subtitle: "Westgate Gardens & River Stour • Canterbury 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbury_town_westgate_gardens"
+output_file: "edit/cinematic_16x9/canterbury_summer_part1_emerald_path.mp4"
+qc_file: "edit/verify/qc_sheet_summer_part1.png"
+
+grade: "summer_radiance"
+lut: null
+music: "debussy_arabesque_no1.mp3"
+sfx: "forest_birds_wind.mp3"
+black_bars: true
+max_duration: 80.0
+
+shots:
+  - file: "PXL_20260104_135755193.mp4"
+    start: 1.0
+    end: 11.0
+    caption: "RIVER STOUR EMBANKMENT // SUMMER CANOPY"
+    voiceover: "Whenever my research leaves my head spinning with questions, I step outside to let the river think for me."
+
+  - file: "PXL_20260104_135835343.mp4"
+    start: 1.0
+    end: 11.0
+    caption: "WILLOW REFLECTIONS // THE CURRENT"
+    voiceover: "Water does not force its way forward; it finds the quietest path. Perhaps academia demands the same patience."
+
+  - file: "PXL_20260104_140035285.mp4"
+    start: 0.5
+    end: 9.5
+    caption: "THE BROAD PATHWAY // WESTGATE LAWNS"
+    voiceover: "You and I are walking through Westgate Gardens, where centuries of scholars have traced these exact steps."
+
+  - file: "PXL_20260104_140140066.mp4"
+    start: 2.0
+    end: 12.0
+    caption: "SUMMER MEADOWS // DAPPLED SUNLIGHT"
+    voiceover: "There is an intellectual stillness here, where thoughts finally have the space to breathe and settle."
+
+  - file: "PXL_20260104_140250401.mp4"
+    start: 1.0
+    end: 11.0
+    caption: "THE WOODEN FOOTBRIDGE // CROSSING THE STREAM"
+    voiceover: "Crossing this wooden bridge, watching sunlight refract across the stream like scattered equations."
+
+  - file: "PXL_20260104_140430148.mp4"
+    start: 1.0
+    end: 11.0
+    caption: "RIVER WALKWAYS // SUMMER SHADOWS"
+    voiceover: "We spend so much of our lives analyzing what things mean, forgetting to simply observe how they exist."
+
+  - file: "PXL_20260104_142550521.mp4"
+    start: 1.0
+    end: 11.0
+    caption: "THE STONE ARCHWAY // GATEWAY TO MEMORY"
+    voiceover: "Stepping through this ancient stone archway into the garden, framed like a portal between thought and time."
+
+  - file: "PXL_20260104_142846876.mp4"
+    start: 0.5
+    end: 6.5
+    caption: "THE PARK BENCH // AFTERNOON STILLNESS"
+    voiceover: "A quiet moment under the boughs, before the journey carries us toward the cathedral."

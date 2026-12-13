@@ -1,0 +1,240 @@
+recipe_version: 2
+name: "Bali Day 4 — Ubud Monkey Forest, Mount Batur & Tegalalang Swings Musical Cinema"
+description: "Pure visual and musical 16:9 film through Ubud Sacred Monkey Forest, emerald jungle highways, Mount Batur volcano caldera, and Tegalalang rice terraces, zero TTS voiceover."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+overlay_style: "diary"
+adaptive_color: true
+
+editorial:
+  audience:
+    primary: "Nature explorers and highland cultural travelers"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Drift through sacred banyan roots, caldera mists over Mount Batur, and sculpted emerald terraces."
+  hook:
+    primary: "Beneath Ubud's ancient banyan canopies toward volcano peaks and rice terraces."
+    alternatives:
+      - "Sacred Monkey Forest trails, caldera mist on Mount Batur, and Tegalalang green steps."
+      - "From Ubud jungle tunnels up to the volcano rim and emerald terraces."
+  payoff: "Lantern light settling across an Ubud garden pavilion after a day in the highlands."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Green jungle roads, volcanic horizons, and peaceful evening lamps capture Bali's quiet heart."
+  target_duration_seconds: 57
+
+footage_dir: "D:/Bali/day4/photos"
+output_file: "D:/Bali/day4/output/bali_day4_musical_cinema.mp4"
+qc_file: "D:/Bali/day4/output/qc_sheet_bali_day4_musical_cinema.png"
+
+grade: "summer_radiance"
+lut: "auto"
+vignette: 0.24
+film_grain: 2.6
+smart_crop: true
+border_style: "cinema"
+camera_motion: "auto"
+optical_flow: true
+motion_blur: true
+
+native_audio:
+  enabled: true
+  volume: 0.90
+  duck: 1.0
+  j_lead: 0.5
+  l_tail: 0.4
+  highpass_hz: 135
+  target_mean_db: -31.0
+  max_gain_db: 14.0
+  sfx_floor_ratio: 0.22
+  gap_fill: true
+
+music: "island_ukulele_breeze.mp3"
+music_volume: 0.96
+music_duck_ratio: 0.85
+music_lowshelf_db: -8.5
+sfx: "forest_birds_wind.mp3"
+sfx_volume: 0.14
+sfx_cues: true
+cue_volume: 0.85
+audio_qc: true
+music_rights:
+  asset: "island_ukulele_breeze.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog-bgm"
+max_duration: 61.0
+
+title: "UBUD & BATUR // DAY 4"
+subtitle: "Banyan Forests, Volcano Mist & Emerald Terraces 🌿"
+outro_title: "HIGHLAND UBUD"
+outro_subtitle: "Follow the journey • @tamoghna.travels"
+handle: "@tamoghna.travels"
+
+shots:
+  - place: "UBUD // SACRED MONKEY FOREST"
+    date: "23 OCT 2026"
+    caption: "MONKEY FOREST // MOSSY BRIDGES & MACAQUES"
+    music: "bali_angklung_traditional.mp3"
+    music_speed: 1.02
+    music_mood: "warm"
+    music_crossfade: 1.6
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "portra_portrait"
+    cards:
+      - "20261023_121045.jpg"
+      - "20261023_121253.jpg"
+      - "20261023_121420.jpg"
+    start: 0.0
+    end: 5.0
+    transition: "dissolve"
+    transition_duration: 0.4
+
+  - place: "UBUD // ANCIENT BANYAN ROOTS"
+    date: "23 OCT 2026"
+    caption: "SACRED FOREST // GUARDIAN STATUES"
+    clips:
+      - file: "20261023_121759.jpg"
+        start: 0.0
+        end: 3.0
+        camera_motion: "pull_out"
+      - file: "20261023_122152.jpg"
+        start: 0.0
+        end: 2.8
+        camera_motion: "pan_right"
+      - file: "D:/Bali/day4/vids/20261023_132119.mp4"
+        start: 16.5
+        end: 20.8
+        speed_ramp: "fast_in"
+
+  - place: "GIANYAR // EMERALD TUNNEL ROAD"
+    date: "23 OCT 2026"
+    caption: "HIGHLAND DRIVE // OVERHANGING JUNGLE CANOPY"
+    music: "tropical_guitar_keys.mp3"
+    music_speed: 1.05
+    music_mood: "bright"
+    music_crossfade: 1.6
+    transition: "whip_left"
+    transition_duration: 0.35
+    clips:
+      - file: "D:/Bali/day4/vids/20261023_140130.mp4"
+        start: 3.2
+        end: 7.4
+        speed_ramp: "fast_in"
+      - file: "D:/Bali/day4/vids/20261023_154827.mp4"
+        start: 3.3
+        end: 7.3
+        speed_ramp: "smooth_decel"
+      - file: "D:/Bali/day4/vids/20261023_154853.mp4"
+        start: 24.5
+        end: 28.8
+        speed_ramp: "fast_in"
+
+  - place: "KINTAMANI // MOUNT BATUR"
+    date: "23 OCT 2026"
+    caption: "MOUNT BATUR // VOLCANIC CALDERA HORIZON"
+    music: "island_ukulele_warm.mp3"
+    music_speed: 0.94
+    music_mood: "warm"
+    music_crossfade: 1.8
+    grade: "himalayan_cinema"
+    transition: "dissolve"
+    transition_duration: 0.45
+    clips:
+      - file: "D:/Bali/day4/vids/20261023_142142.mp4"
+        start: 1.8
+        end: 5.8
+        speed_ramp: "hero_slowmo"
+      - file: "20261023_145539.jpg"
+        start: 0.0
+        end: 2.8
+        camera_motion: "pan_left"
+
+  - place: "KINTAMANI // OVERLOOK CAFES"
+    date: "23 OCT 2026"
+    caption: "CALDERA TERRACE // FAMILY VIEWS"
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "portra_portrait"
+    cards:
+      - "20261023_151438.jpg"
+      - "20261023_151520.jpg"
+      - "20261023_152027.jpg"
+    start: 0.0
+    end: 4.8
+    transition: "dip_black"
+    transition_duration: 0.35
+
+  - place: "TEGALALANG // EMERALD TERRACES"
+    date: "23 OCT 2026"
+    caption: "TEGALALANG // CARVED RICE VALLEY"
+    music: "island_ukulele_breeze.mp3"
+    music_speed: 1.03
+    music_mood: "bright"
+    music_crossfade: 1.6
+    grade: "summer_radiance"
+    clips:
+      - file: "D:/Bali/day4/vids/20261023_155048.mp4"
+        start: 18.2
+        end: 22.0
+        speed_ramp: "smooth_decel"
+      - file: "20261023_162749.jpg"
+        start: 0.0
+        end: 2.8
+        camera_motion: "pan_right"
+      - file: "20261023_163248.jpg"
+        start: 0.0
+        end: 2.8
+        camera_motion: "pull_out"
+
+  - place: "TEGALALANG // HEART NEST"
+    date: "23 OCT 2026"
+    caption: "VALLEY SWINGS // JUNGLE HEARTFRAME"
+    layout: "diptych"
+    border_style: "cinema"
+    grade: "portra_portrait"
+    cards:
+      - "20261023_163657.jpg"
+      - "20261023_163734.jpg"
+    start: 0.0
+    end: 4.5
+    transition: "dip_black"
+    transition_duration: 0.35
+
+  - place: "UBUD // BAMBOO TWILIGHT"
+    date: "23 OCT 2026"
+    caption: "BAMBOO WALKWAY // GOLDEN EVENING"
+    music: "sunset_lofi_guitar.mp3"
+    music_speed: 0.96
+    music_mood: "warm"
+    music_crossfade: 1.8
+    layout: "diptych"
+    border_style: "cinema"
+    grade: "warm_cinema"
+    vignette: 0.28
+    cards:
+      - "20261023_180027.jpg"
+      - "20261023_182022.jpg"
+    start: 0.0
+    end: 4.5
+    transition: "dissolve"
+    transition_duration: 0.4
+
+  - place: "UBUD // LANTERN PAVILION"
+    date: "23 OCT 2026"
+    caption: "UBUD NIGHT // WARM GARDEN LAMPS"
+    grade: "warm_cinema"
+    vignette: 0.32
+    clips:
+      - file: "20261023_200104.jpg"
+        start: 0.0
+        end: 2.6
+        camera_motion: "push_in"
+      - file: "20261023_200112.jpg"
+        start: 0.0
+        end: 2.8
+        camera_motion: "pull_out"
+    transition: "dip_black"
+    transition_duration: 0.35

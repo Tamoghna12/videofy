@@ -1,0 +1,119 @@
+recipe_version: 2
+name: "Canterbury Westgate Gardens: The Emerald Path to Cathedral Shadows"
+description: "A 16:9 Full HD reflective travel story walking through Canterbury's Westgate Gardens along the River Stour, crossing ancient stone archways and quiet residential lanes toward Canterbury Cathedral in late afternoon gold."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "Viewers and scholars seeking calm nature-to-heritage walks and reflective English storytelling"
+    awareness: "cold"
+  content_pillar: "hidden_history_perspective"
+  viewer_promise: "Follow the River Stour through Canterbury's Westgate Gardens into historic cobbled lanes and the golden spire of Canterbury Cathedral."
+  hook:
+    primary: "Whenever research leaves my mind spinning, I let the River Stour think for me."
+    alternatives:
+      - "The quietest walk in Canterbury starts beside the willow trees of Westgate."
+      - "From riverside meadows to nine centuries of cathedral stone."
+  payoff: "Long after our daily worries pass, the quiet flow of water and centuries of enduring stone remain."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Pair a riverside green walk with historic architecture to restore focus and calm."
+  target_duration_seconds: 86
+
+footage_dir: "raw_footage/canterbury_town_westgate_gardens"
+output_file: "edit/cinematic_16x9/canterbury_westgate_gardens_full_story.mp4"
+qc_file: "edit/verify/qc_sheet_canterbury_westgate_gardens_full_story.png"
+
+# Color Grading & Film Tone
+grade: "summer_radiance"
+lut: null
+
+# Cloned Voice Archetype
+voice_sample: "contemplative"
+voiceover_speed: 0.95
+
+# Audio Architecture
+music: "debussy_arabesque_no1.mp3"
+sfx: "forest_birds_wind.mp3"
+music_rights:
+  asset: "debussy_arabesque_no1.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 90.0
+
+# Typography & Framing
+title: "THE EMERALD PATH"
+subtitle: "WESTGATE GARDENS // TO CATHEDRAL SHADOWS"
+outro_title: "ENDURING STILLNESS"
+outro_subtitle: "Westgate Gardens & Canterbury Cathedral 📍"
+handle: "@tamoghna.travels"
+
+# 4-Act Visual Timeline & Spoken Story Narration
+shots:
+  # Act I: Along the River Stour
+  - file: "PXL_20260104_135755193.mp4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT I // RIVER STOUR EMBANKMENT"
+    voiceover: "Whenever my research leaves my head spinning with questions, I step outside and let the river think for me."
+
+  - file: "PXL_20260104_135835343.mp4"
+    start: 1.0
+    end: 9.5
+    caption: "WILLOW REFLECTIONS // GENTLE CURRENT"
+    voiceover: "Water never forces its way forward — it simply finds the quietest path through the grass."
+
+  - file: "PXL_20260104_140035285.mp4"
+    start: 0.5
+    end: 9.0
+    caption: "WESTGATE LAWNS // THE BROAD AVENUE"
+    voiceover: "Walking through Westgate Gardens, you trace the footsteps of generations who came here for the exact same stillness."
+
+  # Act II: Bridges & Portals
+  - file: "PXL_20260104_140140066.mp4"
+    start: 2.0
+    end: 10.5
+    caption: "ACT II // SUNLIT MEADOWS"
+    voiceover: "Under these wide boughs, scattered thoughts finally have the room to breathe and settle."
+
+  - file: "PXL_20260104_140250401.mp4"
+    start: 1.0
+    end: 9.5
+    caption: "THE WOODEN FOOTBRIDGE // CLEAR STREAM"
+    voiceover: "Crossing the timber footbridge, sunlight ripples across the clear stream like living ink."
+
+  - file: "PXL_20260104_142550521.mp4"
+    start: 1.0
+    end: 9.5
+    caption: "ANCIENT STONE ARCHWAY // PORTAL IN TIME"
+    voiceover: "And stepping through this medieval stone archway feels like crossing a portal between nature and memory."
+
+  # Act III: Historic Lanes of Canterbury
+  - file: "PXL_20260104_143319872.mp4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT III // QUIET RESIDENTIAL LANES"
+    voiceover: "Leaving the riverside behind, we follow the quiet brick terraces where Canterbury lives its unhurried afternoon."
+
+  - file: "PXL_20260104_142430956.mp4"
+    start: 1.0
+    end: 9.5
+    caption: "OLD TOWN PASSAGE // LAYERED HERITAGE"
+    voiceover: "Every weathered wall and timber beam holds layers of human patience that outlasted their builders."
+
+  # Act IV: Cathedral Shadows & Afternoon Gold
+  - file: "PXL_20260104_151949005.mp4"
+    start: 0.5
+    end: 9.0
+    caption: "ACT IV // BUTCHERY LANE APPROACH"
+    voiceover: "Turning into the narrow cobblestone market lane, the ancient rooftops draw your eyes upward."
+
+  - file: "PXL_20260104_152341220.mp4"
+    start: 0.2
+    end: 7.8
+    caption: "CANTERBURY CATHEDRAL // CROWNED IN GOLD"
+    voiceover: "To Canterbury Cathedral crowned in afternoon gold — a timeless reminder that patience and beauty always endure."
+

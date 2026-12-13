@@ -1,0 +1,146 @@
+recipe_version: 2
+name: "Darjeeling — Mountain Rhythms Reel"
+description: "A first-person vertical reel capturing sacred prayer wheels, crystal mountain waterfalls, ancient pine canopies, and emerald tea slopes in Darjeeling, West Bengal."
+preset: "cinematic_portrait_reel"
+aspect: "9:16"
+black_bars: false
+overlay_style: "diary"
+
+editorial:
+  audience:
+    primary: "Travelers and culture lovers looking for an atmospheric first-person Himalayan reel"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience our journey through sacred wheels, rushing waters, and high pine forests in Darjeeling."
+  hook:
+    primary: "Heading up from the plains of Bengal into the cold Darjeeling hills."
+    alternatives:
+      - "Five days in the Eastern Himalayas."
+      - "The living spirit of Darjeeling in winter."
+  payoff: "Darjeeling stays with you long after you've come back down."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "The real magic of the Himalayas is found in the rhythm of water, wind, and prayer."
+  target_duration_seconds: 52
+
+footage_dir: "F:/Darjeeling/Videos/portrait"
+output_file: "F:/Darjeeling/Videos/output/darjeeling_reel.mp4"
+qc_file: "F:/Darjeeling/Videos/output/qc_sheet_darjeeling_reel.png"
+
+grade: "himalayan_cinema"
+lut: null
+
+voice_sample: "conversational"
+voiceover_speed: 0.94
+
+native_audio:
+  enabled: true
+  volume: 1.0
+  duck: 0.60
+  j_lead: 0.5
+  l_tail: 0.4
+  target_mean_db: -28.0
+  max_gain_db: 24.0
+  gap_fill: true
+
+music: "kmacleod_vadodara.mp3"
+music_volume: 0.52
+music_duck_ratio: 0.62
+sfx: "forest_birds_wind.mp3"
+sfx_volume: 0.38
+music_rights:
+  asset: "kmacleod_vadodara.mp3"
+  license_type: "royalty_free"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#south-asian-world-tracks--required-credit"
+max_duration: 56.0
+
+title: "Darjeeling"
+subtitle: "Himalayan Rhythms // 9:16"
+handle: "@tamoghna.travels"
+
+shots:
+  - file: "20231223_130610.mp4"
+    start: 1.0
+    end: 6.5
+    place: "Cooch Behar Palace"
+    date: "23 Dec 2023"
+    caption: "Cooch Behar Palace"
+    voiceover: "Heading up from the plains of Bengal into the cold Darjeeling hills."
+
+  - file: "20231224_170803.mp4"
+    start: 0.2
+    end: 3.6
+    place: "Foothills at Dusk"
+    date: "24 Dec 2023"
+    caption: "Foothills at Dusk"
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231225_071535.mp4"
+    start: 1.0
+    end: 7.5
+    place: "Dooars Forest"
+    date: "25 Dec 2023"
+    caption: "Dooars Forest"
+    voiceover: "Early morning in the sal forests of the Dooars[[Doo-ars]], absolute silence before the climb."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231225_120224.mp4"
+    start: 0.5
+    end: 6.0
+    place: "Glacial Torrent"
+    date: "25 Dec 2023"
+    caption: "Glacial Torrent"
+    voiceover: "Glacial waters carve through the valley floor, cold and crystal clear."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231225_122521.mp4"
+    start: 0.5
+    end: 4.5
+    place: "Mountain Falls"
+    date: "25 Dec 2023"
+    caption: "Mountain Falls"
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231225_140039.mp4"
+    start: 0.5
+    end: 7.0
+    place: "Ghoom Monastery"
+    date: "25 Dec 2023"
+    caption: "Ghoom Monastery"
+    voiceover: "Along high ridges, Buddhist prayer flags send silent blessings into the mountain wind."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231227_072156.mp4"
+    start: 0.5
+    end: 5.0
+    place: "Senchal Pines"
+    date: "27 Dec 2023"
+    caption: "Senchal Pines"
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231227_073611.mp4"
+    start: 1.0
+    end: 7.8
+    place: "Happy Valley Tea Slopes"
+    date: "27 Dec 2023"
+    caption: "Happy Valley Tea Slopes"
+    voiceover: "Walking through emerald tea terraces as the morning sun breaks through the mist."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231227_112600.mp4"
+    start: 1.0
+    end: 7.5
+    place: "Chowrasta Mall"
+    date: "27 Dec 2023"
+    caption: "Chowrasta Mall"
+    voiceover: "Darjeeling stays with you long after you've come back down."
+    transition: "fade"
+    transition_duration: 0.6

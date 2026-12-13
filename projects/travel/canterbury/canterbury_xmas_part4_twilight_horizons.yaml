@@ -1,0 +1,48 @@
+name: "Christmas in Canterbury Part 4: Winter Twilight Horizons"
+preset: "cinematic_landscape"
+title: "WINTER TWILIGHT HORIZONS"
+subtitle: "PART 4: THE COASTAL RIDGE // DUSK OVER THE HORIZON"
+outro_title: "PART 4: WINTER TWILIGHT HORIZONS"
+outro_subtitle: "Year-End Twilight in Kent • The Winter Coast 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbury_in_chirstmas"
+output_file: "edit/cinematic_16x9/canterbury_xmas_part4_twilight_horizons.mp4"
+qc_file: "edit/verify/qc_sheet_xmas_part4.png"
+
+grade: "christmas_warmth"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+music: "debussy_clair_de_lune.mp3"
+black_bars: true
+max_duration: 75.0
+
+shots:
+  - file: "DJI_20251231162846_0102_D.MP4"
+    start: 1.0
+    end: 13.0
+    caption: "COASTAL EMBANKMENT // THE VIOLET DUSK"
+    voiceover: "As the final days of December draw to a close, the sky deepens into vibrant violet."
+
+  - file: "DJI_20251231162846_0102_D.MP4"
+    start: 13.0
+    end: 25.0
+    caption: "STREET LAMP ON THE RIDGE // GOLDEN HORIZON"
+    voiceover: "A solitary lamp lights the pathway along the quiet clifftop."
+
+  - file: "DJI_20251231163045_0103_D.MP4"
+    start: 0.5
+    end: 10.0
+    caption: "THE OPEN HORIZON // EVENING GLOW"
+    voiceover: "Watching the sun’s last embers fade beyond the water."
+
+  - file: "DJI_20251231164255_0104_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "THE ANCIENT ROCK CORRIDOR // CAVERN ENTRANCE"
+    voiceover: "Carved stone paths winding through shadows, rooted in centuries of earth."
+
+  - file: "DJI_20251231164255_0104_D.MP4"
+    start: 11.0
+    end: 21.0
+    caption: "NIGHTFALL // THE CLOSING CHAPTER"
+    voiceover: "A peaceful conclusion to another year, and a quiet welcome to the journeys ahead."

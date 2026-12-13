@@ -11,13 +11,26 @@ edit/
 # Large overlay video assets (>100MB exceeds GitHub limit)
 assets/overlays/*.mp4
 
-# Temporary render artifacts and caches
+# Temporary render artifacts, scratch experiments, and caches
 _tmp*
 *.tmp
 *.log
 _dump/
+_archive/
+*_hyperframes/overlays/
+scratch/
+.videofy_cache/
+tools/downloads/
+tools/drift-*/
+phase3/drift-workspaces/
+phase3/*.log
+editorial/phase4/packs/
+*.synced.yaml
+*.bak.yaml
 
-# Local workflow aliases & backward-compatibility symlinks
+# Local user configuration & workflow aliases
+videofy.toml
+.proser/
 /01_raw_footage
 /02_assets
 /03_engine
@@ -40,9 +53,17 @@ __pycache__/
 env/
 venv/
 .venv/
+.venv-arc/
 build/
 dist/
 *.egg-info/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
 
 # IDEs & System
 .vscode/

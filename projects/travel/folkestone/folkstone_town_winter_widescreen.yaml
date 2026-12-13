@@ -1,0 +1,67 @@
+name: "Kent in Winter - Coast to Town"
+description: "A music-led 16:9 journey from the winter coast to illuminated historic streets."
+preset: cinematic_landscape
+aspect: "16:9"
+footage_dir: raw_footage/folkstone_town
+output_file: edit/widescreen_16x9/folkstone_town_winter_widescreen.mp4
+qc_file: edit/widescreen_16x9/folkstone_town_winter_widescreen_qc.png
+
+grade: maritime_film
+lut: null
+black_bars: false
+music: satie_gymnopedie_no1.mp3
+sfx: ocean_waves_crashing.mp3
+max_duration: 62.0
+
+title: "KENT IN WINTER"
+subtitle: "COASTLINE TO COBBLED STREETS"
+outro_title: "THE LIGHT LINGERS"
+outro_subtitle: "A winter walk through Kent"
+handle: "@tamoghna.travels"
+
+# A visual-first cut: short captions, no generated narration.
+shots:
+  - file: DJI_20251231162846_0102_D.MP4
+    start: 2.0
+    end: 8.0
+    caption: "THE WINTER COAST"
+  - file: DJI_20251231164255_0104_D.MP4
+    start: 3.0
+    end: 8.5
+    caption: "PATHS THROUGH THE CLIFFS"
+  - file: DJI_20251231165446_0107_D.MP4
+    start: 2.0
+    end: 8.0
+    caption: "THE LAST LIGHT AT SEA"
+  - file: DJI_20251231173955_0109_D.MP4
+    start: 5.0
+    end: 10.5
+    caption: "BLUE LIGHTS AFTER DUSK"
+  - file: DJI_20251231174749_0110_D.MP4
+    start: 4.0
+    end: 9.5
+    caption: "A TOWN STILL AWAKE"
+  - file: DJI_20260101165421_0112_D.MP4
+    start: 2.0
+    end: 7.5
+    caption: "A NEW YEAR'S EVENING"
+  - file: DJI_20260101165624_0114_D.MP4
+    start: 4.0
+    end: 9.5
+    caption: "STREETS WITH A PAST"
+  - file: DJI_20260101170043_0116_D.MP4
+    start: 2.0
+    end: 7.5
+    caption: "WARM WINDOWS, COLD AIR"
+  - file: DJI_20260101170206_0117_D.MP4
+    start: 1.0
+    end: 6.5
+    caption: "THE OLD WEAVERS HOUSE"
+  - file: DJI_20260101170421_0118_D.MP4
+    start: 3.0
+    end: 8.5
+    caption: "THE BLACK GRIFFIN"
+  - file: DJI_20260101170715_0121_D.MP4
+    start: 2.0
+    end: 8.0
+    caption: "CARRYING THE LIGHT HOME"

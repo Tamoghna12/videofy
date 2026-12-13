@@ -1,0 +1,119 @@
+recipe_version: 2
+name: "Kolkata to Loughborough: The 5,000-Mile Silence"
+description: "A 16:9 Full HD cinematic travel essay documenting the 5,000-mile journey from Kolkata airport through midnight Dubai transit and London Gatwick to the northbound train to Loughborough, reflecting on displacement and finding quiet purpose."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "International postgraduate scholars, expats, and students navigating major moves across the world"
+    awareness: "cold"
+  content_pillar: "migration_identity"
+  viewer_promise: "Follow a 5,000-mile relocation from Kolkata to England and discover why the silence of living abroad becomes your greatest space for growth."
+  hook:
+    primary: "Nobody prepares you for the silence when your entire life fits into two suitcases."
+    alternatives:
+      - "Moving 5,000 miles taught me that the hardest part comes after landing."
+      - "Leaving home means discovering who you are when nobody from your past is in the room."
+  payoff: "Solitude abroad is not an empty space — it is the quiet canvas where a new identity is forged."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Embrace the early quiet of living abroad as necessary space to build independence and purpose."
+  target_duration_seconds: 90
+
+footage_dir: "raw_footage/kolkata_to_lboro"
+output_file: "edit/cinematic_16x9/kolkata_to_lboro_full_story.mp4"
+qc_file: "edit/verify/qc_sheet_kolkata_to_lboro_full_story.png"
+
+# Color Grading & Film Tone
+grade: "interstellar"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Cloned Voice Archetype
+voice_sample: "earnest"
+voiceover_speed: 0.95
+
+# Audio Architecture
+music: "bach_cello_suite_no1_prelude.mp3"
+sfx: "train_rolling_ambience.mp3"
+music_rights:
+  asset: "bach_cello_suite_no1_prelude.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 95.0
+
+# Typography & Framing
+title: "THE 5,000-MILE SILENCE"
+subtitle: "KOLKATA TO LOUGHBOROUGH // A SCHOLAR'S JOURNEY"
+outro_title: "THE NEW CHAPTER"
+outro_subtitle: "Kolkata ➔ Dubai ➔ London ➔ Loughborough 📍"
+handle: "@tamoghna.travels"
+
+# 4-Act Visual Timeline & Spoken Story Narration
+shots:
+  # Act I: Departure from Kolkata
+  - file: "DJI_20251022175421_0084_D.MP4"
+    start: 0.5
+    end: 8.5
+    caption: "ACT I // KOLKATA AIRPORT"
+    voiceover: "Nobody prepares you for the silence, when your entire life fits into two suitcases."
+
+  - file: "DJI_20251022190433_0085_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "DEPARTURE GATE // THE THRESHOLD"
+    voiceover: "Leaving Kolkata[[Cole-cutta]] behind means discovering who you are when nobody from your past is in the room."
+
+  - file: "DJI_20251022195543_0087_D.MP4"
+    start: 1.0
+    end: 9.0
+    caption: "RUNWAY TAXI // DEPARTING HOME"
+    voiceover: "The plane glides onto the runway into the warm Bengal evening, gathering speed toward another world."
+
+  # Act II: Transit Across Continents
+  - file: "DJI_20251022201838_0090_D.MP4"
+    start: 0.5
+    end: 8.5
+    caption: "ACT II // 35,000 FEET"
+    voiceover: "Cruising high above the darkness, watching continents roll past beneath the wing."
+
+  - file: "DJI_20251023020526_0094_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "DUBAI INTERNATIONAL // MIDNIGHT TRANSIT"
+    voiceover: "Midnight layover in Dubai — a luminous crossroads of glass and steel where travellers from every corner cross paths."
+
+  # Act III: Arrival in the UK
+  - file: "DJI_20251023130416_0096_D.MP4"
+    start: 0.5
+    end: 8.5
+    caption: "ACT III // TOUCHDOWN GATWICK"
+    voiceover: "Touching down in England under grey morning skies — cold autumn air, and the sudden weight of beginning anew."
+
+  - file: "DJI_20251023131000_0102_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "AIRPORT SHUTTLE // TOWARD RAIL"
+    voiceover: "Gliding across the tarmac toward the train station, taking your first quiet steps into unfamiliar territory."
+
+  - file: "DJI_20251023131852_0105_D.MP4"
+    start: 0.5
+    end: 8.5
+    caption: "RAILWAY PLATFORM // THAMESLINK"
+    voiceover: "Standing on the damp railway platform, surrounded by the rhythm of British commuter announcements."
+
+  # Act IV: The Train North to Loughborough
+  - file: "DJI_20251023142559_0106_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT IV // NORTHBOUND TO LOUGHBOROUGH"
+    voiceover: "Boarding the train north across English countryside, the initial nervousness slowly giving way to resolve."
+
+  - file: "DJI_20251023142559_0106_D.MP4"
+    start: 9.5
+    end: 18.5
+    caption: "THE NEW CHAPTER // FIVE THOUSAND MILES"
+    voiceover: "Solitude abroad is not an empty space — it is the quiet canvas where a new identity is forged."
+

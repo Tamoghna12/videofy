@@ -1,0 +1,27 @@
+# Videofy workspace configuration template.
+# Copy to `videofy.toml` (project/workspace root) or `~/.config/videofy/config.toml`
+# (user-wide default). Environment variables (`VIDEOFY_*`) always take precedence.
+
+[creator]
+# Default social handle rendered on outro cards & photo carousels (leave empty to omit)
+handle = ""
+# Default voice reference sample or archetype inside assets/audio/voice/
+# voice_sample = "conversational"
+
+[paths]
+# Override any directory (relative paths resolve against this config file's parent)
+# workspace_root = "."
+# assets_dir = "assets"
+# cache_dir = ".videofy_cache"
+# output_dir = "edit"
+# projects_dir = "projects"
+
+[render]
+# Hardware encoder selection: auto | nvenc | qsv | videotoolbox | vaapi | cpu
+accel = "auto"
+
+[integrations]
+# Local Cavalry Desktop WebServer listener URL (optional)
+cavalry_url = "http://127.0.0.1:8787"
+# Override OpenReel Desktop MCP endpoint discovery file (optional)
+# openreel_endpoint = "~/.openreel/mcp-endpoint.json"

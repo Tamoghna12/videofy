@@ -18,14 +18,18 @@ All assets are 100% royalty-free, transparently licensed under CC0 / CC-BY / Ope
 and cataloged in assets/audio/manifest.json.
 """
 
+import argparse
 import json
 import os
 import shutil
 import subprocess
-import urllib.request
+import time
 from pathlib import Path
 import numpy as np
 import scipy.signal
+
+from video_templates.core.downloads import secure_download
+from video_templates.core.openverse_audio import fetch_verified_openverse_audio
 
 WORKSPACE_ROOT = Path(__file__).resolve().parent
 AUDIO_BASE = WORKSPACE_ROOT / "assets" / "audio"
@@ -386,14 +390,103 @@ COMMONS_AMBIENCE = [
 
 
 def download_remote_file(url, target_path):
-    """Download file with user agent and timeout."""
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
-    with urllib.request.urlopen(req, timeout=20) as resp, open(target_path, "wb") as f:
-        while chunk := resp.read(65536):
-            f.write(chunk)
+    """Download a Wikimedia asset through the hardened atomic downloader."""
+    return secure_download(
+        url,
+        target_path,
+        allowed_hosts={"upload.wikimedia.org"},
+        timeout=30,
+    )
 
 
-def build_audio_library():
+OPENVERSE_SFX_QUERIES = {
+    "whoosh_fast": {"query": "whoosh swish", "target_duration_s": 0.6, "max_duration_s": 3.0},
+    "whoosh_cinematic_deep": {"query": "whoosh deep", "target_duration_s": 1.3, "max_duration_s": 4.5},
+    "whip_pan_swish": {"query": "swish whip", "target_duration_s": 0.4, "max_duration_s": 2.5},
+    "sub_bass_drop_boom": {"query": "bass boom", "target_duration_s": 2.0, "max_duration_s": 6.0},
+    "cinematic_riser_tension": {"query": "riser sweep", "target_duration_s": 3.5, "max_duration_s": 8.0},
+    "digital_glitch_stutter": {"query": "digital glitch", "target_duration_s": 0.8, "max_duration_s": 3.5},
+    "camera_shutter_snap": {"query": "camera shutter", "target_duration_s": 0.4, "max_duration_s": 2.5},
+    "camera_shutter_burst": {"query": "camera burst", "target_duration_s": 1.0, "max_duration_s": 4.0},
+    "vintage_vinyl_crackle": {"query": "vinyl crackle", "target_duration_s": 15.0, "max_duration_s": 45.0, "max_trim_s": 18.0},
+    "pop_bubble_ui": {"query": "bubble pop", "target_duration_s": 0.25, "max_duration_s": 2.0},
+    "minimal_bell_chime": {"query": "bell chime", "target_duration_s": 1.8, "max_duration_s": 5.0},
+    "paper_slide_flip": {"query": "page turn", "target_duration_s": 0.5, "max_duration_s": 3.0},
+    "cozy_campfire_crackle": {"query": "campfire", "target_duration_s": 25.0, "max_duration_s": 90.0, "max_trim_s": 25.0},
+}
+
+
+def _populate_sfx_item(
+    fpath: Path,
+    fname: str,
+    category: str,
+    synth_func,
+    name: str,
+    mood: str,
+    default_dur: float,
+    *,
+    use_openverse: bool,
+    upgrade_openverse: bool,
+    prev_entry: dict | None,
+) -> dict:
+    """Resolve an SFX entry via verified Openverse CC0 recordings or procedural fallback."""
+    item_id = fname.replace(".mp3", "")
+    already_openverse = bool(
+        prev_entry
+        and str(prev_entry.get("source", "")).startswith("https://")
+    )
+    should_try_openverse = use_openverse and item_id in OPENVERSE_SFX_QUERIES and (
+        (not fpath.exists()) or (upgrade_openverse and not already_openverse)
+    )
+
+    if should_try_openverse:
+        ov_spec = OPENVERSE_SFX_QUERIES[item_id]
+        try:
+            meta = fetch_verified_openverse_audio(
+                ov_spec["query"],
+                fpath,
+                license="cc0",
+                target_duration_s=ov_spec.get("target_duration_s"),
+                max_duration_s=ov_spec.get("max_duration_s"),
+                max_trim_s=ov_spec.get("max_trim_s") or ov_spec.get("max_duration_s"),
+            )
+            print(f"  ✅ Openverse CC0 {fname} <- {meta['creator']} ({meta['duration_s']:.2f}s)")
+            time.sleep(1.5)
+            return {
+                "id": item_id,
+                "name": name,
+                "category": category,
+                "filename": f"sfx/{category}/{fname}",
+                "mood": mood,
+                "duration": round(float(meta.get("duration_s") or default_dur), 3),
+                "license": meta.get("license") or "CC0",
+                "author": meta.get("creator") or "Openverse Contributor",
+                "source": meta.get("landing_url") or meta.get("source_url") or "https://openverse.org",
+            }
+        except Exception as exc:
+            print(f"  ⚠️ Openverse unavailable for {fname} ({exc}); falling back to DSP synth.")
+
+    if not fpath.exists():
+        synth_func(fpath)
+        print(f"  ✅ Created {fname} (procedural DSP)")
+
+    if already_openverse and prev_entry is not None:
+        return prev_entry
+
+    return {
+        "id": item_id,
+        "name": name,
+        "category": category,
+        "filename": f"sfx/{category}/{fname}",
+        "mood": mood,
+        "duration": default_dur,
+        "license": "CC0 1.0 Universal (Public Domain)",
+        "author": "Videofy Open Audio Engine",
+        "source": "Procedural DSP Synthesis",
+    }
+
+
+def build_audio_library(*, use_openverse: bool = True, upgrade_openverse: bool = False):
     print("\n" + "=" * 75)
     print("🎧 Videofy Open-Source Audio Library Builder")
     print("=" * 75)
@@ -412,10 +505,21 @@ def build_audio_library():
     for d in dirs:
         d.mkdir(parents=True, exist_ok=True)
 
-    manifest = {"generated_at": "2026-09-08", "sfx": [], "bg_music": []}
+    prev_manifest_path = AUDIO_BASE / "manifest.json"
+    prev_sfx_map: dict[str, dict] = {}
+    if prev_manifest_path.exists():
+        try:
+            old_data = json.loads(prev_manifest_path.read_text(encoding="utf-8"))
+            for item in old_data.get("sfx", []):
+                if isinstance(item, dict) and item.get("id"):
+                    prev_sfx_map[item["id"]] = item
+        except Exception:
+            pass
 
-    # 1. Generate Procedural SFX (Transitions)
-    print("\n[1/4] Generating Studio-Grade Transition SFX (Lossless procedural)...")
+    manifest = {"generated_at": "2026-11-13", "sfx": [], "bg_music": []}
+
+    # 1. Transition SFX (Openverse CC0 recorded -> procedural fallback)
+    print("\n[1/4] Building Transition SFX (Openverse CC0 + procedural fallback)...")
     transitions = [
         ("whoosh_fast.mp3", synth_whoosh_fast, "Fast Snappy Transition Whoosh", "fast, impact, punchy", 0.55),
         ("whoosh_cinematic_deep.mp3", synth_whoosh_cinematic_deep, "Deep Cinematic Sub Whoosh", "heavy, cinematic, atmospheric", 1.3),
@@ -426,23 +530,23 @@ def build_audio_library():
     ]
     for fname, func, name, mood, dur in transitions:
         fpath = SFX_DIR / "transitions" / fname
-        if not fpath.exists():
-            func(fpath)
-            print(f"  ✅ Created {fname}")
-        manifest["sfx"].append({
-            "id": fname.replace(".mp3", ""),
-            "name": name,
-            "category": "transitions",
-            "filename": f"sfx/transitions/{fname}",
-            "mood": mood,
-            "duration": dur,
-            "license": "CC0 1.0 Universal (Public Domain)",
-            "author": "Videofy Open Audio Engine",
-            "source": "Procedural DSP Synthesis"
-        })
+        manifest["sfx"].append(
+            _populate_sfx_item(
+                fpath,
+                fname,
+                "transitions",
+                func,
+                name,
+                mood,
+                dur,
+                use_openverse=use_openverse,
+                upgrade_openverse=upgrade_openverse,
+                prev_entry=prev_sfx_map.get(fname.replace(".mp3", "")),
+            )
+        )
 
-    # 2. Generate Procedural SFX (Foley & UI)
-    print("\n[2/4] Generating Foley & Interface SFX...")
+    # 2. Foley & UI SFX (Openverse CC0 recorded -> procedural fallback)
+    print("\n[2/4] Building Foley & Interface SFX (Openverse CC0 + procedural fallback)...")
     foley = [
         ("camera_shutter_snap.mp3", synth_camera_shutter_snap, "DSLR Mechanical Shutter Snap", "click, snapshot, camera, photo", 0.35),
         ("camera_shutter_burst.mp3", synth_camera_shutter_burst, "High-Speed Motor Shutter Burst", "burst, action, rapid, camera", 0.85),
@@ -454,20 +558,20 @@ def build_audio_library():
     ]
     for fname, func, name, mood, dur in foley:
         fpath = SFX_DIR / "foley_ui" / fname
-        if not fpath.exists():
-            func(fpath)
-            print(f"  ✅ Created {fname}")
-        manifest["sfx"].append({
-            "id": fname.replace(".mp3", ""),
-            "name": name,
-            "category": "foley_ui",
-            "filename": f"sfx/foley_ui/{fname}",
-            "mood": mood,
-            "duration": dur,
-            "license": "CC0 1.0 Universal (Public Domain)",
-            "author": "Videofy Open Audio Engine",
-            "source": "Procedural DSP Synthesis"
-        })
+        manifest["sfx"].append(
+            _populate_sfx_item(
+                fpath,
+                fname,
+                "foley_ui",
+                func,
+                name,
+                mood,
+                dur,
+                use_openverse=use_openverse,
+                upgrade_openverse=upgrade_openverse,
+                prev_entry=prev_sfx_map.get(fname.replace(".mp3", "")),
+            )
+        )
 
     # 3. Ambient Field Audio
     print("\n[3/4] Preparing Environmental Ambience Audio...")
@@ -599,8 +703,23 @@ def write_licenses_documentation(out_file, manifest):
         ""
     ])
 
-    out_file.write_text("\n".join(lines))
+    out_file.write_text("\n".join(lines), encoding="utf-8")
 
 
 if __name__ == "__main__":
-    build_audio_library()
+    parser = argparse.ArgumentParser(description="Build or upgrade Videofy open-source audio & SFX library")
+    parser.add_argument(
+        "--upgrade-openverse",
+        action="store_true",
+        help="Replace procedural DSP SFX placeholders with verified CC0 recordings from Openverse",
+    )
+    parser.add_argument(
+        "--no-openverse",
+        action="store_true",
+        help="Disable Openverse HTTP searches and run completely offline",
+    )
+    args = parser.parse_args()
+    build_audio_library(
+        use_openverse=not args.no_openverse,
+        upgrade_openverse=args.upgrade_openverse,
+    )

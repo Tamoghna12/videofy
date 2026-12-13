@@ -1,113 +1,79 @@
 # Contributing to Videofy 🎬
 
-Thank you for your interest in improving **Videofy**! Whether you want to add new video presets, contribute 3D LUT profiles, enhance AI auto-framing, or optimize hardware acceleration, this guide will help you get started.
+Thank you for contributing to **Videofy**! This guide covers workspace structure, local development, adding presets or integrations, and running verification checks.
 
 ---
 
-## 🏗️ Architecture Overview
+## 🏗️ Workspace & Package Layout
 
-```
+```text
 videofy/
-├── render_template.py        # Unified CLI command
+├── pyproject.toml                  # Packaging, CLI entrypoint (`videofy`), extras, lint/test config
+├── videofy.toml.example            # Copyable local workspace configuration template
+├── render_template.py              # Thin backward-compatible CLI shim -> video_templates.app
 ├── video_templates/
-│   ├── core/                 # Core engine components
-│   │   ├── accel.py          # Multi-vendor GPU hardware acceleration (NVENC, QSV, VideoToolbox, VAAPI)
-│   │   ├── beat_sync.py      # AI musical downbeat & transient detection
-│   │   ├── smart_crop.py     # AI subject & face tracking for 16:9 -> 9:16 reframing
-│   │   ├── conformer.py      # Video scaling, aspect cropping & Ken Burns motion
-│   │   ├── polaroids.py      # Polaroid snapshot generation with EXIF orientation correction
-│   │   ├── grading.py        # 3D LUT resolver and calibrated tone curves
-│   │   ├── overlays.py       # Kinetic typography, gold progress bars, glassmorphism cards
-│   │   ├── audio.py          # Broadcast EBU R128 loudness mastering & audio bed mixing
-│   │   └── qc.py             # Multi-frame visual contact sheet generator
-│   └── presets/              # Standard video production presets
-│       ├── insta_catchy_reel.py
-│       ├── cinematic_landscape.py
-│       ├── lifestyle_vlog.py
-│       └── fast_cuts_short.py
+│   ├── __init__.py                 # Lazy public Python SDK & __version__
+│   ├── __main__.py                 # `python -m video_templates` entrypoint
+│   ├── config.py                   # Centralized VideofyConfig (env vars > videofy.toml > defaults)
+│   ├── app/
+│   │   ├── cli.py                  # Subcommand + backward-compatible flag CLI
+│   │   ├── runner.py               # Recipe loading, validation, atomic render transactions
+│   │   └── scaffold.py             # `videofy init` recipe & config generator
+│   ├── core/                       # FFmpeg conformer, HDR tone-map, grading, audio, TTS, catalog, cache
+│   ├── presets/                    # Built-in video presets (lazy registry)
+│   └── integrations/               # OpenReel Desktop MCP, Cavalry Desktop, Drift, Studio doctor
+├── projects/
+│   ├── templates/                  # Generic, reusable recipe_version: 2 starter templates
+│   └── trips/                      # Personal trip recipe collections (grouped by destination)
 ├── assets/
-│   ├── luts/                 # 250+ curated 3D .cube LUT profiles
-│   └── ambient_sfx/          # Atmospheric field recordings
-└── bg_music/                 # Curated soundtrack library
+│   ├── audio/                      # Open-source BGM, procedural SFX, voice samples & licenses
+│   └── luts/                       # 250+ curated 3D .cube LUTs
+├── scripts/                        # Reusable studio helpers (`scripts/trips/` holds trip-specific scripts)
+├── docs/                           # Architecture, operations, testing, security & companion guides
+└── tests/                          # Unit, CLI, integration, and opt-in FFmpeg render smoke tests
 ```
 
 ---
 
-## 🧩 Adding a New Preset (3 Simple Steps)
+## 🧩 Adding a New Preset
 
-Videofy is designed around an extensible plugin architecture:
-
-1. **Create the preset file**:
-   Create a new file in `video_templates/presets/my_new_preset.py` implementing a `render` function:
-   ```python
-   from ..core.conformer import conform_clip
-   from ..core.grading import get_color_filter
-   from ..core.overlays import build_timeline_overlays
-   from ..core.audio import resolve_audio, build_audio_filter
-   from ..core.qc import generate_contact_sheet
-
-   def render(footage_dir, output_file, qc_file=None, title="TITLE", **kwargs):
-       # Your custom timeline logic here...
-       pass
-   ```
-
-2. **Register the preset**:
-   Add it to `video_templates/presets/__init__.py`:
-   ```python
-   from . import my_new_preset
-
-   PRESETS = {
-       ...
-       "my_new_preset": my_new_preset.render,
-   }
-   ```
-
-3. **Verify via CLI**:
-   Run your preset immediately with:
+1. Create `video_templates/presets/my_preset.py` implementing `def render(footage_dir, output_file, **kwargs):`.
+2. Add `"my_preset"` to `_PRESET_MODULES` in `video_templates/presets/__init__.py` and add a description to `PRESET_DESCRIPTIONS` in `video_templates/app/runner.py`.
+3. Verify via CLI:
    ```bash
-   python3 render_template.py --preset my_new_preset --footage "path/to/footage"
+   videofy list presets
+   videofy render --preset my_preset --footage path/to/footage
    ```
 
 ---
 
-## 🎨 Contributing 3D LUT Packs
+## 🧪 Local Development & Verification
 
-1. Place `.cube` LUT files into a subfolder under `assets/luts/` (e.g. `assets/luts/MyPack/`).
-2. Ensure file names are descriptive (e.g. `SunsetWarmth.cube`, `VintageFilm_D65.cube`).
-3. The engine will automatically discover and index your LUT via recursive search.
+```bash
+python -m venv .venv
+# Activate your venv, then:
+python -m pip install -e ".[dev]"
 
----
+# Environment preflight
+videofy doctor
 
-## 🧪 Development & Testing
+# Static analysis & security checks
+python -m ruff check render_template.py video_templates scripts tests download_audio_library.py expand_audio_library.py
+python -m bandit -ll -c pyproject.toml -r render_template.py video_templates scripts
 
-1. **Set up environment**:
-   ```bash
-   git clone https://github.com/Tamoghna12/videofy.git
-   cd videofy
-   python3 -m venv .venv && source .venv/bin/activate
-   pip install -r requirements.txt
-   pip install flake8 pytest
-   ```
+# Unit & integration test suite
+python -m pytest -q
 
-2. **Run lint and syntax checks**:
-   ```bash
-   flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
-   ```
-
-3. **Test CLI execution**:
-   ```bash
-   python3 render_template.py --list-presets
-   python3 render_template.py --list-luts
-   python3 render_template.py --info
-   ```
+# Opt-in FFmpeg render smoke tests
+VIDEOFY_RUN_RENDER_TESTS=1 python -m pytest -m render tests/test_render_smoke.py
+```
 
 ---
 
 ## 📤 Pull Request Checklist
 
-- [ ] Does your code follow existing formatting and docstring styles?
-- [ ] Are all new modules imported and exported cleanly in `__init__.py`?
-- [ ] Have you tested the preset/tool with both 9:16 and 16:9 footage?
-- [ ] Are binary deliverables (`.mp4`), logs, and raw footage excluded from the commit?
-
-Happy building! 🚀
+- [ ] No hardcoded personal paths, handles, or machine-specific directories inside `video_templates/` (read defaults via `video_templates.config.get_config()`).
+- [ ] All subprocess calls use argument arrays (never `shell=True`) and explicit UTF-8 encoding.
+- [ ] `ruff check` and `pytest -q` pass with zero failures.
+- [ ] New CLI options or config keys are covered by unit tests in `tests/`.
+- [ ] Raw media, `.mp4` deliverables, local `videofy.toml`, and `scratch/` artifacts remain untracked.

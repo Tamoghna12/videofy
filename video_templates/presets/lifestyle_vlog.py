@@ -8,13 +8,17 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from ..core.conformer import conform_clip
+from ..core.conformer import conform_clip, probe_clip_duration, resolve_shot_speed
+from ..core.footage_catalog import is_auto_window_shot, select_best_window
+from ..core.scene_split import expand_shots_with_scenes
 from ..core.grading import get_color_filter
 from ..core.overlays import build_timeline_overlays
 from ..core.audio import resolve_audio, build_audio_filter
 from ..core.accel import get_encoder_args
 from ..core.qc import generate_contact_sheet
+from ..core.render_cache import SegmentCache, preview_encoder_args, segment_cache_key
 from ..mcp_bridge import validate_deliverable
+from ..integrations.drift import publish_finishing_package
 
 
 def render(
@@ -34,6 +38,11 @@ def render(
     video_clip_duration=4.8,
     accel="auto",
     smart_crop=False,
+    black_bars=False,
+    shots=None,
+    preview=False,
+    cache_dir=None,
+    use_segment_cache=True,
     **kwargs
 ):
     footage_dir = Path(footage_dir)
@@ -42,42 +51,183 @@ def render(
     
     tmp_dir = output_file.parent / f"_tmp_{output_file.stem}"
     if tmp_dir.exists():
-        shutil.rmtree(tmp_dir)
+        shutil.rmtree(tmp_dir, ignore_errors=True)
     tmp_dir.mkdir(parents=True, exist_ok=True)
 
-    vids = sorted(list(footage_dir.glob("*.mp4")) + list(footage_dir.glob("*.MP4")))
-    if not vids:
-        raise ValueError(f"No video files found in {footage_dir}")
+    target_res = "540x960" if preview else "1080x1920"
+    render_fps = 18 if preview else 24
+    segment_cache = SegmentCache(cache_dir, enabled=use_segment_cache)
 
     color_vf = get_color_filter(grade_type=grade_preset, lut_name=lut_name)
     timeline_segments = []
     shot_captions = []
+    drift_shot_rows = []
     curr_total = 0.0
 
-    v_idx = 0
-    seg_counter = 0
-
-    while curr_total < max_duration and v_idx < len(vids):
-        v_path = vids[v_idx]
-        seg_out = tmp_dir / f"seg_{seg_counter:02d}.mp4"
-        dur = min(video_clip_duration, max_duration - curr_total)
-        conform_clip(
-            v_path,
-            start=1.0,
-            end=1.0 + dur,
-            out_path=seg_out,
-            target_res="1080x1920",
-            fps=24,
-            color_filter=color_vf,
-            zoom_rate=0.015,
-            accel=accel,
-            smart_crop=smart_crop
+    if shots:
+        shots = expand_shots_with_scenes(
+            shots,
+            footage_dir,
+            default_scene_split=kwargs.get("scene_split"),
+            default_silence_trim=kwargs.get("silence_trim"),
+            default_clip_duration=video_clip_duration,
+            cache_dir=cache_dir,
         )
-        timeline_segments.append(seg_out)
-        shot_captions.append((dur, f"Part {seg_counter+1:02d}"))
-        curr_total += dur
-        v_idx += 1
-        seg_counter += 1
+        for i, shot in enumerate(shots):
+            auto_win = is_auto_window_shot(shot)
+            base_speed, shot_ramp, shot_speed = resolve_shot_speed(shot)
+            if isinstance(shot, dict):
+                fn = shot.get("file") or shot.get("filename") or shot.get("path")
+                default_dur = float(shot.get("duration", video_clip_duration))
+                if auto_win:
+                    st = 0.0
+                    et = default_dur * shot_speed
+                else:
+                    st = float(shot.get("start", 0.0))
+                    et = float(shot.get("end", st + default_dur * shot_speed))
+                cap = shot.get("caption", f"Part {i+1:02d}")
+            elif len(shot) >= 4:
+                fn, st, et, cap = shot[:4]
+            else:
+                fn, st, et = shot[:3]
+                cap = f"Part {i+1:02d}"
+
+            src_path = footage_dir / fn if not Path(fn).is_absolute() else Path(fn)
+            if not src_path.is_file():
+                matches = list(footage_dir.glob(f"**/{src_path.name}"))
+                if matches:
+                    src_path = matches[0]
+                else:
+                    continue
+
+            src_span = max(0.1, et - st)
+            src_dur = probe_clip_duration(src_path)
+            if auto_win:
+                win = select_best_window(src_path, target_duration=src_span, cache_dir=cache_dir, clip_duration=src_dur)
+                st, et = win.start, win.end
+                src_span = max(0.1, et - st)
+            elif st + src_span > src_dur:
+                st = max(0.0, src_dur - src_span)
+                et = min(src_dur, st + src_span)
+                src_span = max(0.1, et - st)
+            dur = max(0.1, src_span / shot_speed)
+
+            seg_out = tmp_dir / f"seg_{i:02d}.mp4"
+            cache_settings = {
+                "start": round(st, 4),
+                "end": round(et, 4),
+                "target_res": target_res,
+                "fps": render_fps,
+                "color_filter": color_vf,
+                "zoom_rate": 0.015,
+                "smart_crop": smart_crop,
+                "preview": preview,
+            }
+            if abs(base_speed - 1.0) > 1e-4:
+                cache_settings["speed"] = round(base_speed, 4)
+            if shot_ramp is not None:
+                cache_settings["speed_ramp"] = shot_ramp
+            cache_key = segment_cache_key(
+                "lifestyle-shot",
+                src_path,
+                cache_settings,
+            )
+
+            def render_shot_seg(destination, src=src_path, s=st, e=et, sp=base_speed, sr=shot_ramp):
+                conform_clip(
+                    src,
+                    start=s,
+                    end=e,
+                    out_path=destination,
+                    target_res=target_res,
+                    fps=render_fps,
+                    color_filter=color_vf,
+                    zoom_rate=0.015,
+                    accel=accel,
+                    smart_crop=smart_crop,
+                    preview=preview,
+                    speed=sp,
+                    speed_ramp=sr,
+                )
+
+            segment_cache.materialize(cache_key, seg_out, render_shot_seg)
+            timeline_segments.append(seg_out)
+            shot_captions.append((dur, cap))
+            drift_shot_rows.append({
+                "index": len(drift_shot_rows),
+                "timeline_start": round(curr_total, 3),
+                "duration": round(dur, 3),
+                "caption": cap,
+                "voiceover": None,
+                "voiceover_start": None,
+                "voiceover_end": None,
+                "source": {"path": str(src_path.resolve()), "start": round(st, 3), "end": round(et, 3)},
+            })
+            curr_total += dur
+            if max_duration and curr_total >= max_duration:
+                break
+    else:
+        vids = sorted(list(footage_dir.glob("*.mp4")) + list(footage_dir.glob("*.MP4")))
+        if not vids:
+            raise ValueError(f"No video files found in {footage_dir}")
+
+        v_idx = 0
+        seg_counter = 0
+
+        while curr_total < max_duration and v_idx < len(vids):
+            v_path = vids[v_idx]
+            seg_out = tmp_dir / f"seg_{seg_counter:02d}.mp4"
+            req_dur = min(video_clip_duration, max_duration - curr_total)
+            win = select_best_window(v_path, target_duration=req_dur, cache_dir=cache_dir)
+            st, et = win.start, win.end
+            dur = max(0.1, et - st)
+            cache_key = segment_cache_key(
+                "lifestyle-auto",
+                v_path,
+                {
+                    "start": round(st, 4),
+                    "end": round(et, 4),
+                    "target_res": target_res,
+                    "fps": render_fps,
+                    "color_filter": color_vf,
+                    "zoom_rate": 0.015,
+                    "smart_crop": smart_crop,
+                    "preview": preview,
+                },
+            )
+
+            def render_auto_seg(destination, src=v_path, s=st, e=et):
+                conform_clip(
+                    src,
+                    start=s,
+                    end=e,
+                    out_path=destination,
+                    target_res=target_res,
+                    fps=render_fps,
+                    color_filter=color_vf,
+                    zoom_rate=0.015,
+                    accel=accel,
+                    smart_crop=smart_crop,
+                    preview=preview,
+                )
+
+            segment_cache.materialize(cache_key, seg_out, render_auto_seg)
+            cap = f"Part {seg_counter+1:02d}"
+            timeline_segments.append(seg_out)
+            shot_captions.append((dur, cap))
+            drift_shot_rows.append({
+                "index": len(drift_shot_rows),
+                "timeline_start": round(curr_total, 3),
+                "duration": round(dur, 3),
+                "caption": cap,
+                "voiceover": None,
+                "voiceover_start": None,
+                "voiceover_end": None,
+                "source": {"path": str(v_path.resolve()), "start": round(st, 3), "end": round(et, 3)},
+            })
+            curr_total += dur
+            v_idx += 1
+            seg_counter += 1
 
     # Concatenate
     concat_txt = tmp_dir / "concat_list.txt"
@@ -103,25 +253,35 @@ def render(
         outro_title=outro_title,
         outro_subtitle=outro_subtitle,
         handle=handle,
-        aspect="9:16"
+        aspect="9:16",
+        black_bars=black_bars,
     )
+    if preview:
+        overlay_vf = f"scale=1080:1920:flags=fast_bilinear,{overlay_vf},scale=540:960:flags=fast_bilinear"
 
     music_file = resolve_audio(music_track) or resolve_audio("debussy_clair_de_lune.mp3")
-    waves_file = resolve_audio(sfx_track, is_sfx=True) or resolve_audio("gentle_wind_breeze.mp3", is_sfx=True)
-    audio_vf = build_audio_filter(total_dur, music_volume=0.95, sfx_volume=0.15, target_lufs=-16)
+    disable_sfx = isinstance(sfx_track, str) and sfx_track.strip().casefold() in {"none", "off", "disabled"}
+    waves_file = None if disable_sfx else (
+        resolve_audio(sfx_track, is_sfx=True) or resolve_audio("gentle_wind_breeze.mp3", is_sfx=True)
+    )
+    has_sfx = waves_file is not None
+    audio_vf = build_audio_filter(total_dur, music_volume=0.95, sfx_volume=0.15, target_lufs=-16, has_sfx=has_sfx)
 
-    out_enc_args = get_encoder_args(preference=accel, crf=18, is_segment=False)
+    out_enc_args = preview_encoder_args() if preview else get_encoder_args(preference=accel, crf=18, is_segment=False)
     mux_cmd = [
         "ffmpeg", "-y", "-v", "error",
         "-i", str(raw_master),
         "-i", str(music_file),
-        "-i", str(waves_file),
+    ]
+    if has_sfx:
+        mux_cmd.extend(["-i", str(waves_file)])
+    mux_cmd.extend([
         "-filter_complex", f"[0:v]{overlay_vf}[vout];{audio_vf}",
         "-map", "[vout]", "-map", "[aout]",
-    ]
+    ])
     mux_cmd.extend(out_enc_args)
     mux_cmd.extend([
-        "-c:a", "aac", "-b:a", "256k",
+        "-c:a", "aac", "-b:a", "128k" if preview else "256k",
         "-movflags", "+faststart",
         "-t", f"{total_dur:.2f}",
         str(output_file)
@@ -131,10 +291,35 @@ def render(
     if qc_file:
         generate_contact_sheet(output_file, qc_file, num_frames=12, aspect="9:16")
 
+    qc_res = validate_deliverable(
+        output_file,
+        expected_aspect="9:16",
+        expected_resolution=tuple(int(value) for value in target_res.split("x")),
+    )
+    finishing_manifest = None
+    finishing_package_dir = kwargs.get("finishing_package_dir")
+    if finishing_package_dir and not preview:
+        finishing_manifest = publish_finishing_package(
+            Path(finishing_package_dir),
+            project_name=kwargs.get("project_name") or title,
+            aspect="9:16",
+            resolution=target_res,
+            fps=render_fps,
+            duration=total_dur,
+            reference_mix=output_file,
+            clean_master=raw_master,
+            segments=timeline_segments,
+            shot_rows=drift_shot_rows,
+            music=Path(music_file) if music_file else None,
+            ambience=Path(waves_file) if waves_file else None,
+        )
+
     shutil.rmtree(tmp_dir, ignore_errors=True)
-    qc_res = validate_deliverable(output_file, expected_aspect="9:16")
     return {
         "output_file": str(output_file),
         "qc_file": str(qc_file) if qc_file else None,
-        "qc_validation": qc_res
+        "qc_validation": qc_res,
+        "preview": preview,
+        "segment_cache": segment_cache.stats(),
+        "finishing_manifest": str(finishing_manifest) if finishing_manifest else None,
     }

@@ -1,0 +1,86 @@
+schema_version: 1
+strategy: ../strategy.yaml
+workspace_root: ../..
+
+baseline:
+  id: viewer-baseline-2026-09-30
+  created_at: "2026-09-30"
+  cohort: Current portrait short-form outputs
+  method: Expert proxy review using representative frame, audio, recipe, and media inspection
+  limitations:
+    - This is an expert-proxy baseline, not a substitute for a target-viewer panel.
+    - No platform retention, completion, save, or share analytics were available.
+    - Scores should be replaced or supplemented with at least five blinded target viewers.
+
+videos:
+  - id: lboro-solo-sunday
+    title: The Art of Solo Sundays
+    pillar: practical_solo_living
+    project: projects/travel/loughborough/lboro_town_walks_solo_sunday.yaml
+    output: edit/reels_9x16/lboro_town_walks_solo_sunday.mp4
+    duration_seconds: 83.8
+    reviews:
+      - reviewer_id: phase0-expert-proxy
+        reviewer_type: expert_proxy
+        scores:
+          quality: 7.2
+          engagement: 6.0
+          background_music: 7.7
+          viewer_usefulness: 6.0
+        evidence:
+          strengths: Consistent identity, reflective concept, and technically controlled mix.
+          weaknesses: Long runtime, small captions, and several visually ordinary retail or street shots.
+
+  - id: canterbury-living-archive
+    title: The Living Archive
+    pillar: hidden_history_perspective
+    project: projects/travel/canterbury/canterbury_ancient_stone_vs_modern_pressure.yaml
+    output: edit/reels_9x16/canterbury_ancient_stone_vs_modern_pressure.mp4
+    duration_seconds: 71.0
+    reviews:
+      - reviewer_id: phase0-expert-proxy
+        reviewer_type: expert_proxy
+        scores:
+          quality: 7.8
+          engagement: 6.9
+          background_music: 8.1
+          viewer_usefulness: 6.6
+        evidence:
+          strengths: Strong architecture, coherent historic theme, and music that supports the setting.
+          weaknesses: Runtime remains high and the story omits named landmarks and sourced historical detail.
+
+  - id: kolkata-five-thousand-mile-silence
+    title: The 5,000-Mile Silence
+    pillar: migration_identity
+    project: projects/travel/kolkata/kolkata_to_lboro_5000_mile_silence.yaml
+    output: edit/reels_9x16/kolkata_to_lboro_5000_mile_silence.mp4
+    duration_seconds: 66.0
+    reviews:
+      - reviewer_id: phase0-expert-proxy
+        reviewer_type: expert_proxy
+        scores:
+          quality: 7.4
+          engagement: 6.7
+          background_music: 8.0
+          viewer_usefulness: 6.4
+        evidence:
+          strengths: Clearest emotional journey and a coherent departure-to-arrival progression.
+          weaknesses: Some dark or generic transit imagery and limited practical relocation value.
+
+  - id: ramsgate-beat-reel
+    title: Canterbury to Ramsgate
+    pillar: reflective_local_travel
+    project: projects/travel/ramsgate/ramsgate_photo_dump_beat_reel.yaml
+    output: edit/reels_9x16/ramsgate_photo_dump_beat_reel.mp4
+    duration_seconds: 17.5
+    reviews:
+      - reviewer_id: phase0-expert-proxy
+        reviewer_type: expert_proxy
+        scores:
+          quality: 7.7
+          engagement: 7.7
+          background_music: 8.3
+          viewer_usefulness: 5.4
+        evidence:
+          strengths: Best retention-oriented duration, consistent photo treatment, and effective beat-led energy.
+          weaknesses: Templated framing and little information beyond the visual journey.

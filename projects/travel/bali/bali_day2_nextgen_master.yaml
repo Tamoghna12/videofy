@@ -1,0 +1,322 @@
+recipe_version: 2
+name: "Bali Day 2 — Nusa Penida Next-Gen Documentary"
+description: "Next-Gen 16:9 travel documentary of Nusa Penida powered by decoupled Multi-Clip Scene Blocks, beat-snapped B-roll sub-cuts, native beat-staggered diptych/triptych collages, 2x supersampled sub-pixel motion, and two-stage adaptive color normalization."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+overlay_style: "diary"
+adaptive_color: true
+
+editorial:
+  audience:
+    primary: "Travelers, coastal explorers, and adventure seekers discovering Nusa Penida"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience the raw limestone cliffs, surging turquoise waters, and sacred horizons of Nusa Penida through dynamic multi-clip B-roll storytelling and authentic first-person narration."
+  hook:
+    primary: "We boarded the fast boat early from Sanur, racing across open sapphire water toward the rugged cliffs of Nusa Penida."
+    alternatives:
+      - "Crossing the Badung Strait to the wild limestone ridges of Nusa Penida."
+      - "From the fast boat spray to the four-hundred-meter drop of Kelingking cliff."
+  payoff: "We made it back to the mainland as the sunset turned the sky golden, carrying the salt and wind of the islands with us."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Some places are too immense for photographs; you have to stand on the cliff edge and feel the ocean spray on your face."
+  target_duration_seconds: 102
+
+footage_dir: "D:/Bali/day2/photos"
+output_file: "D:/Bali/day2/output/bali_day2_nextgen_master.mp4"
+qc_file: "D:/Bali/day2/output/qc_sheet_bali_day2_nextgen.png"
+
+grade: "maritime_film"
+lut: "auto"
+vignette: 0.24
+film_grain: 2.8
+smart_crop: true
+border_style: "cinema"
+camera_motion: "auto"
+optical_flow: true
+motion_blur: true
+
+voice_sample: "conversational"
+voiceover_speed: 0.93
+
+native_audio:
+  enabled: true
+  volume: 0.95
+  duck: 0.55
+  j_lead: 0.5
+  l_tail: 0.4
+  highpass_hz: 135
+  target_mean_db: -30.0
+  max_gain_db: 16.0
+  sfx_floor_ratio: 0.22
+  gap_fill: true
+
+music: "tropical_guitar_keys.mp3"
+music_volume: 0.78
+music_duck_ratio: 0.45
+music_lowshelf_db: -8.5
+sfx: "ocean_waves_crashing.mp3"
+sfx_volume: 0.14
+sfx_cues: true
+cue_volume: 0.72
+audio_qc: true
+music_rights:
+  asset: "tropical_guitar_keys.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog-bgm"
+max_duration: 106.0
+
+title: "NUSA PENIDA // DAY 2"
+subtitle: "Next-Gen Edition • Cliffs & Waves of the Badung Strait 🌊"
+outro_title: "NUSA PENIDA ODYSSEY"
+outro_subtitle: "Follow the journey • @tamoghna.travels"
+handle: "@tamoghna.travels"
+
+shots:
+  # =========================================================================
+  # ACT I: SANUR DEPARTURE & CROSSING THE BADUNG STRAIT
+  # Scene 1: Multi-Clip B-Roll Scene Block (3 beat-snapped cuts under 1 hook!)
+  # =========================================================================
+  - place: "BADUNG STRAIT // FAST BOAT CROSSING"
+    date: "21 OCT 2026"
+    caption: "Sanur Departure & Racing Across the Sapphire Strait"
+    music: "tropical_guitar_keys.mp3"
+    music_speed: 1.08
+    music_mood: "bright"
+    music_crossfade: 1.6
+    voiceover: "We boarded the fast boat early from Sanur, racing across open sapphire water toward the rugged cliffs of Nusa Penida."
+    clips:
+      - file: "20261021_070830.jpg"
+        start: 0.0
+        end: 3.4
+        camera_motion: "pan_right"
+      - file: "D:/Bali/day2/vids/20261021_074829.mp4"
+        auto_window: true
+        duration: 3.8
+        speed_ramp: "fast_in"
+      - file: "D:/Bali/day2/vids/20261021_084544.mp4"
+        start: 2.0
+        end: 6.2
+        speed_ramp: "smooth_decel"
+
+  # Scene 2: Native Beat-Staggered Triptych Collage of Harbor Arrival
+  - place: "NUSA PENIDA // HARBOR PIER"
+    date: "21 OCT 2026"
+    caption: "Harbor Arrival • Sunny Horizons & Island Ferry"
+    music: "island_ukulele_breeze.mp3"
+    music_speed: 1.06
+    music_mood: "bright"
+    music_crossfade: 1.6
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "portra_portrait"
+    cards:
+      - "20261021_084625.jpg"
+      - "20261021_084707.jpg"
+      - "20261021_084810.jpg"
+    start: 0.0
+    end: 5.2
+    transition: "dip_black"
+    transition_duration: 0.4
+
+  # =========================================================================
+  # ACT II: ANGEL'S BILLABONG & BROKEN BEACH (PASIH UUG)
+  # Scene 3: Multi-Clip Scene Block (Live Billabong Surf + Arch Video + Cove)
+  # =========================================================================
+  - place: "ANGEL'S BILLABONG // PASIH UUG"
+    date: "21 OCT 2026"
+    caption: "Emerald Tidal Pool & The Natural Stone Arch"
+    voiceover: "Walking along the limestone edge, the turquoise ocean surged through a massive natural stone arch carved by centuries of waves."
+    transition: "whip_left"
+    transition_duration: 0.4
+    clips:
+      - file: "D:/Bali/day2/vids/20261021_101654.mp4"
+        auto_window: true
+        duration: 3.6
+        speed_ramp: "hero_slowmo"
+      - file: "20261021_102112.jpg"
+        start: 0.0
+        end: 3.4
+        camera_motion: "pull_out"
+      - file: "D:/Bali/day2/vids/20261021_104059.mp4"
+        start: 1.0
+        end: 5.2
+        speed_ramp: "whip"
+
+  # Scene 4: Native Beat-Staggered Diptych + Live Broken Beach Panorama
+  - place: "BROKEN BEACH // LIMESTONE ARCH"
+    date: "21 OCT 2026"
+    caption: "Pasih Uug Overlook • Surging Turquoise Cove"
+    music: "island_ukulele_breeze.mp3"
+    music_speed: 0.96
+    music_mood: "warm"
+    music_crossfade: 1.4
+    voiceover: "Every wave echoed inside the canyon walls, turning the cove into a swirling cauldron of white foam and deep blue water."
+    clips:
+      - file: "D:/Bali/day2/vids/20261021_103358.mp4"
+        auto_window: true
+        duration: 3.6
+        speed_ramp: "smooth_decel"
+      - file: "20261021_105349.jpg"
+        start: 0.0
+        end: 3.4
+        camera_motion: "tilt_up"
+      - file: "D:/Bali/day2/vids/20261021_105822.mp4"
+        auto_window: true
+        duration: 4.0
+
+  # Scene 5: Beat-Staggered Diptych Portrait Card (Broken Beach Family Moments)
+  - place: "BROKEN BEACH // OVERLOOK"
+    date: "21 OCT 2026"
+    caption: "Cliffside Memories Above the Arch"
+    layout: "diptych"
+    border_style: "cinema"
+    grade: "portra_portrait"
+    cards:
+      - "20261021_103331.jpg"
+      - "20261021_105111.jpg"
+    start: 0.0
+    end: 4.8
+    transition: "dip_black"
+    transition_duration: 0.35
+
+  # =========================================================================
+  # ACT III: THE JURASSIC VISTA — KELINGKING T-REX CLIFF
+  # Scene 6: Multi-Clip Scene Block (Hero T-Rex Cliff + Live Cliff Pan + Surf)
+  # =========================================================================
+  - place: "KELINGKING // JURASSIC VISTA"
+    date: "21 OCT 2026"
+    caption: "The Iconic T-Rex Cliff & Four-Hundred-Meter Drop"
+    music: "bali_angklung_traditional.mp3"
+    music_speed: 0.95
+    music_mood: "warm"
+    music_crossfade: 1.8
+    grade: "summer_radiance"
+    voiceover: "Standing at the edge of Kelingking cliff, looking down at the iconic T-Rex head formation... photos will never do this scale justice."
+    transition: "zoom_in"
+    transition_duration: 0.45
+    clips:
+      - file: "20261021_120115.jpg"
+        start: 0.0
+        end: 3.8
+        camera_motion: "pull_out"
+      - file: "D:/Bali/day2/vids/20261021_120056.mp4"
+        start: 0.5
+        end: 4.5
+        speed_ramp: "hero_slowmo"
+      - file: "D:/Bali/day2/vids/20261021_120940.mp4"
+        auto_window: true
+        duration: 3.8
+        speed_ramp: "smooth_decel"
+
+  # Scene 7: Beat-Staggered Triptych of Kelingking Ridge Portraits
+  - place: "KELINGKING // HIGHLAND RIDGE"
+    date: "21 OCT 2026"
+    caption: "Family Portraits Along the Spine of Kelingking"
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "portra_portrait"
+    cards:
+      - "20261021_120502.jpg"
+      - "20261021_120741.jpg"
+      - "20261021_120840.jpg"
+    start: 0.0
+    end: 5.5
+    transition: "dip_black"
+    transition_duration: 0.35
+
+  # =========================================================================
+  # ACT IV: ISLAND SERENITY — CRYSTAL BAY & MOUNT AGUNG
+  # Scene 8: Multi-Clip Scene Block (Shrines + Live Crystal Bay + Mount Agung)
+  # =========================================================================
+  - place: "CRYSTAL BAY // MOUNT AGUNG HORIZON"
+    date: "21 OCT 2026"
+    caption: "Quiet Waters of Crystal Bay & Mount Agung Volcano"
+    music: "island_ukulele_warm.mp3"
+    music_speed: 0.94
+    music_mood: "warm"
+    music_crossfade: 1.8
+    voiceover: "After hours on cliff ridges, dipping our feet into the quiet crystal waters while Mount Agung loomed across the strait felt surreal."
+    transition: "dissolve"
+    transition_duration: 0.45
+    clips:
+      - file: "20261021_140647.jpg"
+        start: 0.0
+        end: 3.5
+        camera_motion: "pan_left"
+      - file: "D:/Bali/day2/vids/20261021_141557.mp4"
+        auto_window: true
+        duration: 4.0
+        speed_ramp: "hero_slowmo"
+      - file: "D:/Bali/day2/vids/20261021_151457.mp4"
+        auto_window: true
+        duration: 3.8
+        speed_ramp: "fast_out"
+
+  # Scene 9: Gallery Matte Frame — Moored Speedboats & Mount Agung Volcano
+  - place: "NUSA PENIDA // VOLCANO STRAIT"
+    date: "21 OCT 2026"
+    caption: "Moored Speedboats Under the Shadow of Mount Agung"
+    layout: "gallery_matte"
+    border_style: "cinema"
+    cards:
+      - "20261021_151611.jpg"
+    start: 0.0
+    end: 4.5
+    transition: "dip_black"
+    transition_duration: 0.35
+
+  # =========================================================================
+  # ACT V: MAINLAND RETURN, GOLDEN SUNSET & NEON NIGHT
+  # Scene 10: Multi-Clip Scene Block (Pier Return + Golden Chariot + Night Drive)
+  # =========================================================================
+  - place: "KUTA // GOLDEN SUNSET & NEON NIGHT"
+    date: "21 OCT 2026"
+    caption: "Mainland Return, Gatotkaca Monument & Kuta Nightlife"
+    music: "sunset_lofi_guitar.mp3"
+    music_speed: 0.98
+    music_mood: "warm"
+    music_crossfade: 1.8
+    grade: "kodak_gold_hour"
+    vignette: 0.32
+    voiceover: "We made it back to the mainland as the sunset turned the sky golden, carrying the salt and wind of the islands with us."
+    transition: "fadewhite"
+    transition_duration: 0.4
+    clips:
+      - file: "20261021_163009.jpg"
+        start: 0.0
+        end: 3.6
+        camera_motion: "pull_out"
+      - file: "D:/Bali/day2/vids/20261021_173004.mp4"
+        auto_window: true
+        duration: 4.0
+        speed_ramp: "smooth_decel"
+      - file: "D:/Bali/day2/vids/20261021_192332.mp4"
+        grade: "cinestill_night"
+        start: 4.0
+        end: 8.5
+        speed_ramp: "fast_in"
+        native_audio: false
+
+  # Scene 11: Closing Beat-Staggered Diptych Finale
+  - place: "DOWNTOWN BALI // FINALE"
+    date: "21 OCT 2026"
+    caption: "Golden Chariot & Neon Wings Finale"
+    music: "sunset_lofi_chill_melody.mp3"
+    music_speed: 1.07
+    music_mood: "driving"
+    music_crossfade: 1.5
+    layout: "diptych"
+    border_style: "cinema"
+    grade: "cinestill_night"
+    vignette: 0.32
+    cards:
+      - "20261021_173102.jpg"
+      - "20261021_201928.jpg"
+    start: 0.0
+    end: 5.0
+    transition: "dip_black"
+    transition_duration: 0.35

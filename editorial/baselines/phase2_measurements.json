@@ -1,0 +1,932 @@
+{
+  "measured_at_utc": "2026-10-03T20:49:50.531916+00:00",
+  "method": "Paired local render measurement plus deterministic script diagnostics",
+  "limitations": [
+    "Hook/payoff alignment is word overlap, not semantic or audience validation.",
+    "Baseline MP4s may predate their current recipes; hashes identify both independently.",
+    "Runtime and loudness do not establish a viewer-quality score or retention improvement.",
+    "No audience ratings are generated or altered by this tool."
+  ],
+  "projects": [
+    {
+      "project": "lboro_town_walks_solo_sunday",
+      "baseline": {
+        "recipe": "projects/lboro_town_walks_solo_sunday.yaml",
+        "recipe_sha256": "897d449e723a93e1133686dc3791a5f89f7b346a13b3f4d56b04a9368ef3a1b4",
+        "plan": {
+          "project_name": "Loughborough Town Walk: The Art of Solo Sundays",
+          "target_duration_seconds": 55.0,
+          "projected_duration_seconds": 76.12,
+          "target_word_budget": 138,
+          "actual_word_count": 144,
+          "estimated_speech_seconds": 65.1,
+          "hook_alignment": 0.071,
+          "payoff_alignment": 0.0,
+          "beats": [
+            {
+              "index": 0,
+              "role": "hook",
+              "start_seconds": 0.0,
+              "duration_seconds": 7.5,
+              "source_duration_seconds": 7.5,
+              "speech_seconds": 6.08,
+              "word_count": 13,
+              "caption": "VICTORIAN TERRACES // AUTUMN AFTERNOON",
+              "voiceover": "There is a quiet art... [pause 450ms] to spending a Sunday completely alone, in Loughborough[[Luff-bruh]]."
+            },
+            {
+              "index": 1,
+              "role": "context",
+              "start_seconds": 7.5,
+              "duration_seconds": 9.26,
+              "source_duration_seconds": 7.5,
+              "speech_seconds": 8.06,
+              "word_count": 18,
+              "caption": "AVENUE WALK // TOWARD TOWN",
+              "voiceover": "When you spend sixty hours a week buried in research... [pause 500ms] your mind craves the rhythm of leaves underfoot."
+            },
+            {
+              "index": 2,
+              "role": "context",
+              "start_seconds": 16.76,
+              "duration_seconds": 7.96,
+              "source_duration_seconds": 7.0,
+              "speech_seconds": 6.76,
+              "word_count": 15,
+              "caption": "THE GRIFFIN GATEWAY // HIGH STREET",
+              "voiceover": "Stepping into the high street... [pause 400ms] where centuries of footsteps have smoothed the exact same stones."
+            },
+            {
+              "index": 3,
+              "role": "development",
+              "start_seconds": 24.72,
+              "duration_seconds": 9.16,
+              "source_duration_seconds": 7.0,
+              "speech_seconds": 7.96,
+              "word_count": 19,
+              "caption": "TOWN HALL SQUARE // MARKET PLACE",
+              "voiceover": "The clock tower stands like an unhurried anchor... [breath] reminding you that time doesn't always have to be rushed."
+            },
+            {
+              "index": 4,
+              "role": "development",
+              "start_seconds": 33.88,
+              "duration_seconds": 9.68,
+              "source_duration_seconds": 7.0,
+              "speech_seconds": 8.48,
+              "word_count": 19,
+              "caption": "CHURCH GATE // HISTORIC CORNER",
+              "voiceover": "In a foreign country, you learn to observe without needing to speak... [pause 450ms] feeling connected simply by sharing the air."
+            },
+            {
+              "index": 5,
+              "role": "development",
+              "start_seconds": 43.56,
+              "duration_seconds": 8.41,
+              "source_duration_seconds": 7.5,
+              "speech_seconds": 7.21,
+              "word_count": 16,
+              "caption": "TWILIGHT ARRIVAL // SAINSBURY'S",
+              "voiceover": "As deep blue twilight settles over Leicestershire[[Lester-sheer]]... [pause 450ms] the walk winds down with an ordinary evening ritual."
+            },
+            {
+              "index": 6,
+              "role": "insight",
+              "start_seconds": 51.97,
+              "duration_seconds": 6.71,
+              "source_duration_seconds": 4.7,
+              "speech_seconds": 5.51,
+              "word_count": 12,
+              "caption": "GROCERY AISLES // A TASTE OF HOME",
+              "voiceover": "Picking up groceries... [pause 350ms] flavours that bridge five thousand miles back to Kolkata[[Cole-cutta]]."
+            },
+            {
+              "index": 7,
+              "role": "insight",
+              "start_seconds": 58.68,
+              "duration_seconds": 6.78,
+              "source_duration_seconds": 6.0,
+              "speech_seconds": 5.58,
+              "word_count": 12,
+              "caption": "SELF-CHECKOUT // DAILY RHYTHMS",
+              "voiceover": "Scanning the evening basket... [pause 350ms] surrounded by the gentle, familiar hum of community."
+            },
+            {
+              "index": 8,
+              "role": "payoff",
+              "start_seconds": 65.46,
+              "duration_seconds": 10.66,
+              "source_duration_seconds": 7.0,
+              "speech_seconds": 9.46,
+              "word_count": 20,
+              "caption": "CONTACTLESS TAP // BELONGING",
+              "voiceover": "A simple card tap... [pause 500ms] You step into the cool evening air, knowing you are no longer visiting. [pause 350ms] You live here."
+            }
+          ],
+          "warnings": [
+            "Projected story is 21.1s over the 55.0s target",
+            "Narration has 144 words; target budget is approximately 138",
+            "The declared primary hook is not clearly delivered in the opening voiceover",
+            "The ending voiceover has weak lexical alignment with the declared payoff",
+            "One or more voiceovers require held frames beyond their selected source ranges"
+          ],
+          "recommendations": [
+            "Recover approximately 21.1s by tightening long voiceovers and/or their visual holds",
+            "Rewrite the first spoken line around the declared primary hook",
+            "Make the final one or two lines explicitly resolve the opening promise",
+            "Select longer source ranges or tighten the affected narration"
+          ],
+          "duration_delta_seconds": 21.12
+        },
+        "render": {
+          "path": "edit/instagram_9x16/lboro_town_walks_solo_sunday.mp4",
+          "sha256": "636b2761da73ebf875dc92457bff06194a75ef548e08929c119fad1041b54bad",
+          "duration_seconds": 83.833333,
+          "width": 1080,
+          "height": 1920,
+          "fps": "24/1",
+          "video_codec": "h264",
+          "video_encoder": "Lavc62.28.102 h264_qsv",
+          "audio_codec": "aac",
+          "integrated_lufs": -16.0,
+          "true_peak_dbtp": -1.5
+        }
+      },
+      "candidate": {
+        "recipe": "projects/phase2/lboro_town_walks_solo_sunday.yaml",
+        "recipe_sha256": "4510a7c14c0e781f4940324bfd9a25c1dbb2d42ebc310f3a667fcc2d1ad71995",
+        "plan": {
+          "project_name": "Solo Sundays: One Familiar Route",
+          "target_duration_seconds": 55.0,
+          "projected_duration_seconds": 38.82,
+          "target_word_budget": 138,
+          "actual_word_count": 81,
+          "estimated_speech_seconds": 34.91,
+          "hook_alignment": 1.0,
+          "payoff_alignment": 0.769,
+          "beats": [
+            {
+              "index": 0,
+              "role": "hook",
+              "start_seconds": 0.0,
+              "duration_seconds": 4.5,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.03,
+              "word_count": 9,
+              "caption": "NEW TOWN // START HERE",
+              "voiceover": "New town, lonely Sunday? Start with one familiar route."
+            },
+            {
+              "index": 1,
+              "role": "context",
+              "start_seconds": 4.5,
+              "duration_seconds": 5.0,
+              "source_duration_seconds": 5.0,
+              "speech_seconds": 4.65,
+              "word_count": 11,
+              "caption": "LEAVE THE DESK",
+              "voiceover": "After a week at my desk, I needed somewhere to go."
+            },
+            {
+              "index": 2,
+              "role": "context",
+              "start_seconds": 9.5,
+              "duration_seconds": 4.95,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.65,
+              "word_count": 11,
+              "caption": "CHOOSE A SHORT WALK",
+              "voiceover": "I walked into Loughborough, without turning the afternoon into another task."
+            },
+            {
+              "index": 3,
+              "role": "development",
+              "start_seconds": 14.45,
+              "duration_seconds": 5.06,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.76,
+              "word_count": 11,
+              "caption": "NOTICE ONE THING",
+              "voiceover": "The same streets started to feel familiar. That small change mattered."
+            },
+            {
+              "index": 4,
+              "role": "development",
+              "start_seconds": 19.51,
+              "duration_seconds": 5.6,
+              "source_duration_seconds": 5.6,
+              "speech_seconds": 5.16,
+              "word_count": 12,
+              "caption": "PICK A FAMILIAR STOP",
+              "voiceover": "Try a short walk and one stop you enjoy. Keep it simple."
+            },
+            {
+              "index": 5,
+              "role": "insight",
+              "start_seconds": 25.11,
+              "duration_seconds": 4.95,
+              "source_duration_seconds": 4.7,
+              "speech_seconds": 4.65,
+              "word_count": 11,
+              "caption": "BRING SOMETHING HOME",
+              "voiceover": "For me, that stop was groceries for a meal from home."
+            },
+            {
+              "index": 6,
+              "role": "insight",
+              "start_seconds": 30.06,
+              "duration_seconds": 4.5,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 3.05,
+              "word_count": 7,
+              "caption": "RETURN NEXT SUNDAY",
+              "voiceover": "Belonging takes repetition. Choose one local ritual,"
+            },
+            {
+              "index": 7,
+              "role": "payoff",
+              "start_seconds": 34.56,
+              "duration_seconds": 4.26,
+              "source_duration_seconds": 4.0,
+              "speech_seconds": 3.96,
+              "word_count": 9,
+              "caption": "GIVE IT TIME",
+              "voiceover": "and give it another Sunday. You can start small."
+            }
+          ],
+          "warnings": [],
+          "recommendations": [],
+          "duration_delta_seconds": -16.18
+        },
+        "render": {
+          "path": "edit/phase2/lboro_town_walks_solo_sunday.mp4",
+          "sha256": "3e162d89f437b76cd90e515e4122ac7c90355f8789928be25c09f8f9fd70d335",
+          "duration_seconds": 43.75,
+          "width": 1080,
+          "height": 1920,
+          "fps": "24/1",
+          "video_codec": "h264",
+          "video_encoder": "Lavc62.28.102 h264_qsv",
+          "audio_codec": "aac",
+          "integrated_lufs": -16.0,
+          "true_peak_dbtp": -2.4
+        },
+        "independent_transcription": [
+          {
+            "start": 0.0,
+            "end": 6.2,
+            "text": "Newtown, lonely Sunday, start with one familiar route."
+          },
+          {
+            "start": 6.2,
+            "end": 10.36,
+            "text": "After a week at my desk, I needed somewhere to go."
+          },
+          {
+            "start": 10.36,
+            "end": 16.54,
+            "text": "I walked into Lafbra, without turning the afternoon into another task."
+          },
+          {
+            "start": 16.54,
+            "end": 22.64,
+            "text": "The same streets started to feel familiar, that small change mattered."
+          },
+          {
+            "start": 22.64,
+            "end": 28.16,
+            "text": "Try a short walk and one stop you enjoy, keep it simple."
+          },
+          {
+            "start": 28.16,
+            "end": 33.76,
+            "text": "For me, that stop was groceries for a meal from home."
+          },
+          {
+            "start": 33.76,
+            "end": 41.8,
+            "text": "Belonging takes repetition, choose one local ritual, and give it another Sunday, you can"
+          },
+          {
+            "start": 41.8,
+            "end": 42.6,
+            "text": "start small."
+          }
+        ]
+      },
+      "comparison": {
+        "duration_reduction_seconds": 40.08,
+        "duration_reduction_percent": 47.8,
+        "candidate_within_55_seconds": true,
+        "word_reduction": 63,
+        "candidate_plan_warnings": []
+      }
+    },
+    {
+      "project": "canterbury_ancient_stone_vs_modern_pressure",
+      "baseline": {
+        "recipe": "projects/canterbury_ancient_stone_vs_modern_pressure.yaml",
+        "recipe_sha256": "949214231c1daeeab1d2696b67fca267b06e858efabb24d97e2fb9d90f8eff63",
+        "plan": {
+          "project_name": "The Living Archive: 900-Year-Old Stone vs Modern Pressure",
+          "target_duration_seconds": 55.0,
+          "projected_duration_seconds": 58.99,
+          "target_word_budget": 138,
+          "actual_word_count": 112,
+          "estimated_speech_seconds": 48.24,
+          "hook_alignment": 0.133,
+          "payoff_alignment": 0.115,
+          "beats": [
+            {
+              "index": 0,
+              "role": "hook",
+              "start_seconds": 0.0,
+              "duration_seconds": 6.5,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 5.16,
+              "word_count": 12,
+              "caption": "CANTERBURY GARDENS // AUTUMN REFLECTION",
+              "voiceover": "Whenever academic deadlines feel crushing... I walk past this nine-hundred-year-old stone wall."
+            },
+            {
+              "index": 1,
+              "role": "context",
+              "start_seconds": 6.5,
+              "duration_seconds": 8.03,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 6.83,
+              "word_count": 16,
+              "caption": "ROMAN CITY WALLS // ANCIENT BULWARK",
+              "voiceover": "I spent years studying digital algorithms... Yet this medieval masonry, taught me far more about endurance."
+            },
+            {
+              "index": 2,
+              "role": "context",
+              "start_seconds": 14.53,
+              "duration_seconds": 7.7,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 6.5,
+              "word_count": 15,
+              "caption": "FLINT AND MORTAR // CENTURIES OF SILENCE",
+              "voiceover": "Look closely at this flint... Wars, plagues, and empires \u2014 all washed against these exact stones."
+            },
+            {
+              "index": 3,
+              "role": "development",
+              "start_seconds": 22.23,
+              "duration_seconds": 7.63,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 6.43,
+              "word_count": 15,
+              "caption": "HISTORIC PARAPETS // SUNLIT DEFENCE",
+              "voiceover": "The people who laid these foundations had their own panics... The wall, outlived them all."
+            },
+            {
+              "index": 4,
+              "role": "development",
+              "start_seconds": 29.86,
+              "duration_seconds": 7.23,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 6.03,
+              "word_count": 14,
+              "caption": "TIMBER HERITAGE // MEDIEVAL LANES",
+              "voiceover": "Medieval timber framing... that learned to bend with the winter storms, rather than break."
+            },
+            {
+              "index": 5,
+              "role": "insight",
+              "start_seconds": 37.09,
+              "duration_seconds": 6.5,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 4.76,
+              "word_count": 11,
+              "caption": "COBBLESTONE PATHWAYS // HISTORIC SCALE",
+              "voiceover": "Walking these cobblestones... puts your modern urgency into true historical perspective."
+            },
+            {
+              "index": 6,
+              "role": "insight",
+              "start_seconds": 43.59,
+              "duration_seconds": 6.5,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 4.83,
+              "word_count": 11,
+              "caption": "WALL PROMENADE // DRIFTING AMBER",
+              "voiceover": "Endurance isn't sprinted... It is built patiently, stone by heavy stone."
+            },
+            {
+              "index": 7,
+              "role": "payoff",
+              "start_seconds": 50.09,
+              "duration_seconds": 8.9,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 7.7,
+              "word_count": 18,
+              "caption": "CANTERBURY SPIRES // QUIET RESOLVE",
+              "voiceover": "Take a breath, and return to your work... If stone stands for nine centuries, you can survive today."
+            }
+          ],
+          "warnings": [
+            "Projected story is 4.0s over the 55.0s target",
+            "The declared primary hook is not clearly delivered in the opening voiceover",
+            "The ending voiceover has weak lexical alignment with the declared payoff",
+            "One or more voiceovers require held frames beyond their selected source ranges"
+          ],
+          "recommendations": [
+            "Recover approximately 4.0s by tightening long voiceovers and/or their visual holds",
+            "Rewrite the first spoken line around the declared primary hook",
+            "Make the final one or two lines explicitly resolve the opening promise",
+            "Select longer source ranges or tighten the affected narration"
+          ],
+          "duration_delta_seconds": 3.99
+        },
+        "render": {
+          "path": "edit/instagram_9x16/canterbury_ancient_stone_vs_modern_pressure.mp4",
+          "sha256": "f667f53ab02da19b46bad9bc904a42d42ea3bf017dc78e95f0a25a3c3aa86a2b",
+          "duration_seconds": 70.96,
+          "width": 1080,
+          "height": 1920,
+          "fps": "24/1",
+          "video_codec": "h264",
+          "video_encoder": "Lavc62.28.102 h264_qsv",
+          "audio_codec": "aac",
+          "integrated_lufs": -16.0,
+          "true_peak_dbtp": -1.6
+        }
+      },
+      "candidate": {
+        "recipe": "projects/phase2/canterbury_ancient_stone_vs_modern_pressure.yaml",
+        "recipe_sha256": "482f78b90e618c6982dba5e9df26e182fb9f8c62f6ff98e25991aa248aa6ff5a",
+        "plan": {
+          "project_name": "Canterbury: A Walk Between Deadlines",
+          "target_duration_seconds": 55.0,
+          "projected_duration_seconds": 38.9,
+          "target_word_budget": 138,
+          "actual_word_count": 84,
+          "estimated_speech_seconds": 35.93,
+          "hook_alignment": 1.0,
+          "payoff_alignment": 0.769,
+          "beats": [
+            {
+              "index": 0,
+              "role": "hook",
+              "start_seconds": 0.0,
+              "duration_seconds": 5.0,
+              "source_duration_seconds": 5.0,
+              "speech_seconds": 4.36,
+              "word_count": 10,
+              "caption": "CANTERBURY // STEP OUTSIDE",
+              "voiceover": "Deadline taking over your day? Step outside for ten minutes."
+            },
+            {
+              "index": 1,
+              "role": "context",
+              "start_seconds": 5.0,
+              "duration_seconds": 5.0,
+              "source_duration_seconds": 5.0,
+              "speech_seconds": 4.47,
+              "word_count": 11,
+              "caption": "LEAVE THE DESK",
+              "voiceover": "In Canterbury, I traded another hour of staring at a screen"
+            },
+            {
+              "index": 2,
+              "role": "development",
+              "start_seconds": 10.0,
+              "duration_seconds": 5.06,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.76,
+              "word_count": 11,
+              "caption": "NOTICE THE TEXTURE",
+              "voiceover": "for a walk beside these walls. I noticed the flint first."
+            },
+            {
+              "index": 3,
+              "role": "development",
+              "start_seconds": 15.06,
+              "duration_seconds": 4.73,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.43,
+              "word_count": 10,
+              "caption": "SLOW DOWN",
+              "voiceover": "Then the light, and the sound of footsteps. Ordinary things."
+            },
+            {
+              "index": 4,
+              "role": "development",
+              "start_seconds": 19.79,
+              "duration_seconds": 4.88,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.58,
+              "word_count": 11,
+              "caption": "TAKE IN THE STREET",
+              "voiceover": "The city gave me something to look at besides unfinished work."
+            },
+            {
+              "index": 5,
+              "role": "insight",
+              "start_seconds": 24.67,
+              "duration_seconds": 4.95,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.65,
+              "word_count": 11,
+              "caption": "CHOOSE ONE NEXT STEP",
+              "voiceover": "If you try this, choose your next small task before returning."
+            },
+            {
+              "index": 6,
+              "role": "insight",
+              "start_seconds": 29.62,
+              "duration_seconds": 4.55,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.25,
+              "word_count": 10,
+              "caption": "KEEP IT MANAGEABLE",
+              "voiceover": "The deadline is still there. Return to one manageable task,"
+            },
+            {
+              "index": 7,
+              "role": "payoff",
+              "start_seconds": 34.17,
+              "duration_seconds": 4.73,
+              "source_duration_seconds": 4.0,
+              "speech_seconds": 4.43,
+              "word_count": 10,
+              "caption": "START THERE",
+              "voiceover": "not the whole mountain. For me, that made starting easier."
+            }
+          ],
+          "warnings": [],
+          "recommendations": [],
+          "duration_delta_seconds": -16.1
+        },
+        "render": {
+          "path": "edit/phase2/canterbury_ancient_stone_vs_modern_pressure.mp4",
+          "sha256": "e4187b13d2625e56b12fbaec1825a1dc657b7539e46b3c0c7ecce4f00e51c525",
+          "duration_seconds": 47.083333,
+          "width": 1080,
+          "height": 1920,
+          "fps": "24/1",
+          "video_codec": "h264",
+          "video_encoder": "Lavc62.28.102 h264_qsv",
+          "audio_codec": "aac",
+          "integrated_lufs": -15.8,
+          "true_peak_dbtp": -2.1
+        },
+        "independent_transcription": [
+          {
+            "start": 0.0,
+            "end": 6.0600000000000005,
+            "text": "Deadline taking over your day, step outside for 10 minutes."
+          },
+          {
+            "start": 6.0600000000000005,
+            "end": 12.16,
+            "text": "In Canterbury, I traded another hour of steering at a screen."
+          },
+          {
+            "start": 12.16,
+            "end": 19.78,
+            "text": "For a walk beside these walls, I noticed the flint first, then the light and the sound"
+          },
+          {
+            "start": 19.78,
+            "end": 23.900000000000002,
+            "text": "of footsteps, ordinary things."
+          },
+          {
+            "start": 23.900000000000002,
+            "end": 29.66,
+            "text": "The city gave me something to look at, besides unfinished work."
+          },
+          {
+            "start": 29.66,
+            "end": 35.5,
+            "text": "If you try this, choose your next small task before returning."
+          },
+          {
+            "start": 35.5,
+            "end": 41.1,
+            "text": "The Deadline is still there, return to one manageable task."
+          },
+          {
+            "start": 41.1,
+            "end": 46.1,
+            "text": "Not the whole mountain, for me, that made starting easier."
+          }
+        ]
+      },
+      "comparison": {
+        "duration_reduction_seconds": 23.88,
+        "duration_reduction_percent": 33.6,
+        "candidate_within_55_seconds": true,
+        "word_reduction": 28,
+        "candidate_plan_warnings": []
+      }
+    },
+    {
+      "project": "kolkata_to_lboro_5000_mile_silence",
+      "baseline": {
+        "recipe": "projects/kolkata_to_lboro_5000_mile_silence.yaml",
+        "recipe_sha256": "14201f591abafcd93478465ca4b94591ba71b527065cab80266f076135aa0955",
+        "plan": {
+          "project_name": "The 5,000-Mile Silence: Migration & The Scholar's Suitcase",
+          "target_duration_seconds": 55.0,
+          "projected_duration_seconds": 66.3,
+          "target_word_budget": 138,
+          "actual_word_count": 129,
+          "estimated_speech_seconds": 55.33,
+          "hook_alignment": 0.0,
+          "payoff_alignment": 0.034,
+          "beats": [
+            {
+              "index": 0,
+              "role": "hook",
+              "start_seconds": 0.0,
+              "duration_seconds": 7.23,
+              "source_duration_seconds": 7.0,
+              "speech_seconds": 6.03,
+              "word_count": 14,
+              "caption": "CCU AIRPORT // TAGORE SCRIPT CANOPY",
+              "voiceover": "Nobody prepares you for the silence... when your entire life, fits into two suitcases."
+            },
+            {
+              "index": 1,
+              "role": "context",
+              "start_seconds": 7.23,
+              "duration_seconds": 8.43,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 7.23,
+              "word_count": 17,
+              "caption": "DEPARTURE GATE // FINAL CALL",
+              "voiceover": "Leaving Kolkata behind... means discovering who you are, when nobody from your past is in the room."
+            },
+            {
+              "index": 2,
+              "role": "context",
+              "start_seconds": 15.66,
+              "duration_seconds": 7.16,
+              "source_duration_seconds": 7.0,
+              "speech_seconds": 5.96,
+              "word_count": 14,
+              "caption": "LONG-HAUL CABIN // 35,000 FEET",
+              "voiceover": "Cruising at thirty-five thousand feet into the night... watching the world shrink behind you."
+            },
+            {
+              "index": 3,
+              "role": "development",
+              "start_seconds": 22.82,
+              "duration_seconds": 6.83,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 5.63,
+              "word_count": 13,
+              "caption": "DUBAI INTERNATIONAL // MIDNIGHT TRANSIT",
+              "voiceover": "Midnight layover in Dubai... A whirlwind of marble and glass, where wanderers intersect."
+            },
+            {
+              "index": 4,
+              "role": "development",
+              "start_seconds": 29.65,
+              "duration_seconds": 8.03,
+              "source_duration_seconds": 7.0,
+              "speech_seconds": 6.83,
+              "word_count": 16,
+              "caption": "LONDON GATWICK // TOUCHDOWN UK",
+              "voiceover": "Touching down in England... Cold morning air, and the sudden weight of being on your own."
+            },
+            {
+              "index": 5,
+              "role": "development",
+              "start_seconds": 37.68,
+              "duration_seconds": 7.16,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 5.96,
+              "word_count": 14,
+              "caption": "AIRPORT APRON SHUTTLE // TOWARD RAIL",
+              "voiceover": "Gliding past foreign aircraft on the shuttle... taking your first steps into the unknown."
+            },
+            {
+              "index": 6,
+              "role": "insight",
+              "start_seconds": 44.84,
+              "duration_seconds": 7.0,
+              "source_duration_seconds": 7.0,
+              "speech_seconds": 5.63,
+              "word_count": 13,
+              "caption": "THAMESLINK PLATFORM // NORTHBOUND RAILS",
+              "voiceover": "Standing on the railway platform... breathing in the damp, quiet scent of autumn."
+            },
+            {
+              "index": 7,
+              "role": "insight",
+              "start_seconds": 51.84,
+              "duration_seconds": 7.23,
+              "source_duration_seconds": 6.5,
+              "speech_seconds": 6.03,
+              "word_count": 14,
+              "caption": "ST PANCRAS INTERNATIONAL // HEADING NORTH",
+              "voiceover": "Boarding the train north to Loughborough... The anxiety, slowly giving way to quiet resolve."
+            },
+            {
+              "index": 8,
+              "role": "payoff",
+              "start_seconds": 59.07,
+              "duration_seconds": 7.23,
+              "source_duration_seconds": 7.0,
+              "speech_seconds": 6.03,
+              "word_count": 14,
+              "caption": "THE NEW BEGINNING // 5,000 MILES",
+              "voiceover": "Because you realize: solitude isn't an emptiness... It is where deep thinking is born."
+            }
+          ],
+          "warnings": [
+            "Projected story is 11.3s over the 55.0s target",
+            "The declared primary hook is not clearly delivered in the opening voiceover",
+            "The ending voiceover has weak lexical alignment with the declared payoff",
+            "One or more voiceovers require held frames beyond their selected source ranges"
+          ],
+          "recommendations": [
+            "Recover approximately 11.3s by tightening long voiceovers and/or their visual holds",
+            "Rewrite the first spoken line around the declared primary hook",
+            "Make the final one or two lines explicitly resolve the opening promise",
+            "Select longer source ranges or tighten the affected narration"
+          ],
+          "duration_delta_seconds": 11.3
+        },
+        "render": {
+          "path": "edit/instagram_9x16/kolkata_to_lboro_5000_mile_silence.mp4",
+          "sha256": "155127bf8c82b74a6fd3af7e410f54402c06316c632cd71f28d8f6e94288162f",
+          "duration_seconds": 66.041667,
+          "width": 1080,
+          "height": 1920,
+          "fps": "24/1",
+          "video_codec": "h264",
+          "video_encoder": "Lavc62.28.102 h264_qsv",
+          "audio_codec": "aac",
+          "integrated_lufs": -16.0,
+          "true_peak_dbtp": -2.1
+        }
+      },
+      "candidate": {
+        "recipe": "projects/phase2/kolkata_to_lboro_5000_mile_silence.yaml",
+        "recipe_sha256": "40b6d61498f114304de8a2e4824a9a4d499bf154a57c545b768ba0dfd3abf847",
+        "plan": {
+          "project_name": "After Landing: Finding a First Routine",
+          "target_duration_seconds": 55.0,
+          "projected_duration_seconds": 39.64,
+          "target_word_budget": 138,
+          "actual_word_count": 86,
+          "estimated_speech_seconds": 36.69,
+          "hook_alignment": 1.0,
+          "payoff_alignment": 0.714,
+          "beats": [
+            {
+              "index": 0,
+              "role": "hook",
+              "start_seconds": 0.0,
+              "duration_seconds": 4.5,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 3.78,
+              "word_count": 9,
+              "caption": "AFTER LANDING // THE QUIET",
+              "voiceover": "Nobody warned me about the quiet after moving abroad."
+            },
+            {
+              "index": 1,
+              "role": "context",
+              "start_seconds": 4.5,
+              "duration_seconds": 5.09,
+              "source_duration_seconds": 5.0,
+              "speech_seconds": 4.79,
+              "word_count": 11,
+              "caption": "EARLIER // KOLKATA",
+              "voiceover": "Leaving Kolkata, I thought mostly about tickets, luggage, and getting there."
+            },
+            {
+              "index": 2,
+              "role": "context",
+              "start_seconds": 9.59,
+              "duration_seconds": 4.88,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.58,
+              "word_count": 11,
+              "caption": "DEPARTURE",
+              "voiceover": "There was always a next gate or a message to answer."
+            },
+            {
+              "index": 3,
+              "role": "development",
+              "start_seconds": 14.47,
+              "duration_seconds": 5.06,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.76,
+              "word_count": 11,
+              "caption": "DUBAI // IN TRANSIT",
+              "voiceover": "Dubai was another waiting room. England was where everything became real."
+            },
+            {
+              "index": 4,
+              "role": "development",
+              "start_seconds": 19.53,
+              "duration_seconds": 4.95,
+              "source_duration_seconds": 4.5,
+              "speech_seconds": 4.65,
+              "word_count": 11,
+              "caption": "ENGLAND // FINDING YOUR FEET",
+              "voiceover": "I had arrived, but the everyday habits of home were missing."
+            },
+            {
+              "index": 5,
+              "role": "insight",
+              "start_seconds": 24.48,
+              "duration_seconds": 5.5,
+              "source_duration_seconds": 5.5,
+              "speech_seconds": 5.19,
+              "word_count": 12,
+              "caption": "MAKE A SMALL PLAN",
+              "voiceover": "My advice: a familiar meal, a call home, and a short walk."
+            },
+            {
+              "index": 6,
+              "role": "insight",
+              "start_seconds": 29.98,
+              "duration_seconds": 5.0,
+              "source_duration_seconds": 5.0,
+              "speech_seconds": 4.58,
+              "word_count": 11,
+              "caption": "NORTHBOUND // ONE DAY AT A TIME",
+              "voiceover": "You do not have to feel at home on day one."
+            },
+            {
+              "index": 7,
+              "role": "payoff",
+              "start_seconds": 34.98,
+              "duration_seconds": 4.66,
+              "source_duration_seconds": 4.0,
+              "speech_seconds": 4.36,
+              "word_count": 10,
+              "caption": "START SMALL",
+              "voiceover": "Start with one familiar routine. Let the rest take time."
+            }
+          ],
+          "warnings": [],
+          "recommendations": [],
+          "duration_delta_seconds": -15.36
+        },
+        "render": {
+          "path": "edit/phase2/kolkata_to_lboro_5000_mile_silence.mp4",
+          "sha256": "18ad824a3bf5a609567c9dd69d878881b353d729c762f8f6e1645a371f014a5a",
+          "duration_seconds": 41.46,
+          "width": 1080,
+          "height": 1920,
+          "fps": "24/1",
+          "video_codec": "h264",
+          "video_encoder": "Lavc62.28.102 h264_qsv",
+          "audio_codec": "aac",
+          "integrated_lufs": -16.7,
+          "true_peak_dbtp": -1.5
+        },
+        "independent_transcription": [
+          {
+            "start": 0.0,
+            "end": 7.28,
+            "text": "Nobody warned me about the quiet after moving abroad, leaving Kolkata, I thought mostly about"
+          },
+          {
+            "start": 7.28,
+            "end": 14.32,
+            "text": "tickets, luggage and getting there. There was always a next gate or a message to answer."
+          },
+          {
+            "start": 15.36,
+            "end": 19.68,
+            "text": "Dubai was another waiting room, England was where everything became real."
+          },
+          {
+            "start": 20.88,
+            "end": 27.76,
+            "text": "I had arrived but the everyday habits of home were missing. My advice, a family of meal,"
+          },
+          {
+            "start": 27.76,
+            "end": 33.6,
+            "text": "a call home and a short walk. You do not have to feel at home on day one."
+          },
+          {
+            "start": 37.36,
+            "end": 43.68,
+            "text": "Start with one familiar routine, let the rest take time."
+          }
+        ]
+      },
+      "comparison": {
+        "duration_reduction_seconds": 24.58,
+        "duration_reduction_percent": 37.2,
+        "candidate_within_55_seconds": true,
+        "word_reduction": 43,
+        "candidate_plan_warnings": []
+      }
+    }
+  ],
+  "complete": true
+}

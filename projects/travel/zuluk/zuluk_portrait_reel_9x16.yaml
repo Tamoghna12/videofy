@@ -1,0 +1,161 @@
+recipe_version: 2
+name: "Zuluk — The Silk Route in Winter (9:16 Reel)"
+description: "A first-person vertical travel reel through East Sikkim, the Aritar pines, and the snow-dusted Old Silk Route at 11,200 FT."
+preset: "cinematic_landscape"
+aspect: "9:16"
+black_bars: false
+
+editorial:
+  audience:
+    primary: "Travel, adventure, and photography enthusiasts"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience the tranquil winter ascent up the 32 hairpin loops of the Old Silk Route to Thambi."
+  hook:
+    primary: "We began our climb through East Sikkim as morning mist lifted off the hillside cottages."
+    alternatives:
+      - "Few roads in the Himalayas hold as much quiet as the Old Silk Route in winter."
+      - "At 11,200 feet, thirty-two hairpin curves cut straight through the Himalayan snow."
+  payoff: "Standing in the snow at eleven thousand feet, the entire mountain was ours."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "True peace is found at the end of the highest mountain road."
+  target_duration_seconds: 59
+
+footage_dir: "F:/Mobile photos/zuluk/output/_framed_slides"
+output_file: "F:/Mobile photos/zuluk/output/zuluk_portrait_reel.mp4"
+qc_file: "F:/Mobile photos/zuluk/output/qc_sheet_zuluk_portrait_reel.png"
+
+grade: null
+lut: null
+
+voice_sample: "conversational"
+voiceover_speed: 0.93
+tts_backend: "auto"
+sub_margin_v: 110
+sub_font_size: 40
+
+# Continuous 3-Layer Audio Design
+music: "solas_jamie_duffy.mp3"
+sfx: "forest_birds_wind.mp3"
+native_audio: false
+music_rights:
+  asset: "solas_jamie_duffy.mp3"
+  license_type: "royalty_free"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#solas-coastal-piano-melody"
+
+max_duration: 62.0
+
+title: null
+subtitle: null
+outro_title: null
+outro_subtitle: null
+handle: null
+
+shots:
+  - file: "slide_01__MG_0157.JPG"
+    start: 0.0
+    end: 7.5
+    zoom_rate: 0.0
+    caption: ""
+    voiceover: "We began our climb through East Sikkim as morning mist lifted off the hillside cottages."
+
+  - file: "slide_02__MG_0171.JPG"
+    start: 0.0
+    end: 3.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+
+  - file: "slide_03__MG_0196.JPG"
+    start: 0.0
+    end: 3.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+
+  - file: "slide_04__MG_0201.JPG"
+    start: 0.0
+    end: 3.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+
+  - file: "slide_05__MG_0244.JPG"
+    start: 0.0
+    end: 7.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+    voiceover: "Past the emerald waters of Lampokhari Lake, the road narrowed and the alpine air turned crisp."
+
+  - file: "slide_06__MG_0281.JPG"
+    start: 0.0
+    end: 3.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+
+  - file: "slide_07__MG_0302.JPG"
+    start: 0.0
+    end: 3.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+
+  - file: "slide_08__MG_0338.JPG"
+    start: 0.0
+    end: 3.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+
+  - file: "slide_09__MG_0351.JPG"
+    start: 0.0
+    end: 6.8
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+    voiceover: "Climbing the thirty-two hairpin loops toward Zuluk, winter completely took over the ridges."
+
+  - file: "slide_10__MG_0362.JPG"
+    start: 0.0
+    end: 3.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+
+  - file: "slide_11__MG_0383.JPG"
+    start: 0.0
+    end: 3.8
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+
+  - file: "slide_12__MG_0406.JPG"
+    start: 0.0
+    end: 7.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""
+    voiceover: "At eleven thousand feet, standing in the silence of Thambi, the entire mountain was ours."
+
+  - file: "slide_13__MG_0417.JPG"
+    start: 0.0
+    end: 3.8
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.5
+    caption: ""

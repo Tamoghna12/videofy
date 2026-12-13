@@ -1,0 +1,85 @@
+# ==============================================================================
+# VIDEFY PROJECT RECIPE TEMPLATE: CINEMATIC PORTRAIT REEL (9:16 WITH BLACK BARS)
+# ==============================================================================
+# Use this template for 9:16 Instagram Reels / TikTok / YouTube Shorts featuring:
+# - Top & bottom cinematic black matte frames
+# - Chapter title & location badges on the top frame with animated gold progress bar
+# - Spoken voiceover subtitles centered in the bottom black frame with word-by-word gold highlighting
+# - Smooth video fade-in from black and fade-out to black
+# - Smooth audio exponential ducking ramps and fade-out
+# - Glassmorphic centered intro and outro cards with smooth alpha transitions
+# ==============================================================================
+
+recipe_version: 2
+name: "Project Name • Episode Title"
+preset: "cinematic_portrait_reel"  # Automatically applies aspect: "9:16" and black_bars: true
+aspect: "9:16"                     # 1080x1920 Portrait
+black_bars: true                   # Enables top (h=200px) and bottom (h=260px) black frames
+
+title: "SERIES OR EPISODE TITLE"
+subtitle: "PART 1: LOCATION SUBTITLE // STORY THEME"
+outro_title: "PART 1: CLOSING TITLE"
+outro_subtitle: "Location Name • City/Region 📍"
+handle: "@your.handle"
+
+# Viewer-First Editorial Contract (required for recipe_version: 2)
+editorial:
+  audience:
+    primary: "Describe the specific person this video is for"
+    awareness: "cold"              # cold, warm, or mixed
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "State what the viewer will understand, feel, or be able to do."
+  hook:
+    primary: "Write the first spoken or displayed line in fifteen words or fewer."
+    alternatives:
+      - "Write a meaningfully different hook for internal comparison."
+      - "Write another hook that approaches the same promise differently."
+  payoff: "State exactly how the opening promise is resolved."
+  viewer_value:
+    type: "travel_recommendation"  # emotional_insight, historical_fact, practical_action, travel_recommendation
+    takeaway: "Name the concrete insight, fact, recommendation, or action worth saving."
+  target_duration_seconds: 50
+
+footage_dir: "raw_footage/your_footage_folder"
+output_file: "edit/instagram_9x16/your_deliverable_name.mp4"
+qc_file: "edit/verify/qc_sheet_your_project.png"
+
+# Color Grading Options:
+# - maritime_film    : Deep teal water, rich brick, vibrant reds/oranges, soft coastal roll-off
+# - summer_radiance  : Warm golden hour, lush greens, vibrant skies
+# - interstellar     : High contrast, desaturated shadows, warm amber highlights
+# - clean_landscape  : Neutral film curve with Kodak 2383 emulation
+# - culinary_warm    : Rich warm tones for lifestyle / dining
+grade: "maritime_film"
+lut: null                          # Set to null for Rec.709 standard footage, or specify .cube LUT for D-Log M
+
+# Audio Options (run `python render_template.py --list-music` and `--list-sfx`):
+music: "solas_jamie_duffy.mp3"     # e.g. solas_jamie_duffy, debussy_reverie, experience_einaudi
+sfx: "ocean_waves_crashing.mp3"    # e.g. ocean_waves_crashing, church_bells_cathedral, gentle_rain_ambience, null
+music_rights:
+  asset: "solas_jamie_duffy.mp3"   # Must exactly match music/music_track
+  license_type: "royalty_free"     # cc0, cc_by, licensed, original, platform_licensed, public_domain_recording, royalty_free
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+
+max_duration: 65.0                 # Target max runtime in seconds
+
+# Curated Sequence of Shots:
+shots:
+  - file: "YOUR_CLIP_01.MP4"
+    start: 1.0                     # In-point (seconds)
+    end: 9.0                       # Out-point (seconds)
+    caption: "LOCATION // SCENE DESCRIPTION"  # Displayed in top black frame
+    voiceover: "Your first-person narrative voiceover line here."
+
+  - file: "YOUR_CLIP_02.MP4"
+    start: 0.5
+    end: 8.5
+    caption: "NEXT LOCATION // PERSPECTIVE"
+    voiceover: "Another introspective sentence that synchronizes with this shot."
+
+  - file: "YOUR_CLIP_03.MP4"
+    start: 2.0
+    end: 10.0
+    caption: "THIRD LOCATION // VIBE"
+    voiceover: "Words will be highlighted in gold as they are spoken."

@@ -1,0 +1,152 @@
+recipe_version: 2
+name: "Bali Epilogue — DPS to Home Dawn Takeoff & City Lights Musical Cinema"
+description: "Pure visual and musical 16:9 epilogue departing Bali at 5:25 AM from Ngurah Rai Airport through rainy tarmac liftoff, evening jetliner transit, and midnight descent over illuminated city lights, zero TTS voiceover."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+overlay_style: "diary"
+adaptive_color: true
+
+editorial:
+  audience:
+    primary: "Travel filmmakers and reflective fliers"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Feel the quiet pre-dawn airport echo, bittersweet wingtip sunset, and glowing landing back home."
+  hook:
+    primary: "Pre-dawn echoes inside Ngurah Rai before lifting back above the clouds."
+    alternatives:
+      - "From early morning terminal arches to crimson sunset wings and midnight home lights."
+      - "Departing Bali on a rainy dawn runway toward glittering city grids below."
+  payoff: "Midnight city grids glittering beneath the wing as the Bali chapter softly closes."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Returning home carries every color and memory of the island back above the night clouds."
+  target_duration_seconds: 26
+
+footage_dir: "D:/Bali/day7"
+output_file: "D:/Bali/day7/output/bali_day7_musical_cinema.mp4"
+qc_file: "D:/Bali/day7/output/qc_sheet_bali_day7_musical_cinema.png"
+
+grade: "moody_teal_orange"
+lut: "auto"
+vignette: 0.26
+film_grain: 2.6
+smart_crop: true
+border_style: "cinema"
+camera_motion: "auto"
+optical_flow: true
+motion_blur: true
+
+native_audio:
+  enabled: true
+  volume: 0.90
+  duck: 1.0
+  j_lead: 0.5
+  l_tail: 0.4
+  highpass_hz: 135
+  target_mean_db: -31.0
+  max_gain_db: 14.0
+  sfx_floor_ratio: 0.22
+  gap_fill: true
+
+music: "sunset_lofi_guitar.mp3"
+music_volume: 0.96
+music_duck_ratio: 0.85
+music_lowshelf_db: -8.5
+sfx: "rain_ambient_loop.mp3"
+sfx_volume: 0.12
+sfx_cues: true
+cue_volume: 0.80
+audio_qc: true
+music_rights:
+  asset: "sunset_lofi_guitar.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog-bgm"
+max_duration: 30.0
+
+title: "DPS - HOME // EPILOGUE"
+subtitle: "Pre-Dawn Gates, Red-Eye Clouds & City Lights ✈️"
+outro_title: "UNTIL NEXT TIME, BALI"
+outro_subtitle: "Follow the journey • @tamoghna.travels"
+handle: "@tamoghna.travels"
+
+shots:
+  - place: "DENPASAR // 5:25 AM TERMINAL"
+    date: "26 OCT 2026"
+    caption: "NGURAH RAI // PRE-DAWN ARCHITECTURE"
+    music: "sunset_lofi_guitar.mp3"
+    music_speed: 0.94
+    music_mood: "warm"
+    music_crossfade: 1.8
+    grade: "clean_landscape"
+    clips:
+      - file: "20261026_052444.jpg"
+        start: 0.0
+        end: 2.6
+        camera_motion: "pan_right"
+      - file: "20261026_052449.jpg"
+        start: 0.0
+        end: 2.6
+        camera_motion: "pull_out"
+      - file: "20261026_052501.jpg"
+        start: 0.0
+        end: 2.6
+        camera_motion: "push_in"
+
+  - place: "NGURAH RAI // DAWN RUNWAY"
+    date: "26 OCT 2026"
+    caption: "MORNING RAIN // TAXIING ON THE TARMAC"
+    transition: "dissolve"
+    transition_duration: 0.4
+    clips:
+      - file: "20261026_073557.mp4"
+        start: 0.1
+        end: 3.6
+        speed_ramp: "smooth_decel"
+      - file: "20261026_141733.jpg"
+        start: 0.0
+        end: 2.8
+        camera_motion: "pan_left"
+
+  - place: "TRANSIT // NIGHT TARMAC"
+    date: "26 OCT 2026"
+    caption: "FINAL LEG // CRIMSON WINGTIP & CABIN FLIGHT"
+    music: "sunset_lofi_chill_melody.mp3"
+    music_speed: 1.00
+    music_mood: "driving"
+    music_crossfade: 1.8
+    grade: "cinestill_night"
+    vignette: 0.30
+    transition: "dip_black"
+    transition_duration: 0.35
+    clips:
+      - file: "20261026_192739.jpg"
+        start: 0.0
+        end: 2.6
+        camera_motion: "push_in"
+      - file: "20261026_200211.jpg"
+        start: 0.0
+        end: 2.8
+        camera_motion: "pull_out"
+      - file: "20261026_203450.jpg"
+        start: 0.0
+        end: 2.5
+        camera_motion: "pan_right"
+
+  - place: "KOLKATA // MIDNIGHT DESCENT"
+    date: "26 OCT 2026"
+    caption: "HOME APPROACH // GLOWING NIGHT CITYSCAPE"
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "cinestill_night"
+    vignette: 0.32
+    cards:
+      - "20261026_195639.jpg"
+      - "20261026_214026.jpg"
+      - "20261026_214046.jpg"
+    start: 0.0
+    end: 5.2
+    transition: "dip_black"
+    transition_duration: 0.35

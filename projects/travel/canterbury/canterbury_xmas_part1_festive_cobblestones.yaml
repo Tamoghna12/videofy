@@ -1,0 +1,66 @@
+name: "Christmas in Canterbury Part 1: The Festive Cobblestones"
+preset: "cinematic_landscape"
+title: "THE FESTIVE COBBLESTONES"
+subtitle: "PART 1: CANTERBURY AT CHRISTMAS // WINTER REVERIE"
+outro_title: "PART 1: THE FESTIVE COBBLESTONES"
+outro_subtitle: "Christmas in Kent • Canterbury Historic Center 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbury_in_chirstmas"
+output_file: "edit/cinematic_16x9/canterbury_xmas_part1_festive_cobblestones.mp4"
+qc_file: "edit/verify/qc_sheet_xmas_part1.png"
+
+grade: "christmas_warmth"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+music: "vivaldi_winter_largo.mp3"
+sfx: "church_bells_cathedral.mp3"
+black_bars: true
+max_duration: 80.0
+
+shots:
+  - file: "DJI_20251229152119_0076_D.MP4"
+    start: 2.0
+    end: 11.0
+    caption: "WINTER CORRIDORS // CHURCH STREET LANES"
+    voiceover: "December brings a quiet stillness to Canterbury, wrapping the ancient city in winter light."
+
+  - file: "DJI_20251229152441_0077_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "TUDOR GABLES // MEDIEVAL EMBANKMENT"
+    voiceover: "Walking past timber-beamed roofs where generations of Christmases have come and gone."
+
+  - file: "DJI_20251229152519_0078_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "COBBLESTONE ALLEY // GOLDEN STRINGS"
+    voiceover: "Overhead, fairy lights begin to flicker against the early dusk, welcoming travellers in from the cold."
+
+  - file: "DJI_20251229152550_0079_D.MP4"
+    start: 0.5
+    end: 7.5
+    caption: "BUTCHERY LANE // FESTIVE DRIFT"
+    voiceover: "Butchery Lane glows like an open hearth in the winter chill."
+
+  - file: "DJI_20251229152700_0080_D.MP4"
+    start: 1.0
+    end: 13.0
+    caption: "THE SHAKESPEARE // FAIRY LIGHT GLOW"
+    voiceover: "Outside the Shakespeare pub, laughter and warm steam spill out onto the stones."
+
+  - file: "DJI_20251229152700_0080_D.MP4"
+    start: 13.0
+    end: 25.0
+    caption: "FESTIVE INN // WARMTH IN THE AIR"
+    voiceover: "There is an effortless warmth here, that only an English winter evening can hold."
+
+  - file: "DJI_20251229153052_0081_D.MP4"
+    start: 1.0
+    end: 12.0
+    caption: "HIGH STREET GATEWAY // HOLIDAY SHOPPERS"
+    voiceover: "The cobblestones carry us toward the heart of the holiday markets."
+
+  - file: "DJI_20251229154347_0082_D.MP4"
+    start: 0.5
+    end: 6.5
+    caption: "GATEWAY ARCH // ENTERING DUSK"

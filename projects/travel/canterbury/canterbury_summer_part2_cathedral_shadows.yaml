@@ -1,0 +1,61 @@
+name: "Canterbury Summer Part 2: Cathedral Shadows"
+preset: "cinematic_landscape"
+title: "CATHEDRAL SHADOWS"
+subtitle: "PART 2: HISTORIC LANES // PERSPECTIVES ON ENDURANCE"
+outro_title: "PART 2: CATHEDRAL SHADOWS"
+outro_subtitle: "The Ancient Streets & Canterbury Cathedral 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbury_town_westgate_gardens"
+output_file: "edit/cinematic_16x9/canterbury_summer_part2_cathedral_shadows.mp4"
+qc_file: "edit/verify/qc_sheet_summer_part2.png"
+
+grade: "summer_radiance"
+lut: null
+music: "experience_einaudi.mp3"
+sfx: "church_bells_cathedral.mp3"
+black_bars: true
+max_duration: 80.0
+
+shots:
+  - file: "PXL_20260104_143319872.mp4"
+    start: 1.0
+    end: 11.0
+    caption: "SUMMER TERRACES // RESIDENTIAL LANES"
+    voiceover: "Leaving the riverside behind, we enter the quiet residential lanes where Canterbury lives its daily life."
+
+  - file: "PXL_20260104_143543407.mp4"
+    start: 1.0
+    end: 11.0
+    caption: "VICTORIAN BRICKWORK // CLIMBING IVY"
+    voiceover: "Sunlight warms these weathered red bricks, reminding me how much quiet history is held in ordinary walls."
+
+  - file: "PXL_20260104_142430956.mp4"
+    start: 1.0
+    end: 11.0
+    caption: "THE OLD TOWN PASSAGE // AFTERNOON WALK"
+    voiceover: "As a doctoral student, you learn to look past the surface—to see the layers of human effort that outlast their builders."
+
+  - file: "PXL_20260104_142826709.mp4"
+    start: 1.0
+    end: 11.0
+    caption: "TIMBERED BOUGHS // FLEETING MOMENTS"
+    voiceover: "Every stone here has survived centuries of rain and war, standing as a quiet monument to human perseverance."
+
+  - file: "PXL_20260104_151949005.mp4"
+    start: 0.5
+    end: 8.5
+    caption: "BUTCHERY LANE APPROACH // COBBLESTONE ALLEY"
+    voiceover: "Turning into the ancient market corridor, the narrow street guides our gaze upward."
+
+  - file: "PXL_20260104_152341220.mp4"
+    start: 0.5
+    end: 8.0
+    caption: "CANTERBURY CATHEDRAL // MONUMENT IN GOLD"
+    voiceover: "And suddenly, there it is: Canterbury Cathedral, crowned in late afternoon gold."
+
+  - file: "PXL_20260104_152341220.mp4"
+    start: 8.0
+    end: 16.0
+    caption: "THE ENDURING SPIRE // REFLECTION"
+    voiceover: "A towering reminder that long after our individual chapters close, the search for truth and beauty remains."

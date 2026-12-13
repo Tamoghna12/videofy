@@ -1,0 +1,118 @@
+recipe_version: 2
+name: "Loughborough Town Walk: The Art of Solo Sundays"
+description: "A 16:9 Full HD autumn story following a PhD researcher's quiet Sunday afternoon walk through Loughborough — from Victorian red-brick terraces and the historic Town Hall clock tower to an evening grocery ritual, discovering that belonging is built one quiet Sunday at a time."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "Postgraduate researchers and international students building a life in a new British town"
+    awareness: "cold"
+  content_pillar: "practical_solo_living"
+  viewer_promise: "Discover how an ordinary Sunday solo walk through an English market town turns unfamiliar streets into a deep sense of belonging."
+  hook:
+    primary: "A solo Sunday walk taught me the quiet difference between loneliness and true belonging."
+    alternatives:
+      - "The simple town routine that made Loughborough feel like home."
+      - "Why stepping out on an ordinary Sunday afternoon resets the researcher's mind."
+  payoff: "Belonging does not arrive in one dramatic moment — it grows quietly through repeated everyday rituals."
+  viewer_value:
+    type: "practical_action"
+    takeaway: "Anchor yourself in an unfamiliar town by establishing an unhurried weekly walking ritual."
+  target_duration_seconds: 85
+
+footage_dir: "raw_footage/lboro_town_walks"
+output_file: "edit/cinematic_16x9/lboro_town_walks_full_story.mp4"
+qc_file: "edit/verify/qc_sheet_lboro_town_walks_full_story.png"
+
+# Color Grading & Film Tone
+grade: "autumn_halloween"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Cloned Voice Archetype
+voice_sample: "conversational"
+voiceover_speed: 0.95
+
+# Audio Architecture
+music: "satie_gymnopedie_no1.mp3"
+sfx: "church_bells_cathedral.mp3"
+music_rights:
+  asset: "satie_gymnopedie_no1.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 90.0
+
+# Typography & Framing
+title: "THE ART OF SOLO SUNDAYS"
+subtitle: "LOUGHBOROUGH // AUTUMN TOWN WALK"
+outro_title: "FINDING BELONGING"
+outro_subtitle: "Loughborough • Leicestershire 📍"
+handle: "@tamoghna.travels"
+
+# 4-Act Visual Timeline & Spoken Story Narration
+shots:
+  # Act I: Autumn Terraces & Avenue
+  - file: "DJI_20251025184251_0009_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT I // VICTORIAN TERRACES"
+    voiceover: "A solo Sunday walk taught me the quiet difference between loneliness and true belonging."
+
+  - file: "DJI_20251025184803_0010_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "AVENUE WALK // AUTUMN LEAVES"
+    voiceover: "After sixty hours a week buried in research, your mind craves the unhurried crunch of leaves underfoot."
+
+  # Act II: Into Market Place
+  - file: "DJI_20251025184924_0109_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT II // THE GRIFFIN GATEWAY"
+    voiceover: "Stepping onto the high street where generations of footsteps have smoothed the exact same stones."
+
+  - file: "DJI_20251025185358_0111_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "TOWN HALL SQUARE // THE CLOCK TOWER"
+    voiceover: "The clock tower stands like an unhurried anchor, reminding you that time does not always have to be rushed."
+
+  - file: "DJI_20251025185642_0112_D.MP4"
+    start: 1.0
+    end: 11.5
+    caption: "CHURCH GATE // HISTORIC CORNER"
+    voiceover: "In a quiet market town, you learn to observe without needing to speak — feeling connected simply by sharing the space."
+
+  - file: "DJI_20251025190723_0114_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "MARKET PLACE // AFTERNOON CHATTER"
+    voiceover: "Passing familiar cafes and storefronts, tuning into the gentle hum of a Sunday afternoon."
+
+  # Act III: Twilight Evening Routine
+  - file: "DJI_20251025193748_0117_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT III // TWILIGHT AT SAINSBURY'S"
+    voiceover: "As deep blue twilight settles over Leicestershire[[Lester-sheer]], the walk winds down with an ordinary evening ritual."
+
+  - file: "DJI_20251025193943_0118_D.MP4"
+    start: 0.5
+    end: 5.5
+    caption: "GROCERY AISLES // EVENING DINNER"
+    voiceover: "Finding quiet comfort in the familiar evening aisles."
+
+  # Act IV: Contactless Tap & Coming Home
+  - file: "DJI_20251025194634_0121_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT IV // SELF-CHECKOUT"
+    voiceover: "Scanning the basket with quiet ease, surrounded by the rhythm of ordinary neighborhood life."
+
+  - file: "DJI_20251025194657_0122_D.MP4"
+    start: 0.2
+    end: 8.5
+    caption: "STEPPING OUTSIDE // BELONGING"
+    voiceover: "Belonging does not arrive in one dramatic moment — it grows quietly through repeated everyday rituals."

@@ -1,0 +1,118 @@
+recipe_version: 2
+name: "Christmas in Canterbury: Cobblestones, Candlelight & Quiet Sanctuary"
+description: "A 16:9 Full HD winter travel story through Canterbury at Christmas — moving from medieval timber lanes and glowing High Street arcades into a quiet historic bookshop and out to the year-end twilight horizon."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "Viewers seeking calm, reflective winter travel storytelling and historic English atmosphere"
+    awareness: "cold"
+  content_pillar: "hidden_history_perspective"
+  viewer_promise: "Experience a quiet winter evening in Canterbury from medieval cobblestones and candlelit lanes to a sanctuary of old books and coastal twilight."
+  hook:
+    primary: "December wraps Canterbury's medieval lanes in a stillness you can almost hear."
+    alternatives:
+      - "Where do you go when the winter rush gets too loud?"
+      - "Inside Canterbury's quietest Christmas evening."
+  payoff: "Even in the darkest week of winter, centuries-old streets, warm bookshops, and quiet horizons remind us how to slow down."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Trade holiday hurry for unhurried winter walks through historic spaces that hold warmth and memory."
+  target_duration_seconds: 86
+
+footage_dir: "raw_footage/canterbury_in_chirstmas"
+output_file: "edit/cinematic_16x9/canterbury_christmas_full_story.mp4"
+qc_file: "edit/verify/qc_sheet_canterbury_christmas_full_story.png"
+
+# Color Grading & Film Tone
+grade: "christmas_warmth"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Cloned Voice Archetype
+voice_sample: "contemplative"
+voiceover_speed: 0.95
+
+# Audio Architecture
+music: "vivaldi_winter_largo.mp3"
+sfx: "church_bells_cathedral.mp3"
+music_rights:
+  asset: "vivaldi_winter_largo.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 90.0
+
+# Typography & Framing
+title: "CANTERBURY AT CHRISTMAS"
+subtitle: "COBBLESTONES, CANDLELIGHT // A WINTER STORY"
+outro_title: "QUIET WINTER SANCTUARY"
+outro_subtitle: "Canterbury & The Kent Coast • December 📍"
+handle: "@tamoghna.travels"
+
+# 4-Act Visual Timeline & Spoken Story Narration
+shots:
+  # Act I: The Festive Cobblestones
+  - file: "DJI_20251229152119_0076_D.MP4"
+    start: 2.0
+    end: 10.0
+    caption: "ACT I // CHURCH STREET LANES"
+    voiceover: "December brings a quiet stillness to Canterbury... wrapping these medieval lanes in soft winter light."
+
+  - file: "DJI_20251229152550_0079_D.MP4"
+    start: 0.5
+    end: 7.5
+    caption: "BUTCHERY LANE // GOLDEN STRINGS"
+    voiceover: "Overhead, golden fairy lights flicker against the early dusk, turning narrow stone alleys into warm corridors."
+
+  - file: "DJI_20251229152700_0080_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "THE SHAKESPEARE // HEARTH & TIMBER"
+    voiceover: "Outside the timbered inns, laughter and warm steam spill out onto cobblestones worn smooth by centuries."
+
+  # Act II: Canterbury by Candlelight
+  - file: "DJI_20251229160032_0084_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "ACT II // CANOPY OF STARS"
+    voiceover: "As twilight deepens, High Street becomes a canopy of suspended stars above the evening promenade."
+
+  - file: "DJI_20251229161403_0086_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "THE OLD WEAVERS // STOUR RIVER GLOW"
+    voiceover: "Beside the quiet waters of the Stour, ancient weavers' cottages reflect amber light across the current."
+
+  - file: "DJI_20251229162101_0088_D.MP4"
+    start: 2.0
+    end: 10.5
+    caption: "CANDLELIT PASSAGES // EVENING STRIDE"
+    voiceover: "There is no rush here — only the steady rhythm of footsteps and distant cathedral bells."
+
+  # Act III: The Sanctuary of Stories
+  - file: "DJI_20251229163152_0095_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT III // THE OLD BOOKSHOP"
+    voiceover: "Stepping inside the old bookshop from the cold, the scent of aged paper welcomes you like an old friend."
+
+  - file: "DJI_20251229163501_0098_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "SPIRAL TIMBER STAIRS // QUIET REFUGE"
+    voiceover: "Up the creaking spiral stairs, walls of forgotten stories hold a silence untouched by the modern world."
+
+  # Act IV: Winter Twilight Horizons
+  - file: "DJI_20251231162846_0102_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "ACT IV // VIOLET DUSK HORIZON"
+    voiceover: "And as the final days of the year fade into violet dusk along the ridge, a single lamp lights the way home."
+
+  - file: "DJI_20251231164255_0104_D.MP4"
+    start: 11.0
+    end: 20.0
+    caption: "NIGHTFALL // THE CLOSING CHAPTER"
+    voiceover: "A peaceful close to the winter chapter — and a quiet welcome to the journeys waiting ahead."

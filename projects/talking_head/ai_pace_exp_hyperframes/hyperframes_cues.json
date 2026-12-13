@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "project_name": "Can't Keep Up With AI \u2014 Edited Reel v2 (9:16)",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "timeline_duration": 29.121,
+  "overlays_dir": "D:\\vlogging_automation\\projects\\talking_head\\ai_pace_exp_hyperframes\\overlays",
+  "cues": [
+    {
+      "id": "hook_pill",
+      "kind": "title_pill",
+      "start": 0.15,
+      "end": 2.95,
+      "duration": 2.8,
+      "title": "CAN'T KEEP UP WITH AI?",
+      "subtitle": "Honest Tech Talk // 2026",
+      "items": [],
+      "theme": {},
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "expected_output": "D:\\vlogging_automation\\projects\\talking_head\\ai_pace_exp_hyperframes\\overlays\\hook_pill.mov",
+      "accepted_extensions": [
+        ".mov",
+        ".webm",
+        ".png",
+        ".apng",
+        ".mp4"
+      ]
+    },
+    {
+      "id": "ai_notifications",
+      "kind": "notification_stack",
+      "start": 3.1,
+      "end": 7.0,
+      "duration": 3.9,
+      "title": "",
+      "subtitle": "",
+      "items": [
+        {
+          "app": "AI ALERT",
+          "badge": "NEW",
+          "title": "Frontier Model v5 Just Dropped",
+          "time": "now"
+        },
+        {
+          "app": "DEV FEED",
+          "badge": "14+",
+          "title": "New Agent Frameworks Today",
+          "time": "2m"
+        },
+        {
+          "app": "VIDEO AI",
+          "badge": "HOT",
+          "title": "Real-Time Gen4 Goes Viral",
+          "time": "5m"
+        }
+      ],
+      "theme": {},
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "expected_output": "D:\\vlogging_automation\\projects\\talking_head\\ai_pace_exp_hyperframes\\overlays\\ai_notifications.mov",
+      "accepted_extensions": [
+        ".mov",
+        ".webm",
+        ".png",
+        ".apng",
+        ".mp4"
+      ]
+    },
+    {
+      "id": "no_idea_stamp",
+      "kind": "kinetic_impact",
+      "start": 7.2,
+      "end": 9.7,
+      "duration": 2.5,
+      "title": "NO IDEA.",
+      "subtitle": "Zero clue what dropped today",
+      "items": [],
+      "theme": {},
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "expected_output": "D:\\vlogging_automation\\projects\\talking_head\\ai_pace_exp_hyperframes\\overlays\\no_idea_stamp.mov",
+      "accepted_extensions": [
+        ".mov",
+        ".webm",
+        ".png",
+        ".apng",
+        ".mp4"
+      ]
+    },
+    {
+      "id": "pace_overload",
+      "kind": "overload_meter",
+      "start": 10.6,
+      "end": 16.4,
+      "duration": 5.8,
+      "title": "AI PACE METER",
+      "subtitle": "Daily releases vs. human bandwidth",
+      "items": [],
+      "theme": {},
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "expected_output": "D:\\vlogging_automation\\projects\\talking_head\\ai_pace_exp_hyperframes\\overlays\\pace_overload.mov",
+      "accepted_extensions": [
+        ".mov",
+        ".webm",
+        ".png",
+        ".apng",
+        ".mp4"
+      ]
+    },
+    {
+      "id": "comment_cta",
+      "kind": "cta_card",
+      "start": 22.8,
+      "end": 26.8,
+      "duration": 4.0,
+      "title": "HOW DO YOU KEEP UP?",
+      "subtitle": "Drop your AI workflow below...",
+      "items": [],
+      "theme": {},
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "expected_output": "D:\\vlogging_automation\\projects\\talking_head\\ai_pace_exp_hyperframes\\overlays\\comment_cta.mov",
+      "accepted_extensions": [
+        ".mov",
+        ".webm",
+        ".png",
+        ".apng",
+        ".mp4"
+      ]
+    }
+  ]
+}

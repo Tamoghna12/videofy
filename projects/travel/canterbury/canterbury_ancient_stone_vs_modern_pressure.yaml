@@ -1,0 +1,103 @@
+recipe_version: 2
+name: "The Living Archive: 900-Year-Old Stone vs Modern Pressure"
+description: "A philosophical 9:16 vertical travel essay following an Indian PhD researcher walking along Canterbury's medieval Roman walls and timber alleys, finding perspective and quiet courage in ancient masonry."
+preset: "cinematic_portrait_reel"
+concept: "ancient_stone_vs_modern_pressure"
+aspect: "9:16"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "Students and researchers looking for perspective during periods of academic pressure"
+    awareness: "cold"
+  content_pillar: "hidden_history_perspective"
+  viewer_promise: "Use Canterbury's surviving walls to put a difficult modern deadline into historical perspective."
+  hook:
+    primary: "This ancient wall changed how I think about academic pressure."
+    alternatives:
+      - "Nine centuries of stone made today's deadline feel smaller."
+      - "What Canterbury's walls taught me about surviving difficult weeks."
+  payoff: "Durable work is built patiently, and today's pressure is temporary even when it feels absolute."
+  viewer_value:
+    type: "historical_fact"
+    takeaway: "Use the age and survival of a familiar place to reframe short-term pressure."
+  target_duration_seconds: 55
+
+footage_dir: "raw_footage/canterbery_city_to_whitstable"
+output_file: "edit/instagram_9x16/canterbury_ancient_stone_vs_modern_pressure.mp4"
+qc_file: "C:/Users/tamog/.gemini/antigravity-ide/brain/1442ecfd-563d-4b41-bd91-ca81acff2c87/qc_sheet_canterbury_ancient_stone.png"
+
+# Color Grading & Film Tone
+grade: "maritime_film"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Multi-Emotional Voice Cloned Archetype
+voice_sample: "contemplative"
+voiceover_speed: 1.0
+
+# Audio Architecture
+music: "bach_cello_suite_no1_prelude.mp3"
+sfx: "church_bells_cathedral.mp3"
+music_rights:
+  asset: "bach_cello_suite_no1_prelude.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 65.0
+
+# Typography & Framing
+title: "THE LIVING ARCHIVE"
+subtitle: "CANTERBURY WALLS // 900 YEARS OF ENDURANCE"
+outro_title: "QUIET PERSISTENCE"
+outro_subtitle: "Canterbury City Walls • Kent 📍"
+handle: "@tamoghna.travels"
+
+# Visual Timeline & 1st-Person Spoken Narration (Audio-Driven Sync)
+shots:
+  - file: "DJI_20251102143856_0006_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "CANTERBURY GARDENS // AUTUMN REFLECTION"
+    voiceover: "Whenever academic deadlines feel crushing... I walk past this nine-hundred-year-old stone wall."
+
+  - file: "DJI_20251102145115_0007_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "ROMAN CITY WALLS // ANCIENT BULWARK"
+    voiceover: "I spent years studying digital algorithms... Yet this medieval masonry, taught me far more about endurance."
+
+  - file: "DJI_20251102145209_0008_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "FLINT AND MORTAR // CENTURIES OF SILENCE"
+    voiceover: "Look closely at this flint... Wars, plagues, and empires — all washed against these exact stones."
+
+  - file: "DJI_20251102145239_0009_D.MP4"
+    start: 0.5
+    end: 7.0
+    caption: "HISTORIC PARAPETS // SUNLIT DEFENCE"
+    voiceover: "The people who laid these foundations had their own panics... The wall, outlived them all."
+
+  - file: "DJI_20251102145252_0010_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "TIMBER HERITAGE // MEDIEVAL LANES"
+    voiceover: "Medieval timber framing... that learned to bend with the winter storms, rather than break."
+
+  - file: "DJI_20251102145410_0012_D.MP4"
+    start: 0.5
+    end: 7.0
+    caption: "COBBLESTONE PATHWAYS // HISTORIC SCALE"
+    voiceover: "Walking these cobblestones... puts your modern urgency into true historical perspective."
+
+  - file: "DJI_20251102145614_0014_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "WALL PROMENADE // DRIFTING AMBER"
+    voiceover: "Endurance isn't sprinted... It is built patiently, stone by heavy stone."
+
+  - file: "DJI_20251102145729_0015_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "CANTERBURY SPIRES // QUIET RESOLVE"
+    voiceover: "Take a breath, and return to your work... If stone stands for nine centuries, you can survive today."

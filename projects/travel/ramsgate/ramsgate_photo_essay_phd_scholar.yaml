@@ -1,0 +1,87 @@
+name: "Ramsgate Photo Essay: Coastal Solitude & The Scholar's Mind"
+description: "A contemplative first-person visual essay rendered from 4K still photography with cinematic black bars, personal voiceover, and kinetic word-by-word subtitles."
+preset: "cinematic_portrait_reel"
+aspect: "9:16"
+
+footage_dir: "D:/vlogging_automation/raw_footage/canterbury_to_ramsgate"
+output_file: "edit/instagram_9x16/ramsgate_photo_essay_phd_scholar.mp4"
+qc_file: "C:/Users/tamog/.gemini/antigravity-ide/brain/1442ecfd-563d-4b41-bd91-ca81acff2c87/qc_sheet_ramsgate_photo_essay.png"
+
+# Color Grading & Aesthetic
+grade: "maritime_film"
+lut: null
+black_bars: true
+
+# Audio Architecture
+music: "solas_jamie_duffy.mp3"
+sfx: "ocean_waves_crashing.mp3"
+max_duration: 65.0
+
+# Typography & Framing
+title: "THE SCHOLAR AT SEA"
+subtitle: "CANTERBURY TO RAMSGATE // A VISUAL ESSAY"
+outro_title: "COASTAL CLARITY"
+outro_subtitle: "Kent Coastline • 2026 // @tamoghna.travels 📍"
+handle: "@tamoghna.travels"
+
+# Visual Timeline & 1st-Person Spoken Narration
+shots:
+  - file: "20260307_150328.jpg"
+    start: 0.0
+    end: 6.0
+    caption: "CANTERBURY DEPARTURE // BEYOND THE DESK"
+    voiceover: "When you spend your weeks immersed in academic research, the mind begins to treat the world as a system of abstractions."
+
+  - file: "20260307_152210.jpg"
+    start: 0.0
+    end: 6.0
+    caption: "TUDOR HIGH STREET // LIVING MEMORY"
+    voiceover: "Leaving Canterbury behind, you realize history isn't just recorded in archival texts—it lives in timber, stone, and silence."
+
+  - file: "20260307_152344.jpg"
+    start: 0.0
+    end: 6.0
+    caption: "ANCIENT STONE PASSAGE // ESCAPING TO COAST"
+    voiceover: "Every journey east toward the coastline feels like unburdening the intellect, trading complex theories for raw perception."
+
+  - file: "20260307_164953.jpg"
+    start: 0.0
+    end: 6.5
+    caption: "RAMSGATE ROYAL HARBOUR // WHERE LAND MEETS SEA"
+    voiceover: "Reaching Ramsgate, Britain’s only Royal Harbour, the sudden openness of the sea resets your sense of scale."
+
+  - file: "20260307_165006.jpg"
+    start: 0.0
+    end: 6.5
+    caption: "THE MOORED MARINA // REFLECTED DISCIPLINE"
+    voiceover: "Watching these boats tethered to floating pontoons reminds me that patience is an active, disciplined state of being."
+
+  - file: "20260307_165243.jpg"
+    start: 0.0
+    end: 7.0
+    caption: "EAST PIER LIGHTHOUSE // BEACON IN THE MIST"
+    voiceover: "Out on the granite pier, standing before the lighthouse, you understand why scholars and sailors both seek quiet beacons in the fog."
+
+  - file: "20260307_165923.jpg"
+    start: 0.0
+    end: 6.0
+    caption: "WORKING PILOT BASIN // PATIENT TIDES"
+    voiceover: "The water here doesn't hurry. It yields to the tide, yet slowly shapes the stone over centuries of patient effort."
+
+  - file: "20260307_180824.jpg"
+    start: 0.0
+    end: 6.5
+    caption: "VICTORIAN ROYAL ARCHES // ENDURING ARCHITECTURE"
+    voiceover: "As twilight falls, the Victorian royal arches light up above the quay—a quiet testament to human craft enduring against the elements."
+
+  - file: "20260307_180839.jpg"
+    start: 0.0
+    end: 6.5
+    caption: "NIGHT WATER REFLECTIONS // DEEP CLARITY"
+    voiceover: "Looking at the amber lantern lights shivering on the tide, you find the clarity that hours behind a screen could never offer."
+
+  - file: "20260307_183341.jpg"
+    start: 0.0
+    end: 6.0
+    caption: "RAMSGATE STATION // THE JOURNEY HOME"
+    voiceover: "Waiting on the quiet platform for the train home, you carry the sea back with you—grounded, observant, and renewed."

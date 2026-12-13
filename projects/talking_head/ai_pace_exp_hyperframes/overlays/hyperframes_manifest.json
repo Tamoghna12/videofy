@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "overlays": [
+    {
+      "id": "hook_pill",
+      "file": "hook_pill.mov",
+      "kind": "title_pill",
+      "start": 0.15,
+      "duration": 2.8,
+      "x": 0,
+      "y": 0,
+      "sfx": "pop_bubble_ui.mp3"
+    },
+    {
+      "id": "ai_notifications",
+      "file": "ai_notifications.mov",
+      "kind": "notification_stack",
+      "start": 3.1,
+      "duration": 3.9,
+      "x": 0,
+      "y": 0,
+      "sfx": null
+    },
+    {
+      "id": "no_idea_stamp",
+      "file": "no_idea_stamp.mov",
+      "kind": "kinetic_impact",
+      "start": 7.2,
+      "duration": 2.5,
+      "x": 0,
+      "y": 0,
+      "sfx": "whoosh_fast.mp3"
+    },
+    {
+      "id": "pace_overload",
+      "file": "pace_overload.mov",
+      "kind": "overload_meter",
+      "start": 10.6,
+      "duration": 5.8,
+      "x": 0,
+      "y": 0,
+      "sfx": "pop_bubble_ui.mp3"
+    },
+    {
+      "id": "comment_cta",
+      "file": "comment_cta.mov",
+      "kind": "cta_card",
+      "start": 22.8,
+      "duration": 4.0,
+      "x": 0,
+      "y": 0,
+      "sfx": "minimal_bell_chime.mp3"
+    }
+  ]
+}

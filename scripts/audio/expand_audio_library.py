@@ -25,10 +25,11 @@ import json
 import os
 import shutil
 import subprocess
-import urllib.request
 from pathlib import Path
 import numpy as np
 import scipy.signal
+
+from video_templates.core.downloads import secure_download
 
 WORKSPACE_ROOT = Path(__file__).resolve().parent
 AUDIO_BASE = WORKSPACE_ROOT / "assets" / "audio"
@@ -123,20 +124,26 @@ def download_and_normalize(url, out_mp3, target_lufs=-16.0):
     out_mp3 = Path(out_mp3)
     tmp_file = out_mp3.parent / f"_tmp_{out_mp3.stem}.ogg"
     
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
-    with urllib.request.urlopen(req, timeout=30) as resp, open(tmp_file, "wb") as f:
-        while chunk := resp.read(65536):
-            f.write(chunk)
-            
-    cmd = [
-        "ffmpeg", "-y", "-v", "error",
-        "-i", str(tmp_file),
-        "-af", f"loudnorm=I={target_lufs}:LRA=7:TP=-1.0",
-        "-c:a", "libmp3lame", "-b:a", "320k",
-        str(out_mp3)
-    ]
-    subprocess.run(cmd, check=True)
-    tmp_file.unlink(missing_ok=True)
+    temp_output = out_mp3.with_name(f".{out_mp3.name}.part.mp3")
+    try:
+        secure_download(
+            url,
+            tmp_file,
+            allowed_hosts={"upload.wikimedia.org"},
+            timeout=60,
+        )
+        cmd = [
+            "ffmpeg", "-y", "-v", "error",
+            "-i", str(tmp_file),
+            "-af", f"loudnorm=I={target_lufs}:LRA=7:TP=-1.0",
+            "-c:a", "libmp3lame", "-b:a", "320k",
+            str(temp_output)
+        ]
+        subprocess.run(cmd, check=True)
+        os.replace(temp_output, out_mp3)
+    finally:
+        tmp_file.unlink(missing_ok=True)
+        temp_output.unlink(missing_ok=True)
 
 
 # ==============================================================================

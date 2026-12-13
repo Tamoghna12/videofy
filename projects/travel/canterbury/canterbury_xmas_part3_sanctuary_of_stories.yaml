@@ -1,0 +1,67 @@
+name: "Christmas in Canterbury Part 3: The Sanctuary of Stories"
+preset: "cinematic_landscape"
+title: "THE SANCTUARY OF STORIES"
+subtitle: "PART 3: THE OLD BOOKSHOP // WINTER'S QUIET REFUGE"
+outro_title: "PART 3: THE SANCTUARY OF STORIES"
+outro_subtitle: "Inside Canterbury's Historic Bookshop • Kent 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbury_in_chirstmas"
+output_file: "edit/cinematic_16x9/canterbury_xmas_part3_sanctuary_of_stories.mp4"
+qc_file: "edit/verify/qc_sheet_xmas_part3.png"
+
+grade: "christmas_warmth"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+music: "satie_gymnopedie_no1.mp3"
+sfx: "vintage_vinyl_crackle.mp3"
+black_bars: true
+max_duration: 80.0
+
+shots:
+  - file: "DJI_20251229163152_0095_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "THE OLD BOOKSHOP // THRESHOLD OF STORIES"
+    voiceover: "Stepping inside from the cold, where the scent of aged paper welcomes you instantly."
+
+  - file: "DJI_20251229163339_0096_D.MP4"
+    start: 0.2
+    end: 4.0
+    caption: "TALL BOOKSHELVES // QUIET AISLES"
+    voiceover: "Walls of forgotten volumes stacked ceiling-high."
+
+  - file: "DJI_20251229163419_0097_D.MP4"
+    start: 1.0
+    end: 12.0
+    caption: "LITERARY NOOKS // WINTER READERS"
+    voiceover: "Here, in the hushed corners, time seems to pause completely."
+
+  - file: "DJI_20251229163501_0098_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "THE SPIRAL STAIRCASE // TIMBER STEPS"
+    voiceover: "Creaking wooden steps leading upward into deeper quiet."
+
+  - file: "DJI_20251229163501_0098_D.MP4"
+    start: 11.0
+    end: 22.0
+    caption: "SECOND FLOOR MEZZANINE // HIDDEN CORRIDORS"
+    voiceover: "Each floor holds decades of history waiting to be rediscovered."
+
+  - file: "DJI_20251229164057_0099_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "VINTAGE PRINTS // TITANIC POSTERS"
+    voiceover: "Old maritime posters and weathered illustrations lining the stairwell."
+
+  - file: "DJI_20251229164131_0100_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "LOOKING DOWN // SPIRAL WOODWORK"
+    voiceover: "A warm sanctuary tucked right away from the winter winds outside."
+
+  - file: "DJI_20251229164418_0101_D.MP4"
+    start: 1.0
+    end: 12.0
+    caption: "COLLECTOR'S CORNER // THE RETURN"
+    voiceover: "Proof that the greatest journeys often begin on the quietest page."

@@ -1,0 +1,124 @@
+recipe_version: 2
+name: "Folkestone & Historic Kent: The Winter Threshold"
+description: "A 16:9 Full HD winter twilight story along the English Channel cliffs of Folkestone on New Year's Eve, descending through chalk paths to the crimson tide, and walking beneath festive blue lights and medieval timber taverns."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "Solitary wanderers and travellers reflecting on thresholds, endings, and new beginnings"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience standing on the clifftops of England at the close of the year, watching the winter sun drown into the Channel and finding stillness."
+  hook:
+    primary: "There is no better place to say goodbye to a year than England's edge."
+    alternatives:
+      - "Standing between the last light of December and the first dark of January."
+      - "Why watching the year expire over the English Channel brings stillness."
+  payoff: "Standing between the dying light of one year and the first dark of the next, you need stillness, not resolutions."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Mark major transitions not with crowded noise, but with quiet physical presence at the edge of the water."
+  target_duration_seconds: 96
+
+footage_dir: "raw_footage/folkstone_town"
+output_file: "edit/cinematic_16x9/folkstone_full_story.mp4"
+qc_file: "edit/verify/qc_sheet_folkstone_full_story.png"
+
+# Color Grading & Film Tone
+grade: "maritime_film"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Cloned Voice Archetype
+voice_sample: "contemplative"
+voiceover_speed: 0.95
+
+# Audio Architecture
+music: "debussy_reverie.mp3"
+sfx: "ocean_waves_crashing.mp3"
+music_rights:
+  asset: "debussy_reverie.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 100.0
+
+# Typography & Framing
+title: "THE WINTER THRESHOLD"
+subtitle: "FOLKESTONE & HISTORIC KENT // NEW YEAR'S TWILIGHT"
+outro_title: "CROSSING THE THRESHOLD"
+outro_subtitle: "English Channel Cliffs • Kent 📍"
+handle: "@tamoghna.travels"
+
+# 4-Act Visual Timeline & Spoken Story Narration
+shots:
+  # Act I: The Edge of England
+  - file: "DJI_20251231162846_0102_D.MP4"
+    start: 2.0
+    end: 11.0
+    caption: "ACT I // THE LEAS PROMENADE"
+    voiceover: "There is no better place to say goodbye to a difficult year than the clifftop edge of England."
+
+  - file: "DJI_20251231164255_0104_D.MP4"
+    start: 3.0
+    end: 11.5
+    caption: "PULHAMITE CAVES // CLIFF PATH"
+    voiceover: "A steep path winds down through cold chalk and stone, carved into the face of the Channel coast."
+
+  # Act II: Sunset on Sandgate Strand
+  - file: "DJI_20251231165446_0107_D.MP4"
+    start: 2.0
+    end: 10.5
+    caption: "ACT II // SANDGATE STRAND"
+    voiceover: "At the water's edge, crimson light holds across the swell as the final afternoon of December dissolves."
+
+  - file: "DJI_20251231170907_0108_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "TWILIGHT TIDE // COLD WATERS"
+    voiceover: "Watching the tide sweep against pebble and rock, washing away the weight of months gone by."
+
+  # Act III: The Illuminated Town
+  - file: "DJI_20251231173955_0109_D.MP4"
+    start: 4.5
+    end: 13.0
+    caption: "ACT III // BLUE FESTIVE CANOPY"
+    voiceover: "Stepping into town as deep dusk falls, where canopies of cool blue light welcome the winter night."
+
+  - file: "DJI_20251231174749_0110_D.MP4"
+    start: 4.0
+    end: 12.5
+    caption: "PRECINCT PROMENADE // NEW YEAR'S EVE"
+    voiceover: "Families wander through the chill, surrounded by the gentle warmth of an old coastal community."
+
+  # Act IV: Historic Cobblestones & New Dawn
+  - file: "DJI_20260101165421_0112_D.MP4"
+    start: 2.0
+    end: 10.5
+    caption: "ACT IV // NEW YEAR'S DUSK"
+    voiceover: "On New Year's Day, centuries of timber-beamed history glow quietly beneath the January sky."
+
+  - file: "DJI_20260101165624_0114_D.MP4"
+    start: 3.5
+    end: 12.0
+    caption: "COBBLESTONE ALLEY // LIVING STONES"
+    voiceover: "Wars, plagues, and forgotten panics once walked these stones — putting our temporary worries into perspective."
+
+  - file: "DJI_20260101170206_0117_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "OLD WEAVERS // CENTURIES OF STORIES"
+    voiceover: "At the Old Weavers House, dark oak beams have watched hundreds of winters begin and fade."
+
+  - file: "DJI_20260101170421_0118_D.MP4"
+    start: 2.5
+    end: 11.0
+    caption: "THE BLACK GRIFFIN // EVENING GLOW"
+    voiceover: "A warm pub lantern flickers on the corner, offering quiet shelter from the coastal wind."
+
+  - file: "DJI_20260101170715_0121_D.MP4"
+    start: 2.0
+    end: 12.5
+    caption: "CARRYING THE LIGHT // A NEW BEGINNING"
+    voiceover: "Standing between the dying light of one year and the first dark of the next, you need stillness, not resolutions."

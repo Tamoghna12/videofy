@@ -1,0 +1,43 @@
+{
+  "validation": "passed",
+  "summary": {
+    "study_id": "phase4-target-viewer-validation-2026-10-04",
+    "status": "collecting",
+    "minimum_panel_size": 5,
+    "pair_count": 3,
+    "complete_pair_count": 0,
+    "target_reviewer_count": 0,
+    "pairs": [
+      {
+        "id": "lboro-solo-sunday",
+        "paired_target_reviewers": 0,
+        "complete": false,
+        "medians": {},
+        "median_paired_improvement": null,
+        "passed": false
+      },
+      {
+        "id": "canterbury-deadlines",
+        "paired_target_reviewers": 0,
+        "complete": false,
+        "medians": {},
+        "median_paired_improvement": null,
+        "passed": false
+      },
+      {
+        "id": "kolkata-first-routine",
+        "paired_target_reviewers": 0,
+        "complete": false,
+        "medians": {},
+        "median_paired_improvement": null,
+        "passed": false
+      }
+    ],
+    "release_ready": false,
+    "blockers": [
+      "lboro-solo-sunday: needs 5 more complete paired target-viewer reviews",
+      "canterbury-deadlines: needs 5 more complete paired target-viewer reviews",
+      "kolkata-first-routine: needs 5 more complete paired target-viewer reviews"
+    ]
+  }
+}

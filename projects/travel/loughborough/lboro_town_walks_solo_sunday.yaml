@@ -1,0 +1,110 @@
+recipe_version: 2
+name: "Loughborough Town Walk: The Art of Solo Sundays"
+description: "A contemplative 9:16 vertical travel reel following an Indian PhD researcher's quiet Sunday walk through Loughborough—from autumn residential terraces through the historic market square and clock tower to the twilight grocery routine and feeling at home in England."
+preset: "cinematic_portrait_reel"
+concept: "solo_sunday_everyday_solitude"
+aspect: "9:16"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "International postgraduate students learning to feel at home away from family"
+    awareness: "cold"
+  content_pillar: "practical_solo_living"
+  viewer_promise: "Show how an ordinary solo routine can turn unfamiliar surroundings into a sense of belonging."
+  hook:
+    primary: "A solo Sunday taught me the difference between loneliness and belonging."
+    alternatives:
+      - "The routine that finally made Loughborough feel like home."
+      - "Moving abroad made ordinary Sundays unexpectedly important."
+  payoff: "Belonging arrives through repeated everyday rituals rather than one dramatic moment."
+  viewer_value:
+    type: "practical_action"
+    takeaway: "Create one repeatable local ritual when a new city still feels unfamiliar."
+  target_duration_seconds: 55
+
+footage_dir: "raw_footage/lboro_town_walks"
+output_file: "edit/instagram_9x16/lboro_town_walks_solo_sunday.mp4"
+qc_file: "C:/Users/tamog/.gemini/antigravity-ide/brain/1442ecfd-563d-4b41-bd91-ca81acff2c87/qc_sheet_lboro_solo_sunday.png"
+
+# Color Grading & Tone
+grade: "clean_landscape"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Multi-Emotional Voice Cloned Archetype
+voice_sample: "conversational"
+voiceover_speed: 1.0
+
+# Audio Architecture
+music: "satie_gymnopedie_no1.mp3"
+sfx: "church_bells_cathedral.mp3"
+music_rights:
+  asset: "satie_gymnopedie_no1.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 85.0
+
+# Typography & Framing
+title: "THE ART OF SOLO SUNDAYS"
+subtitle: "LOUGHBOROUGH TOWN WALK // AUTUMN TWILIGHT"
+outro_title: "FINDING ROOTS"
+outro_subtitle: "Loughborough • Leicestershire 📍"
+handle: "@tamoghna.travels"
+
+# Visual Timeline & Spoken Story Arc
+shots:
+  - file: "DJI_20251025184251_0009_D.MP4"
+    start: 1.0
+    end: 8.5
+    caption: "VICTORIAN TERRACES // AUTUMN AFTERNOON"
+    voiceover: "There is a quiet art... [pause 450ms] to spending a Sunday completely alone, in Loughborough[[Luff-bruh]]."
+
+  - file: "DJI_20251025184803_0010_D.MP4"
+    start: 1.0
+    end: 8.5
+    caption: "AVENUE WALK // TOWARD TOWN"
+    voiceover: "When you spend sixty hours a week buried in research... [pause 500ms] your mind craves the rhythm of leaves underfoot."
+
+  - file: "DJI_20251025184924_0109_D.MP4"
+    start: 1.0
+    end: 8.0
+    caption: "THE GRIFFIN GATEWAY // HIGH STREET"
+    voiceover: "Stepping into the high street... [pause 400ms] where centuries of footsteps have smoothed the exact same stones."
+
+  - file: "DJI_20251025185358_0111_D.MP4"
+    start: 1.0
+    end: 8.0
+    caption: "TOWN HALL SQUARE // MARKET PLACE"
+    voiceover: "The clock tower stands like an unhurried anchor... [breath] reminding you that time doesn't always have to be rushed."
+
+  - file: "DJI_20251025185642_0112_D.MP4"
+    start: 1.0
+    end: 8.0
+    caption: "CHURCH GATE // HISTORIC CORNER"
+    voiceover: "In a foreign country, you learn to observe without needing to speak... [pause 450ms] feeling connected simply by sharing the air."
+
+  - file: "DJI_20251025193748_0117_D.MP4"
+    start: 1.0
+    end: 8.5
+    caption: "TWILIGHT ARRIVAL // SAINSBURY'S"
+    voiceover: "As deep blue twilight settles over Leicestershire[[Lester-sheer]]... [pause 450ms] the walk winds down with an ordinary evening ritual."
+
+  - file: "DJI_20251025193943_0118_D.MP4"
+    start: 0.5
+    end: 5.2
+    caption: "GROCERY AISLES // A TASTE OF HOME"
+    voiceover: "Picking up groceries... [pause 350ms] flavours that bridge five thousand miles back to Kolkata[[Cole-cutta]]."
+
+  - file: "DJI_20251025194634_0121_D.MP4"
+    start: 1.0
+    end: 7.0
+    caption: "SELF-CHECKOUT // DAILY RHYTHMS"
+    voiceover: "Scanning the evening basket... [pause 350ms] surrounded by the gentle, familiar hum of community."
+
+  - file: "DJI_20251025194657_0122_D.MP4"
+    start: 0.5
+    end: 7.5
+    caption: "CONTACTLESS TAP // BELONGING"
+    voiceover: "A simple card tap... [pause 500ms] You step into the cool evening air, knowing you are no longer visiting. [pause 350ms] You live here."
+

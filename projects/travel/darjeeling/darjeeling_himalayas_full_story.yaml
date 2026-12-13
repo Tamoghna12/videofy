@@ -1,0 +1,183 @@
+recipe_version: 2
+name: "Darjeeling — Travel Diary Dec 2023"
+description: "A first-person Himalayan travel diary from the North Bengal plains and rushing rivers up through mountain hairpins to the golden sunrise on Mount Kanchenjunga."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: false
+overlay_style: "diary"
+
+editorial:
+  audience:
+    primary: "Travelers and culture enthusiasts looking for an authentic first-person journey through Darjeeling and the Eastern Himalayas"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience our winter journey from the plains of Bengal up through winding mountain roads to the golden sunrise on Kanchenjunga."
+  hook:
+    primary: "December twenty-second. Heading across North Bengal towards the foothills."
+    alternatives:
+      - "Leaving the plains behind, heading up into the cold Himalayan silence of Darjeeling."
+      - "A winter journey from Siliguri to the highest ridges of Darjeeling."
+  payoff: "Standing there with the morning sun warming your face... it makes every freezing kilometer worth it."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "The real magic of the mountains isn't just the peak at dawn, but every step and winding turn it took to get there."
+  target_duration_seconds: 93
+
+footage_dir: "F:/Darjeeling/Videos/landscape"
+output_file: "F:/Darjeeling/Videos/output/darjeeling_landscape.mp4"
+qc_file: "F:/Darjeeling/Videos/output/qc_sheet_darjeeling_landscape.png"
+
+grade: "himalayan_cinema"
+lut: null
+
+voice_sample: "conversational"
+voiceover_speed: 0.94
+
+native_audio:
+  enabled: true
+  volume: 1.0
+  duck: 0.60
+  j_lead: 0.5
+  l_tail: 0.4
+  target_mean_db: -28.0
+  max_gain_db: 24.0
+  gap_fill: true
+
+music: "kmacleod_dhaka.mp3"
+music_volume: 0.52
+music_duck_ratio: 0.62
+sfx: "forest_birds_wind.mp3"
+sfx_volume: 0.38
+music_rights:
+  asset: "kmacleod_dhaka.mp3"
+  license_type: "royalty_free"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#south-asian-world-tracks--required-credit"
+max_duration: 96.0
+
+title: "Darjeeling"
+subtitle: "Winter Diary // 22–27 Dec 2023"
+handle: "@tamoghna.travels"
+
+shots:
+  - file: "20231222_134627.mp4"
+    start: 0.1
+    end: 4.7
+    place: "North Bengal Plains"
+    date: "22 Dec 2023"
+    caption: "North Bengal Plains"
+    voiceover: "December twenty-second. Heading across North Bengal towards the foothills."
+
+  - file: "20231224_134605.mp4"
+    start: 0.5
+    end: 7.8
+    place: "Teesta Riverbed"
+    date: "24 Dec 2023"
+    caption: "Teesta Riverbed"
+    voiceover: "By the Teesta riverbed, you hear the glacial roar before you even see the water."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231224_135918.mp4"
+    start: 0.5
+    end: 4.0
+    place: "Teesta Canyon"
+    date: "24 Dec 2023"
+    caption: "Teesta Canyon"
+
+  - file: "20231224_142024.mp4"
+    start: 1.0
+    end: 5.5
+    place: "Teesta Glacial Eddy"
+    date: "24 Dec 2023"
+    caption: "Teesta Glacial Eddy"
+
+  - file: "20231224_144002.mp4"
+    start: 1.0
+    end: 6.5
+    place: "Coronation Gorge"
+    date: "24 Dec 2023"
+    caption: "Coronation Gorge"
+
+  - file: "20231225_130926.mp4"
+    start: 2.0
+    end: 13.5
+    speed_ramp: "fast_in"
+    place: "Hill Cart Road"
+    date: "25 Dec 2023"
+    caption: "Hill Cart Road"
+    voiceover: "We took a shared Bolero from the plains, winding up steep hairpin turns into the clouds."
+
+  - file: "20231225_142201.mp4"
+    start: 0.5
+    end: 5.5
+    place: "Senchal Pine Canopy"
+    date: "25 Dec 2023"
+    caption: "Senchal Pine Canopy"
+
+  - file: "20231225_124656.mp4"
+    start: 1.0
+    end: 11.5
+    speed_ramp: "fast_in"
+    place: "Himalayan Ridge Road"
+    date: "25 Dec 2023"
+    caption: "Himalayan Ridge Road"
+    voiceover: "Past five thousand feet, the air turned freezing, with prayer flags fluttering in the pines."
+
+  - file: "20231226_064427.mp4"
+    start: 1.0
+    end: 9.0
+    place: "Darjeeling Town"
+    date: "26 Dec 2023"
+    caption: "Darjeeling Town"
+    voiceover: "By December twenty-sixth, we reached Darjeeling, with the entire valley sleeping under blue mist."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231226_063515.mp4"
+    start: 1.0
+    end: 6.0
+    place: "Misty Ridge"
+    date: "26 Dec 2023"
+    caption: "Misty Ridge"
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231227_060530.mp4"
+    start: 1.0
+    end: 10.0
+    place: "Tiger Hill Pre-Dawn"
+    date: "27 Dec 2023"
+    caption: "Tiger Hill Pre-Dawn"
+    voiceover: "Six AM at Tiger Hill. Freezing in the dark, watching the moon sink as everyone waited for dawn."
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231227_061349.mp4"
+    start: 2.0
+    end: 7.5
+    place: "First Light Ridge"
+    date: "27 Dec 2023"
+    caption: "First Light Ridge"
+    transition: "fade"
+    transition_duration: 0.6
+
+  - file: "20231227_063301.mp4"
+    start: 0.5
+    end: 10.0
+    place: "Kanchenjunga Sunrise"
+    date: "27 Dec 2023"
+    caption: "Kanchenjunga Sunrise"
+    voiceover: "And then, Mount Kanchenjunga[[Kahn-chen-jung-gah]] lit up in pure gold, forty miles away across the ridge."
+    transition: "fade"
+    transition_duration: 0.8
+
+  - file: "20231227_072134.mp4"
+    start: 1.0
+    end: 12.0
+    place: "Darjeeling Pines"
+    date: "27 Dec 2023"
+    caption: "Darjeeling Pines"
+    voiceover: "Standing there with the morning sun warming your face... it makes every freezing kilometer worth it."
+    transition: "fade"
+    transition_duration: 0.6

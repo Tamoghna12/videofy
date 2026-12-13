@@ -1,0 +1,67 @@
+name: "Canterbury to Whitstable Part 3: Tides of Whitstable"
+preset: "cinematic_landscape"
+title: "TIDES OF WHITSTABLE"
+subtitle: "PART 3: THE SHINGLE SHORE // COASTAL GOLDEN HOUR"
+outro_title: "PART 3: TIDES OF WHITSTABLE"
+outro_subtitle: "Where Land Meets the English Channel • Whitstable 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbery_city_to_whitstable"
+output_file: "edit/cinematic_16x9/canterbury_part3_tides_of_whitstable.mp4"
+qc_file: "edit/verify/qc_sheet_canterbury_part3.png"
+
+grade: "interstellar"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+music: "interstellar_cornfield_chase.mp3"
+sfx: "ocean_waves_crashing.mp3"
+black_bars: true
+max_duration: 85.0
+
+shots:
+  - file: "DJI_20251102154520_0024_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "PASTEL BEACH HUTS // WOODEN SAILBOATS"
+    voiceover: "Stepping onto the Whitstable seafront, where wooden boats rest peacefully on the pebbles."
+
+  - file: "DJI_20251102155410_0025_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "THE SEA WALL // ESTUARY PROMENADE"
+    voiceover: "Walking along the high sea wall with the crisp Channel breeze against your face."
+
+  - file: "DJI_20251102155436_0026_D.MP4"
+    start: 1.0
+    end: 12.0
+    caption: "KITESURFERS // OPEN CHANNEL HORIZON"
+    voiceover: "Watching sails dance against the open horizon, chasing the incoming wind."
+
+  - file: "DJI_20251102160939_0027_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "WET SHINGLE STONES // ROLLING TIDES"
+    voiceover: "The shingle beneath your feet, smoothed by millions of tides before this one."
+
+  - file: "DJI_20251102161019_0028_D.MP4"
+    start: 1.0
+    end: 8.5
+    caption: "THE SWELL // COASTAL DRIFT"
+    voiceover: "The rhythm of the water pulling you further from the noise of yesterday."
+
+  - file: "DJI_20251102162500_0030_D.MP4"
+    start: 1.0
+    end: 13.0
+    caption: "GOLDEN HOUR HARBOUR // EVENING ON THE SHINGLE"
+    voiceover: "As the sun dips toward the horizon, Whitstable turns into pure gold."
+
+  - file: "DJI_20251102162500_0030_D.MP4"
+    start: 13.0
+    end: 25.0
+    caption: "BEACH STROLLERS // THE GENTLE WAVES"
+    voiceover: "Life pauses here, in this quiet expanse between the land and the endless sea."
+
+  - file: "DJI_20251102162719_0031_D.MP4"
+    start: 1.0
+    end: 12.0
+    caption: "ESTUARY TWILIGHT // DUSK OVER THE THAMES"
+    voiceover: "A journey completed, carried home by the evening tide."

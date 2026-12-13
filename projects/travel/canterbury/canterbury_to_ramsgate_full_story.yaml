@@ -1,0 +1,118 @@
+recipe_version: 2
+name: "Canterbury to Ramsgate: The Edge of England & Victorian Tides"
+description: "A 16:9 Full HD coastal story following a researcher's journey from Canterbury out to Ramsgate Royal Harbour — walking the East Pier breakwater, climbing the Victorian arches of Madeira Walk, and watching twilight neon settle over the English Channel."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "Viewers and researchers seeking coastal perspective, maritime heritage, and unhurried cinematic storytelling"
+    awareness: "cold"
+  content_pillar: "hidden_history_perspective"
+  viewer_promise: "Step away from abstract pressure to the physical edge of England at Ramsgate Royal Harbour, from granite breakwaters to twilight seaside arcades."
+  hook:
+    primary: "When your head is full of abstract questions, walk until the land runs out."
+    alternatives:
+      - "At the eastern edge of Kent, the tide teaches a different kind of patience."
+      - "From Canterbury out to Ramsgate's Victorian harbour at dusk."
+  payoff: "The deepest clarity arrives when you step away from the desk and let the scale of the sea reset your sense of time."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Use wide coastal horizons and enduring maritime architecture to reset after intense mental work."
+  target_duration_seconds: 86
+
+footage_dir: "raw_footage/canterbury_to_ramsgate"
+output_file: "edit/cinematic_16x9/canterbury_to_ramsgate_full_story.mp4"
+qc_file: "edit/verify/qc_sheet_canterbury_to_ramsgate_full_story.png"
+
+# Color Grading & Film Tone
+grade: "maritime_film"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Cloned Voice Archetype
+voice_sample: "contemplative"
+voiceover_speed: 0.95
+
+# Audio Architecture
+music: "debussy_reverie.mp3"
+sfx: "ocean_waves_crashing.mp3"
+music_rights:
+  asset: "debussy_reverie.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 90.0
+
+# Typography & Framing
+title: "THE EDGE OF ENGLAND"
+subtitle: "CANTERBURY TO RAMSGATE // VICTORIAN TIDES"
+outro_title: "WHERE LAND MEETS SEA"
+outro_subtitle: "Ramsgate Royal Harbour • Kent Coast 📍"
+handle: "@tamoghna.travels"
+
+# 4-Act Visual Timeline & Spoken Story Narration
+shots:
+  # Act I: The Granite Breakwater
+  - file: "DJI_20260307165523_0231_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT I // RAMSGATE EAST PIER"
+    voiceover: "When you spend your weeks buried in doctoral research, you forget what physical boundaries feel like."
+
+  - file: "DJI_20260307170254_0234_D.MP4"
+    start: 0.5
+    end: 9.0
+    caption: "ROYAL HARBOUR BASIN // CHANNEL HORIZON"
+    voiceover: "Out here at Ramsgate, on the eastern tip of Kent, the edge of England opens straight into the Channel."
+
+  - file: "DJI_20260307165856_0232_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "PILOT VESSELS // WORKING WATERWAYS"
+    voiceover: "The tide never rushes to prove anything — it moves with patient, unrelenting purpose."
+
+  # Act II: The Moored Marina
+  - file: "DJI_20260307170109_0233_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT II // THE MOORED MARINA"
+    voiceover: "Watching these boats rest quietly in the basin, you realize enduring work is built the exact same way."
+
+  - file: "DJI_20260307165523_0231_D.MP4"
+    start: 12.0
+    end: 20.5
+    caption: "OUTER BREAKWATER // HEAVY GRANITE"
+    voiceover: "Block by heavy granite block, quietly taking the weight of every winter wave."
+
+  # Act III: Victorian Arches & Promenades
+  - file: "DJI_20260307170804_0235_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT III // MADEIRA WALK ARCHES"
+    voiceover: "Stepping up from the shoreline, you climb into Ramsgate's grand Victorian arches and stone terraces."
+
+  - file: "DJI_20260307171551_0236_D.MP4"
+    start: 2.0
+    end: 10.5
+    caption: "HARBOUR STREET // COASTAL PROMENADE"
+    voiceover: "Between the weathered brick facades and seaside cafes, the urgency of deadlines begins to loosen its grip."
+
+  - file: "DJI_20260307172311_0240_D.MP4"
+    start: 1.0
+    end: 9.0
+    caption: "ROYAL VICTORIA PAVILION // SEA BREEZE"
+    voiceover: "Here along the promenade, the rhythm of the tide replaces academic pressure with quiet presence."
+
+  # Act IV: Twilight by the Channel
+  - file: "DJI_20260307180612_0241_D.MP4"
+    start: 2.0
+    end: 10.5
+    caption: "ACT IV // TWILIGHT ARCADE NEON"
+    voiceover: "As twilight falls, the seafront arcades cast warm amber and neon across the damp harbour stones."
+
+  - file: "DJI_20260307180708_0242_D.MP4"
+    start: 2.0
+    end: 10.5
+    caption: "NIGHTFALL AT THE HARBOUR // CLARITY"
+    voiceover: "Sometimes leaving the desk behind and standing by the sea is the fastest way to find your clarity."

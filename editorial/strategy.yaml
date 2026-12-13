@@ -1,0 +1,105 @@
+schema_version: 1
+
+profile:
+  id: reflective_travel_v1
+  name: Reflective travel and life abroad
+  positioning: >-
+    Cinematic short-form stories about place, migration, solitude, and growth
+    that leave the viewer with one concrete insight worth remembering or saving.
+
+primary_audience:
+  label: International students and early-career researchers living away from home
+  age_range: "20-35"
+  needs:
+    - Feel understood during relocation, solitude, and academic pressure.
+    - Discover meaningful UK places through a personal perspective.
+    - Receive a practical or emotional takeaway rather than atmosphere alone.
+  viewing_context:
+    - Sound-on or caption-assisted vertical feeds.
+    - Cold discovery where the creator is not yet known to the viewer.
+    - Short attention windows with a decision to continue in the opening seconds.
+
+secondary_audience:
+  label: Reflective travel and slow-living viewers
+  needs:
+    - Strong sense of place.
+    - Calm but purposeful storytelling.
+    - Save-worthy locations, history, or observations.
+
+content_pillars:
+  - id: migration_identity
+    name: Migration and identity
+    promise: Honest stories about rebuilding a life away from home.
+    required_value: A specific emotional insight or coping lesson.
+  - id: reflective_local_travel
+    name: Reflective local travel
+    promise: A place seen through a personal transformation or question.
+    required_value: A named location plus a recommendation or observation.
+  - id: hidden_history_perspective
+    name: Hidden history and perspective
+    promise: Historical detail that reframes a modern pressure or assumption.
+    required_value: At least one verified place-specific fact.
+  - id: practical_solo_living
+    name: Practical solo living
+    promise: Useful lessons from studying, travelling, and living independently.
+    required_value: At least one action the viewer can take.
+
+editorial_principles:
+  - The first spoken or written line must make sense to a cold viewer.
+  - Every video must make one promise and deliver one payoff.
+  - Atmosphere supports the story; it is not a substitute for viewer value.
+  - Specific details are preferred over generic motivational language.
+  - The strongest available visual belongs in the opening, midpoint, or payoff.
+  - Music supports the emotional arc and must have documented usage rights.
+
+scorecard:
+  min_score: 1
+  max_score: 10
+  release_threshold: 8.0
+  target_score: 8.5
+  dimensions:
+    quality:
+      label: Visual and technical quality
+      weight: 0.25
+      anchors:
+        3: Distracting technical faults or visibly unfinished presentation.
+        5: Watchable but inconsistent footage, typography, framing, or finishing.
+        8: Polished, legible, coherent, and suitable for publication.
+        10: Distinctive, meticulous, and free of visible compromise.
+    engagement:
+      label: Engagement and retention potential
+      weight: 0.25
+      anchors:
+        3: Unclear opening, slow development, or no satisfying destination.
+        5: Understandable but easy to abandon or visually repetitive.
+        8: Immediate hook, purposeful progression, and satisfying payoff.
+        10: Irresistible opening with sustained curiosity and rewatch value.
+    background_music:
+      label: Music and sound contribution
+      weight: 0.25
+      anchors:
+        3: Distracting, poorly balanced, mismatched, or technically defective.
+        5: Functional but generic, static, or only loosely related to the story.
+        8: Clear, well-balanced, emotionally appropriate, and intentionally shaped.
+        10: Memorable sound direction that materially elevates the narrative.
+    viewer_usefulness:
+      label: Viewer usefulness
+      weight: 0.25
+      anchors:
+        3: Primarily self-expression with little transferable value.
+        5: Some emotional resonance but few concrete details or actions.
+        8: A clear insight, fact, recommendation, or action worth saving.
+        10: Exceptional practical or emotional value viewers will reuse or share.
+
+measurement:
+  north_star: Median weighted score from target-audience reviewers
+  minimum_panel_size: 5
+  comparison_rule: Compare medians across a cohort, never the best single video.
+  product_metrics:
+    - opening_hold_rate
+    - average_watch_time_seconds
+    - completion_rate
+    - rewatch_rate
+    - saves_per_view
+    - shares_per_view
+    - meaningful_comments_per_view

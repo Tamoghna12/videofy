@@ -1,0 +1,62 @@
+recipe_version: 2
+name: "Destination — 9:16 Vertical Travel Reel"
+description: "Reusable 9:16 vertical reel template for Instagram Reels, YouTube Shorts, and TikTok."
+preset: "cinematic_portrait_reel"
+aspect: "9:16"
+black_bars: true
+adaptive_color: true
+
+editorial:
+  audience:
+    primary: "Short-form travel and outdoor adventure viewers"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Feel the energy and atmosphere of Destination in under a minute."
+  hook:
+    primary: "Sixty seconds into this trail, everything noisy about the week disappeared."
+    alternatives:
+      - "One golden-hour walk that completely reset my pace."
+      - "Why waking up before dawn changes the entire feeling of this place."
+  payoff: "Some places stay with you long after the flight home."
+  viewer_value:
+    type: "travel_recommendation"
+    takeaway: "Arrive before sunrise to experience popular viewpoints in complete calm."
+  target_duration_seconds: 45
+
+footage_dir: "raw_footage/my_trip/portrait"
+output_file: "edit/reels_9x16/my_trip_reel.mp4"
+qc_file: "edit/verify/qc_sheet_my_trip_reel.png"
+
+grade: "warm_cinema"
+lut: null
+voice_sample: "conversational"
+voiceover_speed: 0.94
+
+native_audio: true
+music: "summer_pop_upbeat.mp3"
+sfx: "ocean_waves_crashing.mp3"
+music_rights:
+  asset: "summer_pop_upbeat.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md"
+
+max_duration: 50.0
+title: "DESTINATION"
+subtitle: "Golden Hour Cut"
+outro_title: "SAVE FOR LATER"
+outro_subtitle: "More stories coming soon"
+handle: ""
+
+shots:
+  - file: "CLIP_001.MP4"
+    start: 1.0
+    end: 6.5
+    speed_ramp: "fast_in"
+    caption: "FIRST LIGHT"
+    voiceover: "Sixty seconds into this trail, everything noisy about the week disappeared."
+  - file: "CLIP_002.MP4"
+    start: 1.5
+    end: 7.0
+    caption: "THE VIEWPOINT"
+    voiceover: "Arriving before sunrise gave us the entire overlook in complete stillness."

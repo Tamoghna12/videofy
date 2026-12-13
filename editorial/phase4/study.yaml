@@ -1,0 +1,63 @@
+schema_version: 1
+strategy: ../strategy.yaml
+workspace_root: ../..
+
+study:
+  id: phase4-target-viewer-validation-2026-10-04
+  created_at: "2026-10-04"
+  status: collecting
+  method: Participant-blinded, within-subject paired comparison
+  minimum_panel_size: 5
+  audience_requirement: International students or early-career researchers aged 20-35 who live away from home
+  release_rules:
+    minimum_candidate_median: 8.0
+    minimum_paired_improvement: 0.25
+    max_dimension_regression: 0.0
+  instructions:
+    - Watch each clip once on a phone at normal feed size.
+    - Use sound and captions as you normally would.
+    - Score before discussing the clip or learning which version is newer.
+    - Do not identify participants in committed study data.
+
+pairs:
+  - id: lboro-solo-sunday
+    title: Solo Sundays
+    pillar: practical_solo_living
+    baseline:
+      project: projects/travel/loughborough/lboro_town_walks_solo_sunday.yaml
+      output: edit/reels_9x16/lboro_town_walks_solo_sunday.mp4
+      sha256: 636b2761da73ebf875dc92457bff06194a75ef548e08929c119fad1041b54bad
+    candidate:
+      project: _archive/projects_phase2/lboro_town_walks_solo_sunday.yaml
+      output: _archive/edit_phase2/lboro_town_walks_solo_sunday.mp4
+      sha256: 94b150eab1dbc71f0035239e5f74e31b261f4db31f20bf5abcdf33a14f33cff3
+
+  - id: canterbury-deadlines
+    title: Canterbury Between Deadlines
+    pillar: hidden_history_perspective
+    baseline:
+      project: projects/travel/canterbury/canterbury_ancient_stone_vs_modern_pressure.yaml
+      output: edit/reels_9x16/canterbury_ancient_stone_vs_modern_pressure.mp4
+      sha256: f667f53ab02da19b46bad9bc904a42d42ea3bf017dc78e95f0a25a3c3aa86a2b
+    candidate:
+      project: _archive/projects_phase2/canterbury_ancient_stone_vs_modern_pressure.yaml
+      output: _archive/edit_phase2/canterbury_ancient_stone_vs_modern_pressure.mp4
+      sha256: e4187b13d2625e56b12fbaec1825a1dc657b7539e46b3c0c7ecce4f00e51c525
+
+  - id: kolkata-first-routine
+    title: After Landing
+    pillar: migration_identity
+    baseline:
+      project: projects/travel/kolkata/kolkata_to_lboro_5000_mile_silence.yaml
+      output: edit/reels_9x16/kolkata_to_lboro_5000_mile_silence.mp4
+      sha256: 155127bf8c82b74a6fd3af7e410f54402c06316c632cd71f28d8f6e94288162f
+    candidate:
+      project: _archive/projects_phase2/kolkata_to_lboro_5000_mile_silence.yaml
+      output: _archive/edit_phase2/kolkata_to_lboro_5000_mile_silence.mp4
+      sha256: 18ad824a3bf5a609567c9dd69d878881b353d729c762f8f6e1645a371f014a5a
+
+# Populated only from genuine, consented response packs by the ingestion command.
+reviews_file: reviews.yaml
+
+# Add matched platform observations only after publishing. Rates use 0.0-1.0.
+platform_measurements: []

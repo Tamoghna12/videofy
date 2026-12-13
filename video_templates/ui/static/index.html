@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Videofy Studio — Visual Storyboard &amp; OpenReel NLE</title>
+  <link rel="stylesheet" href="/static/css/studio.css" />
+  <script id="videofy-boot" type="application/json">__VIDEOFY_BOOT__</script>
+</head>
+<body>
+  <div id="studio-shell" class="studio-shell">
+    <!-- ── Top Studio Header ──────────────────────────────────────────── -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-name">VIDEOFY</span>
+          <span class="brand-tag" id="brand-version">STUDIO</span>
+        </div>
+        <div class="topbar-sep"></div>
+        <div class="active-project-meta">
+          <span id="active-project-name" class="project-title">No Project Loaded</span>
+          <span id="dirty-indicator" class="dirty-dot hidden" title="Unsaved changes">● Unsaved</span>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <button id="pill-validation" class="status-pill neutral" type="button" title="View validation issues">
+          <span class="dot"></span>
+          <span id="pill-validation-text">Ready</span>
+        </button>
+        <button id="pill-openreel" class="status-pill neutral" type="button" title="Open OpenReel Desktop Studio tab">
+          <span class="dot"></span>
+          <span id="pill-openreel-text">OpenReel: Checking…</span>
+        </button>
+        <button id="pill-doctor" class="status-pill neutral" type="button" title="Studio Preflight & Cache Health">
+          <span class="dot"></span>
+          <span id="pill-doctor-text">Doctor</span>
+        </button>
+      </div>
+
+      <div class="topbar-right">
+        <button id="btn-undo" class="btn btn-ghost btn-sm" type="button" title="Undo storyboard edit (Ctrl+Z)" disabled>↶ Undo</button>
+        <button id="btn-save" class="btn btn-secondary btn-sm" type="button" title="Save YAML recipe (Ctrl+S)" disabled>Save</button>
+        <button id="btn-preview" class="btn btn-secondary btn-sm" type="button" title="Render fast 540p draft preview" disabled>▶ Preview</button>
+        <button id="btn-openreel-quick" class="btn btn-cyan btn-sm" type="button" title="OpenReel Studio & Push/Sync" disabled>⇄ OpenReel</button>
+        <button id="btn-render" class="btn btn-gold btn-sm" type="button" title="Render Full HD final master" disabled>★ Master</button>
+      </div>
+    </header>
+
+    <!-- ── Main 3-Pane NLE Body ───────────────────────────────────────── -->
+    <div class="workspace-grid">
+      <!-- Left Rail: Projects & Footage Picker -->
+      <aside class="rail rail-left" id="left-rail">
+        <div class="rail-tabs">
+          <button class="rail-tab active" data-rail-tab="projects" type="button">Projects</button>
+          <button class="rail-tab" data-rail-tab="footage" type="button">Footage Picker</button>
+        </div>
+
+        <!-- Projects Tree Panel -->
+        <section class="rail-pane active" id="rail-pane-projects">
+          <div class="rail-toolbar">
+            <input id="project-search" class="input input-sm" type="search" placeholder="Filter recipes…" />
+            <button id="btn-new-project" class="btn btn-gold btn-xs" type="button" title="Scaffold a new v2 recipe">+ New</button>
+          </div>
+          <div id="project-tree" class="scroll-area project-tree">
+            <div class="empty-hint">Loading project recipes…</div>
+          </div>
+        </section>
+
+        <!-- Footage Picker Panel -->
+        <section class="rail-pane" id="rail-pane-footage">
+          <div class="rail-toolbar">
+            <input id="footage-search" class="input input-sm" type="search" placeholder="Search clips or mood…" />
+            <button id="btn-footage-layout" class="btn btn-ghost btn-xs" type="button" title="Toggle Cards / 2-Col Grid">▦</button>
+            <button id="btn-footage-refresh" class="btn btn-ghost btn-xs" type="button" title="Refresh footage &amp; catalog scores">↻</button>
+            <button id="btn-run-catalog" class="btn btn-secondary btn-xs" type="button" title="Score &amp; tag footage with --catalog">Scan</button>
+          </div>
+          <div class="footage-filter-bar" id="footage-filter-bar">
+            <button type="button" class="filter-chip active" data-footage-filter="all">All</button>
+            <button type="button" class="filter-chip" data-footage-filter="unused">Unused</button>
+            <button type="button" class="filter-chip" data-footage-filter="video">Videos</button>
+            <button type="button" class="filter-chip" data-footage-filter="image">Photos</button>
+          </div>
+          <div class="footage-meta-bar" id="footage-meta-bar">Select a project to inspect footage.</div>
+          <div id="footage-grid" class="scroll-area footage-grid">
+            <div class="empty-hint">No footage loaded.</div>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Center Workspace -->
+      <main class="stage-main">
+        <div class="stage-tabs-bar">
+          <div class="stage-tabs" role="tablist">
+            <button class="stage-tab active" data-stage-tab="storyboard" type="button">Storyboard</button>
+            <button class="stage-tab" data-stage-tab="openreel" type="button">OpenReel Studio</button>
+            <button class="stage-tab" data-stage-tab="yaml" type="button">YAML Source</button>
+            <button class="stage-tab" data-stage-tab="deliverables" type="button">Deliverable &amp; QC</button>
+          </div>
+          <div class="stage-tabs-actions">
+            <button id="btn-add-shot" class="btn btn-secondary btn-xs" type="button" disabled>+ Add Shot</button>
+            <button id="btn-toggle-console" class="btn btn-ghost btn-xs" type="button">Console <span id="console-badge" class="badge-mini hidden">0</span></button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Storyboard & Beat Bar -->
+        <section class="stage-pane active" id="stage-pane-storyboard">
+          <div id="beat-timeline-bar" class="beat-bar-container">
+            <div class="empty-hint">Open a project on the left to inspect its narrative beat timeline and shot cards.</div>
+          </div>
+          <div id="validation-banner" class="validation-banner hidden"></div>
+          <div id="storyboard-list" class="scroll-area storyboard-list"></div>
+        </section>
+
+        <!-- Tab 2: First-Class OpenReel Studio -->
+        <section class="stage-pane" id="stage-pane-openreel">
+          <div id="openreel-workspace" class="scroll-area openreel-workspace">
+            <div class="empty-hint">Open a project to connect with OpenReel Desktop.</div>
+          </div>
+        </section>
+
+        <!-- Tab 3: Live YAML Source -->
+        <section class="stage-pane" id="stage-pane-yaml">
+          <div class="yaml-toolbar">
+            <span class="muted">Direct YAML editor — edits validate live and sync back into Storyboard cards.</span>
+            <div class="yaml-actions">
+              <button id="btn-yaml-apply" class="btn btn-gold btn-xs" type="button">Apply YAML to Storyboard</button>
+              <button id="btn-yaml-reset" class="btn btn-ghost btn-xs" type="button">Reset from Storyboard</button>
+            </div>
+          </div>
+          <textarea id="yaml-editor" class="yaml-editor" spellcheck="false" placeholder="# Open a recipe to view or edit raw YAML..."></textarea>
+        </section>
+
+        <!-- Tab 4: Deliverable & QC Review Deck -->
+        <section class="stage-pane" id="stage-pane-deliverables">
+          <div id="deliverables-view" class="scroll-area deliverables-view">
+            <div class="empty-hint">Render a preview or final master to review video, 12-frame Visual QC, and Audio QC here.</div>
+          </div>
+        </section>
+
+        <!-- Collapsible Bottom Render Console Drawer -->
+        <section class="console-drawer collapsed" id="console-drawer">
+          <div class="console-header">
+            <div class="console-header-left">
+              <span class="console-title">STUDIO CONSOLE</span>
+              <span id="console-job-label" class="console-job-label">Idle</span>
+              <span id="console-progress-pill" class="progress-pill hidden"></span>
+            </div>
+            <div class="console-header-right">
+              <button id="btn-job-cancel" class="btn btn-danger btn-xs hidden" type="button">Cancel Job</button>
+              <button id="btn-console-collapse" class="btn btn-ghost btn-xs" type="button">▾</button>
+            </div>
+          </div>
+          <pre id="console-output" class="console-output">Ready. Trigger Preview, Master, Catalog Scan, or OpenReel Push to stream live logs here.</pre>
+        </section>
+      </main>
+
+      <!-- Right Inspector Rail -->
+      <aside class="rail rail-right" id="right-rail">
+        <div class="rail-header-title">RECIPE INSPECTOR</div>
+        <div id="inspector-body" class="scroll-area inspector-body">
+          <div class="empty-hint">Select a recipe to configure format, color grade, LUT, music, voiceover, and editorial fields.</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- ── Modal: Interactive Clip Scrub & Trim ─────────────────────────── -->
+  <div id="modal-trim" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="trim-modal-title">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <h2 id="trim-modal-title">Clip Scrub &amp; Trim</h2>
+          <p id="trim-modal-subtitle" class="muted"></p>
+        </div>
+        <button class="btn btn-ghost btn-xs" data-close-modal="modal-trim" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="trim-video-wrap">
+          <video id="trim-video" controls preload="metadata"></video>
+        </div>
+        <div class="trim-controls-row">
+          <div class="trim-readout">
+            <span class="muted">Playhead</span>
+            <strong id="trim-playhead" class="mono">0.00s</strong>
+          </div>
+          <div class="trim-field-group">
+            <label>In (start)
+              <input id="trim-in-input" class="input input-sm mono" type="number" step="0.1" min="0" />
+            </label>
+            <button id="btn-set-in" class="btn btn-secondary btn-xs" type="button" title="Keyboard: I">Set In [I]</button>
+          </div>
+          <div class="trim-field-group">
+            <label>Out (end)
+              <input id="trim-out-input" class="input input-sm mono" type="number" step="0.1" min="0.2" />
+            </label>
+            <button id="btn-set-out" class="btn btn-secondary btn-xs" type="button" title="Keyboard: O">Set Out [O]</button>
+          </div>
+          <div class="trim-readout">
+            <span class="muted">Window</span>
+            <strong id="trim-window-dur" class="mono gold">0.00s</strong>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="btn-preview-window" class="btn btn-secondary btn-sm" type="button">▶ Play In→Out</button>
+        <div class="spacer"></div>
+        <button class="btn btn-ghost btn-sm" data-close-modal="modal-trim" type="button">Cancel</button>
+        <button id="btn-trim-apply" class="btn btn-gold btn-sm" type="button">Apply Trim</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Modal: New Project Wizard ────────────────────────────────────── -->
+  <div id="modal-new-project" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="new-proj-title">
+    <div class="modal-card modal-md">
+      <div class="modal-header">
+        <h2 id="new-proj-title">New Project Recipe (v2)</h2>
+        <button class="btn btn-ghost btn-xs" data-close-modal="modal-new-project" type="button">✕</button>
+      </div>
+      <form id="form-new-project" class="modal-body form-stack">
+        <label>Project Name
+          <input name="name" class="input" required placeholder="e.g. Bali Day 3 — Uluwatu Cliffs" />
+        </label>
+        <label>Footage Folder Path
+          <input name="footage_dir" class="input mono" required placeholder="e.g. D:/Bali/dji_shots/day3" />
+        </label>
+        <label>Recipe File Path (relative to projects/)
+          <input name="output_yaml" class="input mono" required placeholder="e.g. trips/bali/bali_day3.yaml" />
+        </label>
+        <div class="form-row-2">
+          <label>Preset
+            <select name="preset" id="new-proj-preset" class="input"></select>
+          </label>
+          <label>Aspect Ratio
+            <select name="aspect" class="input">
+              <option value="16:9">16:9 Landscape</option>
+              <option value="9:16">9:16 Portrait Reel</option>
+            </select>
+          </label>
+        </div>
+        <div class="form-row-2">
+          <label>Color Grade
+            <select name="grade" id="new-proj-grade" class="input"></select>
+          </label>
+          <label>Target Duration (sec)
+            <input name="target_duration" class="input mono" type="number" value="75" min="15" max="300" />
+          </label>
+        </div>
+        <label>Creator Handle (optional)
+          <input name="handle" id="new-proj-handle" class="input" placeholder="@your.handle" />
+        </label>
+        <div class="modal-footer no-pad-x">
+          <div class="spacer"></div>
+          <button class="btn btn-ghost btn-sm" data-close-modal="modal-new-project" type="button">Cancel</button>
+          <button class="btn btn-gold btn-sm" type="submit">Create Recipe</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ── Modal: Studio Doctor ─────────────────────────────────────────── -->
+  <div id="modal-doctor" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="doctor-title">
+    <div class="modal-card modal-md">
+      <div class="modal-header">
+        <h2 id="doctor-title">Studio Preflight &amp; Cache Health</h2>
+        <button class="btn btn-ghost btn-xs" data-close-modal="modal-doctor" type="button">✕</button>
+      </div>
+      <div id="doctor-modal-body" class="modal-body">
+        <div class="empty-hint">Running hardware &amp; companion probes…</div>
+      </div>
+      <div class="modal-footer">
+        <button id="btn-doctor-refresh" class="btn btn-secondary btn-sm" type="button">↻ Re-run Checks</button>
+        <div class="spacer"></div>
+        <button class="btn btn-gold btn-sm" data-close-modal="modal-doctor" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden reusable audio element for auditioning BGM, SFX, and voice samples -->
+  <audio id="studio-audition-audio" preload="none"></audio>
+
+  <!-- Toast stack -->
+  <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

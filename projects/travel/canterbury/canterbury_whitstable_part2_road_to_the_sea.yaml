@@ -1,0 +1,74 @@
+name: "Canterbury to Whitstable Part 2: The Road to the Sea"
+preset: "cinematic_landscape"
+title: "THE ROAD TO THE SEA"
+subtitle: "PART 2: TOP DECK ACROSS KENT // THE COASTAL TRANSIT"
+outro_title: "PART 2: THE ROAD TO THE SEA"
+outro_subtitle: "From Canterbury to the Channel Coast • Kent 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbery_city_to_whitstable"
+output_file: "edit/cinematic_16x9/canterbury_part2_road_to_the_sea.mp4"
+qc_file: "edit/verify/qc_sheet_canterbury_part2.png"
+
+grade: "interstellar"
+lut: null
+music: "can_you_hear_the_music.mp3"
+black_bars: true
+max_duration: 80.0
+
+shots:
+  - file: "DJI_20251102145855_0017_D.MP4"
+    start: 0.5
+    end: 4.0
+    caption: "DOUBLE DECKER ARRIVAL // DEPARTURE GATE"
+    lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+    voiceover: "Climbing aboard the double-decker, claiming the front seat on the upper deck."
+
+  - file: "DJI_20251102150532_0019_D.MP4"
+    start: 0.5
+    end: 4.5
+    caption: "LEAVING CANTERBURY // THE RING ROAD"
+    lut: null
+    voiceover: "Leaving the ancient stone walls in our rear-view mirror."
+
+  - file: "DJI_20251102150706_0020_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "THE NORTHERN CORRIDOR // TOP DECK VIEW"
+    lut: null
+    voiceover: "The bus rolls forward across rolling Kentish countryside, framed by autumn boughs."
+
+  - file: "DJI_20251102150706_0020_D.MP4"
+    start: 11.0
+    end: 21.0
+    caption: "KENTISH VILLAGES // BRICK COTTAGES"
+    lut: null
+    voiceover: "Passing quiet English hamlets, where every turn tells a timeless story."
+
+  - file: "DJI_20251102150706_0020_D.MP4"
+    start: 21.0
+    end: 31.0
+    caption: "AUTUMN CANOPIES // ROLLING SLOPES"
+    lut: null
+    voiceover: "Watching the golden afternoon stretch across tree-lined lanes."
+
+  - file: "DJI_20251102150706_0020_D.MP4"
+    start: 31.0
+    end: 41.5
+    caption: "THE OPEN HIGHWAY // NORTHWARD BOUND"
+    lut: null
+    voiceover: "Carried onward by the gentle hum of the engine, pressing closer to the sea."
+
+  - file: "DJI_20251102151751_0021_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "COASTAL APPROACH // MARITIME SUBURBS"
+    lut: null
+    voiceover: "The air changes as coastal winds begin to sweep through the streets."
+
+  - file: "DJI_20251102153355_0022_D.MP4"
+    start: 0.5
+    end: 5.0
+    caption: "WHITSTABLE BOUNDARY // ARRIVAL"
+    lut: null
+    voiceover: "Where the countryside ends, and the coast begins."

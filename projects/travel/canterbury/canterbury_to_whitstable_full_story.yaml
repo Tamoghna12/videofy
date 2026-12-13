@@ -1,0 +1,124 @@
+recipe_version: 2
+name: "Canterbury to Whitstable: The Path to the Oyster Coast"
+description: "A 16:9 Full HD autumn journey from Canterbury's ancient medieval stone walls and Roman promenade, boarding the top-deck bus across rolling Kent countryside, to the shingle beach and golden hour tide of Whitstable."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "Travellers, scholars, and UK explorers who love heritage journeys connecting historic cities to coastal tides"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Follow an ancient seven-mile journey from Canterbury's cathedral walls to Whitstable's pastel beach huts and sunset shingle shore."
+  hook:
+    primary: "An ancient path in Kent takes you from medieval stone walls directly to the sea."
+    alternatives:
+      - "Leaving the cathedral bells behind for the salty air of Whitstable."
+      - "Why the seven-mile journey from Canterbury to the coast resets the mind."
+  payoff: "No matter how crowded city thoughts become, the open horizon of the tide restores your perspective."
+  viewer_value:
+    type: "travel_recommendation"
+    takeaway: "Take the bus north from Canterbury to Whitstable for an unhurried afternoon walk between medieval history and the sea."
+  target_duration_seconds: 100
+
+footage_dir: "raw_footage/canterbery_city_to_whitstable"
+output_file: "edit/cinematic_16x9/canterbury_to_whitstable_full_story.mp4"
+qc_file: "edit/verify/qc_sheet_canterbury_to_whitstable_full_story.png"
+
+# Color Grading & Film Tone
+grade: "maritime_film"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Cloned Voice Archetype
+voice_sample: "contemplative"
+voiceover_speed: 0.95
+
+# Audio Architecture
+music: "experience_einaudi.mp3"
+sfx: "ocean_waves_crashing.mp3"
+music_rights:
+  asset: "experience_einaudi.mp3"
+  license_type: "royalty_free"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 104.0
+
+# Typography & Framing
+title: "THE ROAD TO THE SEA"
+subtitle: "CANTERBURY TO WHITSTABLE // A KENTISH JOURNEY"
+outro_title: "WHERE LAND MEETS TIDE"
+outro_subtitle: "Whitstable Coast • Kent 📍"
+handle: "@tamoghna.travels"
+
+# 4-Act Visual Timeline & Spoken Story Narration
+shots:
+  # Act I: Ancient Stones of Canterbury
+  - file: "DJI_20251102143856_0006_D.MP4"
+    start: 1.0
+    end: 10.5
+    caption: "ACT I // PARKLAND EMBANKMENT"
+    voiceover: "An ancient path in Kent takes you from medieval stone walls directly to the open sea."
+
+  - file: "DJI_20251102145115_0007_D.MP4"
+    start: 1.0
+    end: 10.5
+    caption: "ROMAN PROMENADE // CITY WALLS"
+    voiceover: "Approaching the great stone walls, standing firm after centuries of pilgrims and autumn weather."
+
+  - file: "DJI_20251102145252_0010_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "MEDIEVAL LANES // TIMBER FAÇADES"
+    voiceover: "Turning into the historic lanes, framed by timber-beamed houses that hold centuries of quiet memories."
+
+  - file: "DJI_20251102145754_0016_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "CANTERBURY BUS STATION // DEPARTURE"
+    voiceover: "Reaching the edge of the old city walls, where journeys toward the open coast begin."
+
+  # Act II: The Road North
+  - file: "DJI_20251102145855_0017_D.MP4"
+    start: 0.5
+    end: 6.5
+    caption: "ACT II // TOP-DECK TRANSIT"
+    voiceover: "You climb aboard the double-decker bus, claiming the front seat on the upper deck."
+
+  - file: "DJI_20251102150706_0020_D.MP4"
+    start: 1.0
+    end: 10.5
+    caption: "ROLLING HAMLETS // KENTISH CORRIDOR"
+    voiceover: "Rolling past quiet English villages and golden orchards, leaving modern deadlines behind in the rear-view mirror."
+
+  - file: "DJI_20251102153355_0022_D.MP4"
+    start: 0.5
+    end: 7.0
+    caption: "WHITSTABLE BOUNDARY // COASTAL BREEZE"
+    voiceover: "The air changes as coastal winds sweep through the streets, carrying the unmistakable scent of salt."
+
+  # Act III: The Shingle Shore & Beach Huts
+  - file: "DJI_20251102154520_0024_D.MP4"
+    start: 1.0
+    end: 10.5
+    caption: "ACT III // THE SHINGLE STRAND"
+    voiceover: "Stepping onto the Whitstable seafront, where wooden fishing boats rest peacefully on the pebbles."
+
+  - file: "DJI_20251102155436_0026_D.MP4"
+    start: 1.0
+    end: 11.5
+    caption: "KITESURFERS // OPEN CHANNEL HORIZON"
+    voiceover: "Watching sails dance across the estuary horizon, chasing the incoming tide against the autumn sky."
+
+  # Act IV: Sunset Tide & Solitude
+  - file: "DJI_20251102160939_0027_D.MP4"
+    start: 1.0
+    end: 10.5
+    caption: "ACT IV // ROLLING ESTUARY WAVES"
+    voiceover: "The shingle beneath your feet, smoothed by millions of tides long before our arrival."
+
+  - file: "DJI_20251102162500_0030_D.MP4"
+    start: 1.0
+    end: 11.5
+    caption: "GOLDEN HOUR // EVENING ON THE WATER"
+    voiceover: "No matter how crowded city thoughts become, the open horizon of the tide always restores your perspective."

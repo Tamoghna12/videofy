@@ -1,0 +1,173 @@
+# Bali Day 3 [DJI Action 5 Pro] — Director Mode Pilot (Progress HUD + Callouts + Split-Screen)
+# Edit, trim, or swap shots visually in Videofy Studio (`videofy ui --app`).
+
+recipe_version: 2
+name: "Bali Day 3 [DJI Action 5 Pro] — Tanjung Benoa & Uluwatu Fire Cliffs"
+description: "First-person 16:9 travel film from Tanjung Benoa ocean spray to Uluwatu's sunset cliffs and Kecak fire amphitheater, showcasing Chapter Progress HUD, Kinetic Callouts, and Live Split-Screen comparison."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+overlay_style: "diary"
+progress_hud:
+  enabled: true
+  style: "slots"
+  label: "STOP"
+adaptive_color: true
+
+editorial:
+  audience:
+    primary: "Travelers, coastal explorers, and action-vlog viewers"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Feel the morning rush over Tanjung Benoa give way to Uluwatu's golden cliffside surf and fire chants."
+  hook:
+    primary: "We started skimming across Tanjung Benoa and ended above fire and crashing cliffs."
+    alternatives:
+      - "From salt spray over Benoa Bay to twilight chants on the cliffs of Uluwatu."
+      - "One southern peninsula loop that swung from full throttle on the water to stillness at dusk."
+  payoff: "Watching the firelight rise above the Indian Ocean, the whole noisy day finally slowed down."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Pairing high-energy ocean mornings with unhurried clifftop sunsets gives a travel day real rhythm."
+  target_duration_seconds: 38
+
+footage_dir: "D:/Bali/dji_shots/day3"
+output_file: "D:/Bali/day3/output/bali_day3_dji_director.mp4"
+qc_file: "D:/Bali/day3/output/qc_sheet_bali_day3_dji_director.png"
+
+grade: "maritime_film"
+lut: "auto"
+vignette: 0.2
+film_grain: 2.2
+smart_crop: false
+camera_motion: "none"
+optical_flow: false
+motion_blur: true
+
+voice_sample: "conversational"
+voiceover_speed: 0.93
+
+native_audio:
+  enabled: true
+  volume: 0.95
+  duck: 0.5
+  j_lead: 0.5
+  l_tail: 0.4
+  highpass_hz: 135
+  target_mean_db: -30.0
+  max_gain_db: 14.0
+  sfx_floor_ratio: 0.25
+  gap_fill: true
+
+music: "tropical_guitar_keys.mp3"
+music_volume: 0.78
+music_duck_ratio: 0.45
+music_lowshelf_db: -8.5
+sfx: "ocean_waves_crashing.mp3"
+sfx_volume: 0.14
+sfx_cues: true
+cue_volume: 0.72
+audio_qc: true
+music_rights:
+  asset: "tropical_guitar_keys.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog-bgm"
+
+max_duration: 42.0
+title: "ULUWATU // DAY 3"
+subtitle: "DJI Action 5 Pro • Sea Spray & Fire Cliffs"
+outro_title: "ULUWATU // DAY 3"
+outro_subtitle: "Follow the journey • @tamoghna.travels"
+handle: "@tamoghna.travels"
+
+shots:
+  - place: "TANJUNG BENOA // MORNING"
+    date: "22 OCT 2026"
+    caption: "Out Onto the Morning Water"
+    file: "DJI_20261022050224_0555_D.MP4"
+    start: 24.2
+    end: 30.2
+    speed_ramp: "fast_in"
+    transition: "dissolve"
+    transition_duration: 0.4
+    callout:
+      text: "BENOA BAY // 8:30 AM"
+      subtext: "CALM TIDE BEFORE THE WIND PICKS UP"
+      position: "bottom_right"
+      accent: "cyan"
+      start_offset: 1.5
+      duration: 3.4
+
+  - place: "COASTAL APPROACH // SOUTH BALI"
+    date: "22 OCT 2026"
+    caption: "Heading Toward the Limestone Cliffs"
+    file: "DJI_20261023060106_0595_D.MP4"
+    start: 0.6
+    end: 6.2
+    transition: "whip_left"
+    transition_duration: 0.35
+    callout:
+      text: "BUKIT PENINSULA"
+      subtext: "TROPICAL CANOPY TO OPEN OCEAN"
+      position: "bottom_left"
+      accent: "emerald"
+      start_offset: 1.0
+      duration: 3.2
+
+  - place: "MORNING VS GOLDEN HOUR"
+    date: "22 OCT 2026"
+    caption: "Two Sides of the Same Island Day"
+    layout:
+      style: "split_screen"
+      stagger: 0.6
+      divider_px: 6
+    duration: 6.5
+    transition: "dissolve"
+    transition_duration: 0.4
+    clips:
+      - file: "DJI_20261022064910_0570_D.MP4"
+        start: 18.5
+        label: "MORNING // COASTAL BLUE"
+      - file: "DJI_20261023054716_0582_D.MP4"
+        start: 3.5
+        label: "GOLDEN HOUR // WARM LIGHT"
+    callout:
+      text: "SAME DAY // 10 HOURS APART"
+      subtext: "STAGGERED DUAL-CLIP COMPARISON"
+      position: "bottom_right"
+      accent: "gold"
+      start_offset: 1.4
+      duration: 3.6
+
+  - place: "ULUWATU CLIFFS // GOLDEN HOUR"
+    date: "22 OCT 2026"
+    caption: "Warm Light Over the Southern Edge"
+    file: "DJI_20261023055629_0592_D.MP4"
+    start: 28.8
+    end: 35.8
+    transition: "dip_black"
+    transition_duration: 0.4
+    callout:
+      text: "70M LIMESTONE DROP"
+      subtext: "INDIAN OCEAN SWELLS BELOW"
+      position: "bottom_right"
+      accent: "coral"
+      start_offset: 1.2
+      duration: 3.6
+
+  - place: "ULUWATU // TWILIGHT FINALE"
+    date: "22 OCT 2026"
+    caption: "Firelight & Evening Stillness"
+    file: "DJI_20261023083100_0616_D.MP4"
+    start: 19.2
+    end: 26.2
+    transition: "dissolve"
+    transition_duration: 0.45
+    callout:
+      text: "HLG HDR -> BT.709 AUTO"
+      subtext: "TWILIGHT COLOR PRESERVED"
+      position: "bottom_left"
+      accent: "gold"
+      start_offset: 0.9
+      duration: 3.2

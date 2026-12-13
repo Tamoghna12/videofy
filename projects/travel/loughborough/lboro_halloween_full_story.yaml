@@ -1,0 +1,124 @@
+recipe_version: 2
+name: "Loughborough in October: The Halloween Market Square"
+description: "A 16:9 Full HD autumn story through Loughborough Town Centre — walking from the striped market stalls into the Halloween fairground, outdoor cinema deckchairs, street performers, and golden pumpkin displays."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "Students, solo travellers, and UK expats who enjoy seasonal British market-town traditions"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience how a quiet East Midlands market square transforms for a late-October Halloween fair, outdoor cinema, and autumn harvest afternoon."
+  hook:
+    primary: "In late October, Loughborough town centre trades its quiet weekday routine for a Halloween fair."
+    alternatives:
+      - "How a small British market square celebrates the end of October."
+      - "Walking through Loughborough Market Place on Halloween weekend."
+  payoff: "Even a grey October afternoon feels warm when a whole town gathers around deckchairs, fairground lights, and crates of bright orange pumpkins."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Step away from campus into your local town square during seasonal festivals to feel connected to the community around you."
+  target_duration_seconds: 98
+
+footage_dir: "raw_footage/lboro_halloween"
+output_file: "edit/cinematic_16x9/lboro_halloween_full_story.mp4"
+qc_file: "edit/verify/qc_sheet_lboro_halloween_full_story.png"
+
+# Color Grading & Film Tone
+grade: "autumn_halloween"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Cloned Voice Archetype
+voice_sample: "conversational"
+voiceover_speed: 0.95
+
+# Audio Architecture
+music: "debussy_arabesque_no1.mp3"
+sfx: "forest_birds_wind.mp3"
+music_rights:
+  asset: "debussy_arabesque_no1.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 102.0
+
+# Typography & Framing
+title: "OCTOBER IN THE SQUARE"
+subtitle: "LOUGHBOROUGH // HALLOWEEN MARKET & FAIR"
+outro_title: "AUTUMN IN CHARNWOOD"
+outro_subtitle: "Market Place • Loughborough 📍"
+handle: "@tamoghna.travels"
+
+# 4-Act Visual Timeline & Spoken Story Narration
+shots:
+  # Act I: Entering Market Place
+  - file: "DJI_20251026141217_0007_D.MP4"
+    start: 11.5
+    end: 21.5
+    caption: "ACT I // MARKET PLACE IN OCTOBER"
+    voiceover: "In late October, Loughborough[[Luff-bruh]] town centre trades its quiet weekday routine for a lively Halloween fair."
+
+  - file: "DJI_20251026141217_0007_D.MP4"
+    start: 30.5
+    end: 39.5
+    caption: "AUTUMN STALLS // COBWEBS & BUNTING"
+    voiceover: "Under the blue-and-white market canopies, paper ghosts and cobwebs flutter in the crisp afternoon breeze."
+
+  - file: "DJI_20251026141217_0007_D.MP4"
+    start: 80.0
+    end: 89.5
+    caption: "CARNIVAL LIGHTS // HOOK A DUCK"
+    voiceover: "At the corner of the square, vintage rides and yellow carnival stalls bring out families across Charnwood."
+
+  # Act II: The Fairground & Crooked Cottage
+  - file: "DJI_20251026141400_0008_D.MP4"
+    start: 0.4
+    end: 8.2
+    caption: "ACT II // THE VINTAGE CAROUSEL"
+    voiceover: "A gentle carousel spins beside the cobbles, adding a burst of colour against the October sky."
+
+  - file: "DJI_20251026141400_0008_D.MP4"
+    start: 8.2
+    end: 17.0
+    caption: "CROOKED COTTAGE // FUNHOUSE GLOW"
+    voiceover: "Next to it stands the Crooked Cottage funhouse, all tilted windows, neon trim, and Halloween charm."
+
+  # Act III: Outdoor Cinema & Street Theatre
+  - file: "DJI_20251026141446_0009_D.MP4"
+    start: 0.4
+    end: 8.2
+    caption: "ACT III // WARM CREPES & WAFFLES"
+    voiceover: "You follow the scent of warm crepes and freshly sugared doughnuts drifting across the open square."
+
+  - file: "DJI_20251026141446_0009_D.MP4"
+    start: 9.0
+    end: 17.8
+    caption: "THE HALLOWEEN WITCH // STREET THEATRE"
+    voiceover: "While a green-faced Halloween witch in a pointed hat strolls past the deckchairs to greet the crowd."
+
+  - file: "DJI_20251026141519_0010_D.MP4"
+    start: 0.5
+    end: 9.5
+    caption: "OUTDOOR CINEMA // THE BIG SCREEN"
+    voiceover: "Rows of striped deckchairs face the giant outdoor screen for an afternoon of Halloween films."
+
+  # Act IV: Autumn Harvest & High Street Walk
+  - file: "DJI_20251026141559_0011_D.MP4"
+    start: 1.5
+    end: 10.5
+    caption: "ACT IV // AUTUMN GARLANDS & LANTERNS"
+    voiceover: "Past the vintage horsebox coffee bar, orange paper pumpkins hang beneath the long aisle of stalls."
+
+  - file: "DJI_20251026141714_0012_D.MP4"
+    start: 6.0
+    end: 14.5
+    caption: "QUIET WALK // LATE AFTERNOON"
+    voiceover: "As the afternoon settles, the walk back along the brick arcade feels unhurried and grounded."
+
+  - file: "DJI_20251026141753_0013_D.MP4"
+    start: 1.0
+    end: 11.5
+    caption: "OCTOBER HARVEST // GOLDEN PUMPKINS"
+    voiceover: "Even a grey October afternoon feels warm when a whole town gathers around fairground lights and bright orange pumpkins."

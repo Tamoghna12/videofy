@@ -1,44 +1,82 @@
-name: CI Pipeline
+name: CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
-
+  unit:
+    name: Unit (${{ matrix.os }}, Python ${{ matrix.python }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.13"]
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-          cache: 'pip'
-
-      - name: Install system dependencies (FFmpeg & fonts)
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - name: Install application and tests
+        run: python -m pip install --upgrade pip pytest && python -m pip install -e .
+      - name: Verify installed CLI entrypoints
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-liberation
+          videofy version
+          python -m video_templates version
+      - name: Compile production modules
+        run: python -m compileall -q render_template.py video_templates scripts
+      - name: Run unit and integration tests
+        run: python -m pytest -m "not render"
 
-      - name: Install Python dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-          pip install pytest flake8
+  quality:
+    name: Quality and coverage
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install development environment
+        run: python -m pip install --upgrade pip && python -m pip install -e ".[dev]"
+      - name: Static correctness checks
+        run: python -m ruff check render_template.py video_templates scripts tests download_audio_library.py expand_audio_library.py
+      - name: Risk-focused coverage gate
+        run: >-
+          python -m pytest
+          --cov=video_templates.core.project_validation
+          --cov=video_templates.core.downloads
+          --cov=video_templates.mcp_bridge
+          --cov=video_templates.config
+          --cov=video_templates.app.scaffold
+          --cov-report=term-missing
+          tests/test_project_validation.py tests/test_security.py tests/test_media_probe.py tests/test_app_packaging.py
 
-      - name: Lint and syntax validation
-        run: |
-          python -m py_compile render_template.py
-          python -m py_compile $(find video_templates -name "*.py")
-          flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
-
-      - name: Run test suite
-        run: |
-          python3 render_template.py --list-presets
-          python3 render_template.py --list-luts
-          python3 render_template.py --info
+  render-smoke:
+    name: FFmpeg render smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install FFmpeg and fonts
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-liberation
+      - name: Install application
+        run: python -m pip install --upgrade pip && python -m pip install -e .
+      - name: Render and validate a synthetic deliverable
+        env:
+          VIDEOFY_RUN_RENDER_TESTS: "1"
+        run: python -m pytest -m render tests/test_render_smoke.py

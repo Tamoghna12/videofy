@@ -1,0 +1,74 @@
+recipe_version: 2
+name: "Ramsgate Photo Dump (Beat-Synced Viral Reel)"
+description: "A fast-paced, high-energy 9:16 Instagram photo reel beat-synced to synthwave with camera shutter flashes and SFX."
+preset: "photo_trendy_reel"
+aspect: "9:16"
+
+editorial:
+  audience:
+    primary: "UK day-trip viewers looking for a visually distinctive Kent coastal destination"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Deliver a fast visual route from Canterbury streets to Ramsgate's harbour at blue hour."
+  hook:
+    primary: "From medieval Canterbury to the coast before blue hour."
+    alternatives:
+      - "A Kent day trip that ends beside harbour lights."
+      - "Twenty frames from Canterbury streets to Ramsgate harbour."
+  payoff: "The reel resolves at Ramsgate's illuminated waterfront and return station after sunset."
+  viewer_value:
+    type: "travel_recommendation"
+    takeaway: "Pair Canterbury and Ramsgate for a history-to-coast day trip with a blue-hour finish."
+  target_duration_seconds: 18
+
+footage_dir: "D:/vlogging_automation/raw_footage/canterbury_to_ramsgate"
+output_file: "edit/instagram_9x16/ramsgate_photo_dump_beat_reel.mp4"
+qc_file: "C:/Users/tamog/.gemini/antigravity-ide/brain/1442ecfd-563d-4b41-bd91-ca81acff2c87/qc_sheet_ramsgate_photo_dump.png"
+
+# Audio Design
+music_track: "memory_reboot.mp3"
+sfx_track: "camera_shutter_snap.mp3"
+music_rights:
+  asset: "memory_reboot.mp3"
+  license_type: "royalty_free"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+beat_sync: true
+
+# Color Grading & Aesthetic
+grade_preset: "maritime_film"
+black_bars: false
+
+# Timeline & Pacing
+max_duration: 22.0
+photo_duration: 0.84
+
+# Typography & Overlays
+title: "CANTERBURY TO RAMSGATE"
+subtitle: "COASTAL ESCAPE // PHOTO DUMP"
+outro_title: "RAMSGATE IN FOCUS"
+outro_subtitle: "Save for your next Kent coast trip 📍"
+handle: "@tamoghna.travels"
+
+# Curated Storyboard Sequence (20 High-Impact Photos)
+photos:
+  - "20260307_150328.jpg"           # Canterbury departure & historic architecture
+  - "20260307_152210.jpg"           # Historic Canterbury timbered high street
+  - "20260307_152225.jpg"           # Medieval brick archway
+  - "20260307_152344.jpg"           # Ancient cobblestone passage
+  - "20260307_152700.jpg"           # Cathedral city rooftop perspective
+  - "20260307_164953.jpg"           # Ramsgate harbour coastal arrival
+  - "20260307_165006.jpg"           # Royal Harbour yachts & pontoons
+  - "20260307_165021.jpg"           # Marina wide expanse
+  - "20260307_165106.jpg"           # Moored sailboats & rigging
+  - "20260307_165243.jpg"           # East Pier & lighthouse silhouette
+  - "20260307_165316.jpg"           # Yacht masts against dramatic sky
+  - "20260307_165923.jpg"           # Harbour pilot vessels & basin
+  - "20260307_170328.jpg"           # Historic granite harbour walls
+  - "DJI_20260307171842_0237_D.JPG"  # Aerial perspective of Kent coastline
+  - "20260307_180813.jpg"           # Blue hour twilight transition
+  - "20260307_180824.jpg"           # Illuminated Victorian arches
+  - "20260307_180839.jpg"           # Arch reflections on quiet harbour water
+  - "20260307_180944.jpg"           # Waterfront cafe lights & evening ambiance
+  - "20260307_181148.jpg"           # Palace Amusements neon signs
+  - "20260307_183341.jpg"           # Ramsgate station illuminated night return

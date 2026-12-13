@@ -1,0 +1,62 @@
+name: "Ramsgate Part 2: Victorian Tides"
+preset: "cinematic_portrait_reel"
+aspect: "9:16"
+title: "VICTORIAN TIDES"
+subtitle: "PART 2: PROMENADES, ARCHES & TWILIGHT GLOW"
+outro_title: "PART 2: VICTORIAN TIDES"
+outro_subtitle: "Madeira Walk & Harbour Street • Ramsgate 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbury_to_ramsgate"
+output_file: "edit/instagram_9x16/ramsgate_part2_victorian_tides.mp4"
+qc_file: "edit/verify/qc_sheet_ramsgate_part2.png"
+
+grade: "maritime_film"
+lut: null
+music: "debussy_reverie.mp3"
+sfx: "ocean_waves_crashing.mp3"
+black_bars: true
+max_duration: 60.0
+
+shots:
+  - file: "DJI_20260307170804_0235_D.MP4"
+    start: 1.0
+    end: 9.0
+    caption: "MADEIRA WALK // UPPER PROMENADE"
+    voiceover: "Stepping away from the shoreline, you climb into Ramsgate's grand Victorian arches."
+
+  - file: "DJI_20260307172039_0239_D.MP4"
+    start: 1.0
+    end: 8.0
+    caption: "STONE STAIRWAY // ARCHITECTURAL ECHOES"
+    voiceover: "There is an unexpected grounding solace in brick and masonry that has stood for over a century."
+
+  - file: "DJI_20260307171551_0236_D.MP4"
+    start: 2.0
+    end: 10.0
+    caption: "HARBOUR STREET // COASTAL HIGHWAY"
+    voiceover: "In academia, we are taught to constantly rush toward the horizon, measuring life in publications and benchmarks."
+
+  - file: "DJI_20260307171916_0238_D.MP4"
+    start: 3.0
+    end: 11.0
+    caption: "SEASIDE FACADES // TIMELESS DETAILS"
+    voiceover: "Yet walking these quiet coastal streets between the palm trees and cafes, the clock loses its grip."
+
+  - file: "DJI_20260307172311_0240_D.MP4"
+    start: 1.0
+    end: 7.0
+    caption: "ROYAL VICTORIA PAVILION // MARITIME HERITAGE"
+    voiceover: "The rhythm of the tide takes over, replacing anxiety with quiet presence."
+
+  - file: "DJI_20260307180612_0241_D.MP4"
+    start: 2.0
+    end: 10.0
+    caption: "PALACE AMUSEMENTS // TWILIGHT NEON"
+    voiceover: "As twilight falls, the amusement arcades cast their golden neon across the damp seaside stones."
+
+  - file: "DJI_20260307180708_0242_D.MP4"
+    start: 2.0
+    end: 9.0
+    caption: "EVENING HARBOUR LIGHTS // NIGHTFALL BY THE SEA"
+    voiceover: "The deepest breakthroughs don't happen behind a desk; they find you when you give your mind the freedom to drift."

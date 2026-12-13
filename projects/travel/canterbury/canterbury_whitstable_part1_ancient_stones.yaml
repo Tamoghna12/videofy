@@ -1,0 +1,66 @@
+name: "Canterbury to Whitstable Part 1: The Ancient Stones"
+preset: "cinematic_landscape"
+title: "THE ANCIENT STONES"
+subtitle: "PART 1: CANTERBURY CITY // MEDIEVAL REVERIE"
+outro_title: "PART 1: THE ANCIENT STONES"
+outro_subtitle: "Echoes of Kent • Canterbury City Walls 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbery_city_to_whitstable"
+output_file: "edit/cinematic_16x9/canterbury_part1_ancient_stones.mp4"
+qc_file: "edit/verify/qc_sheet_canterbury_part1.png"
+
+grade: "interstellar"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+music: "experience_einaudi.mp3"
+sfx: "church_bells_cathedral.mp3"
+black_bars: true
+max_duration: 85.0
+
+shots:
+  - file: "DJI_20251102143213_0003_D.MP4"
+    start: 2.0
+    end: 11.0
+    caption: "KENTISH MEADOWS // AUTUMN BREEZE"
+    voiceover: "Autumn in Canterbury begins where the modern world falls quiet."
+
+  - file: "DJI_20251102143856_0006_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "PARKLAND EMBANKMENTS // GOLDEN CANOPY"
+    voiceover: "Walking across rolling green slopes beneath towering canopies of gold."
+
+  - file: "DJI_20251102145115_0007_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "ROMAN CITY WALLS // ANCIENT BULWARK"
+    voiceover: "Approaching the great stone wall, standing tall against centuries of change."
+
+  - file: "DJI_20251102145209_0008_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "MEDIEVAL PARAPETS // SUNLIT STONES"
+    voiceover: "Every flint and mortar stone carries the whispered memory of ancient pilgrims."
+
+  - file: "DJI_20251102145252_0010_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "CHURCH STREET ST. PAULS // TIMBER HERITAGE"
+    voiceover: "Turning into the historic lanes, framed by timber-beamed homes and quaint storefronts."
+
+  - file: "DJI_20251102145614_0014_D.MP4"
+    start: 2.0
+    end: 12.0
+    caption: "WALL PROMENADE // FALLING LEAVES"
+    voiceover: "Following the stone promenade above the city, as amber leaves drift through the afternoon light."
+
+  - file: "DJI_20251102145754_0016_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "CANTERBURY BUS STATION // THE DEPARTURE"
+    voiceover: "At the edge of the old city, where journeys begin anew."
+
+  - file: "DJI_20251102150001_0018_D.MP4"
+    start: 0.2
+    end: 3.5
+    caption: "BOARDING POINT // THE ROAD NORTH"

@@ -1,0 +1,233 @@
+# Heavily edited Jeff Su-style 9:16 Talking-Head Reel from H:/exp/20260916_083345.mp4
+# Features: studio grade, tight jump-cuts (46.9s -> 28.4s), 1.24x punch-ins, slow push-ins,
+# comedic B&W dramatic beats with bass-drop SFX, 5 spring-animated transparent .mov motion graphics,
+# cascading notification pop SFX, broadcast vocal mastering, and gold kinetic Whisper captions.
+
+recipe_version: 2
+name: "Can't Keep Up With AI — Edited Reel v2 (9:16)"
+description: "Studio-graded 9:16 talking-head commentary with spring-animated motion graphics, comedic B&W beats, cascading SFX, and kinetic Whisper captions."
+preset: talking_head_reel
+aspect: "9:16"
+
+editorial:
+  audience:
+    primary: "Tech builders, students, and creators feeling AI fatigue on Reels & Shorts"
+    awareness: "cold"
+  content_pillar: tech_ai_commentary
+  viewer_promise: "Say the quiet part out loud about AI overload in under 30 seconds."
+  hook:
+    primary: "You know, I've been thinking about all the new things going on in AI."
+    alternatives:
+      - "Honestly, is anyone actually keeping up with the pace of AI right now?"
+      - "Every week there is a new AI tool and I genuinely cannot keep up."
+  payoff: "Invite viewers to share how they filter AI noise in the comments."
+  viewer_value:
+    type: emotional_insight
+    takeaway: "You are not alone — everyone is struggling to keep up with the pace of AI."
+  target_duration_seconds: 29
+
+footage_dir: "H:/exp"
+a_roll: "20260916_083345.mp4"
+output_file: "edit/reels_9x16/talking_head/can_t_keep_up_with_ai.mp4"
+qc_file: "edit/_qc/qc_sheet_can_t_keep_up_with_ai.png"
+
+grade: "talking_head_studio"
+lut: null
+music: "lofi_midnight_study.mp3"
+music_volume: 0.13
+music_rights:
+  asset: "lofi_midnight_study.mp3"
+  license_type: "royalty_free"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md"
+sfx_cues: true
+max_duration: 32.0
+
+title: "CAN'T KEEP UP WITH AI"
+subtitle: "Honest Tech Talk // 2026"
+handle: ""
+
+auto_cut:
+  pause_threshold_s: 0.45
+  retake_detection: true
+  drop_fillers: true
+  auto_punch_in: true
+  punch_zoom: 1.24
+
+captions:
+  enabled: true
+  source: "whisper"
+  words_per_chunk: 4
+  font_size: 66
+  margin_v: 400
+  highlight_color: "&H0000D7FF"
+
+# Spring-animated transparent .mov overlays (auto-rendered into projects/talking_head/ai_pace_exp_hyperframes/overlays)
+hyperframes:
+  enabled: true
+  auto_render: true
+  overlays_dir: "projects/talking_head/ai_pace_exp_hyperframes/overlays"
+  cues_file: "projects/talking_head/ai_pace_exp_hyperframes/hyperframes_cues.json"
+  fallback_to_builtin: false
+  fade_duration: 0.05
+  cues:
+    - id: "hook_pill"
+      kind: "title_pill"
+      start: 0.15
+      duration: 2.8
+      title: "CAN'T KEEP UP WITH AI?"
+      subtitle: "Honest Tech Talk // 2026"
+      sfx: "pop_bubble_ui.mp3"
+
+    - id: "ai_notifications"
+      kind: "notification_stack"
+      start: 3.1
+      duration: 3.9
+      stagger: 0.65
+      items:
+        - app: "AI ALERT"
+          badge: "NEW"
+          title: "Frontier Model v5 Just Dropped"
+          time: "now"
+        - app: "DEV FEED"
+          badge: "14+"
+          title: "New Agent Frameworks Today"
+          time: "2m"
+        - app: "VIDEO AI"
+          badge: "HOT"
+          title: "Real-Time Gen4 Goes Viral"
+          time: "5m"
+
+    - id: "no_idea_stamp"
+      kind: "kinetic_impact"
+      start: 7.2
+      duration: 2.5
+      title: "NO IDEA."
+      subtitle: "Zero clue what dropped today"
+      sfx: "whoosh_fast.mp3"
+
+    - id: "pace_overload"
+      kind: "overload_meter"
+      start: 10.6
+      duration: 5.8
+      title: "AI PACE METER"
+      subtitle: "Daily releases vs. human bandwidth"
+      sfx: "pop_bubble_ui.mp3"
+
+    - id: "comment_cta"
+      kind: "cta_card"
+      start: 22.8
+      duration: 4.0
+      title: "HOW DO YOU KEEP UP?"
+      subtitle: "Drop your AI workflow below..."
+      sfx: "minimal_bell_chime.mp3"
+
+segments:
+  # 0.00 - 1.66s: Hook setup (clean studio wide)
+  - start: 0.34
+    end: 2.00
+    zoom: 1.0
+    effect: "normal"
+    keep: true
+    text: "You know, I've been thinking about"
+
+  # 1.66 - 4.60s: Punch-in + AI notification stack begins
+  - start: 2.74
+    end: 5.68
+    zoom: 1.24
+    effect: "punch_in"
+    keep: true
+    text: "the new things that are going on in AI."
+
+  # 4.60 - 6.12s: Snap back wide
+  - start: 6.40
+    end: 7.92
+    zoom: 1.0
+    effect: "normal"
+    keep: true
+    text: "Have you heard about it?"
+
+  # 6.12 - 9.22s: Punchline beat + NO IDEA impact stamp
+  - start: 8.96
+    end: 12.06
+    zoom: 1.24
+    effect: "punch_in"
+    keep: true
+    text: "Yeah, I have no idea."
+
+  # 9.22 - 12.90s: Smooth slow camera push-in as overload meter climbs
+  - start: 14.36
+    end: 18.04
+    zoom: 1.04
+    effect: "slow_push"
+    sfx: "whoosh_fast.mp3"
+    keep: true
+    text: "Can't keep up with the pace of AI, man."
+
+  # 12.90 - 19.72s: Continuous dramatic push-in during overload peak
+  - start: 20.66
+    end: 27.48
+    zoom: 1.12
+    effect: "slow_push"
+    keep: true
+    text: "I can't. The problem is it's so difficult to keep pace with AI."
+
+  # 19.72 - 20.92s: COMEDIC HIGH-CONTRAST B&W DRAMATIC BEAT + SUB BASS DROP!
+  - start: 28.40
+    end: 29.60
+    zoom: 1.10
+    effect: "bw_dramatic"
+    sfx: "sub_bass_drop_boom.mp3"
+    keep: true
+    text: "I have been trying."
+
+  # 20.92 - 22.64s: Continues moody B&W dramatic zoom
+  - start: 30.58
+    end: 32.30
+    zoom: 1.18
+    effect: "bw_dramatic"
+    keep: true
+    text: "I'm not being able to do it."
+
+  # 22.64 - 23.58s: Final B&W dramatic beat
+  - start: 35.26
+    end: 36.20
+    zoom: 1.24
+    effect: "bw_dramatic"
+    keep: true
+    text: "It's so difficult."
+
+  # 23.58 - 25.52s: SNAPS BACK TO FULL WARM STUDIO COLOR + CTA typing card!
+  - start: 37.06
+    end: 39.00
+    zoom: 1.0
+    effect: "normal"
+    sfx: "whoosh_fast.mp3"
+    keep: true
+    text: "If you have anything, just let me know."
+
+  # 25.52 - 28.76s: Final comedic B&W drop on closing line
+  - start: 40.54
+    end: 43.78
+    zoom: 1.12
+    effect: "bw_dramatic"
+    sfx: "sub_bass_drop_boom.mp3"
+    keep: true
+    text: "I can't. So"
+
+  - start: 46.31
+    end: 46.65
+    zoom: 1.26
+    effect: "bw_dramatic"
+    keep: true
+    text: "bad."
+
+b_roll_inserts: []
+callouts: []
+voice_patches: []
+
+dropped_takes:
+  - start: 39.54
+    end: 40.26
+    reason: retake
+    text: "I can't."

@@ -1,0 +1,149 @@
+recipe_version: 2
+name: "Eight Centuries of Neon: The Historic Loughborough Charter Fair"
+description: "A 16:9 Full HD autumn night story through the historic Loughborough Charter Fair — from twilight arrival in Market Place to Victorian carousels, fairground steam, and eight hundred years of living tradition."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "Students, solo travellers, and UK expats interested in historic British market-town traditions"
+    awareness: "cold"
+  content_pillar: "hidden_history_perspective"
+  viewer_promise: "See how a quiet East Midlands market town transforms every November for an eight-hundred-year-old royal charter fair granted in 1221."
+  hook:
+    primary: "Every November since 1221, Loughborough town centre transforms into an eight-hundred-year-old royal charter fair."
+    alternatives:
+      - "How a medieval charter from 1221 still lights up Loughborough every November night."
+      - "Walking through eight centuries of neon and steam at the Loughborough Charter Fair."
+  payoff: "Even on a cold November night, a small British market town feels alive when eight hundred years of tradition light up the square."
+  viewer_value:
+    type: "historical_fact"
+    takeaway: "Loughborough Fair dates back to a 1221 royal charter from King Henry III and remains one of England's oldest surviving street fairs."
+  target_duration_seconds: 109
+
+footage_dir: "raw_footage/lboro_fair_2025"
+output_file: "edit/cinematic_16x9/lboro_fair_2025_full_story.mp4"
+qc_file: "edit/verify/qc_sheet_lboro_fair_2025_full_story.png"
+
+# Color Grading & Film Tone (10-bit DJI D-Log M + Warm Cinema Grade)
+grade: "warm_cinema"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Cloned Voice Archetype
+voice_sample: "contemplative"
+voiceover_speed: 0.95
+
+# Audio Architecture
+music: "debussy_arabesque_no1.mp3"
+sfx: "church_bells_cathedral.mp3"
+music_rights:
+  asset: "debussy_arabesque_no1.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 112.0
+
+# Multi-Platform Social Export (Derives 9:16 Reels companion alongside 16:9 master)
+platform_export:
+  platforms:
+    - platform: "instagram_reels"
+      reframe: "pad_blur"
+      output_file: "edit/reels_9x16/lboro_fair_2025_reel.mp4"
+
+# Typography & Framing
+title: "EIGHT CENTURIES OF NEON"
+subtitle: "LOUGHBOROUGH // THE 1221 CHARTER FAIR"
+outro_title: "LIVING TRADITION SINCE 1221"
+outro_subtitle: "Market Place • Loughborough 📍"
+handle: "@tamoghna.travels"
+
+# 4-Act Visual Timeline & Spoken Story Narration
+shots:
+  # Act I: Twilight Arrival & The 1221 Royal Charter
+  - file: "DJI_20251112164800_0033_D.MP4"
+    start: 1.2
+    end: 9.8
+    caption: "ACT I // NOVEMBER DUSK IN LOUGHBOROUGH"
+    voiceover: "Every November since twelve twenty-one, Loughborough[[Luff-bruh]] town centre transforms into an eight-hundred-year-old royal charter fair."
+
+  - file: "DJI_20251112165042_0035_D.MP4"
+    start: 11.0
+    end: 23.2
+    speed_ramp:
+      start_speed: 1.4
+      end_speed: 1.0
+      curve: "ease_out"
+    silence_trim:
+      threshold_db: -60
+      min_silence_duration: 0.8
+      min_clip_duration: 11.8
+      mode: "edges"
+    caption: "THE 1221 CHARTER // ENTERING MARKET PLACE"
+    voiceover: "Granted its medieval charter by King Henry the Third, the historic street fair still fills Market Place as dusk settles."
+
+  # Act II: Victorian Gallopers, Sweet Stalls & The Big Wheel
+  - file: "DJI_20251112170742_0051_D.MP4"
+    start: 2.0
+    end: 12.2
+    caption: "ACT II // THE VICTORIAN GALLOPERS"
+    voiceover: "At the heart of the cobbles, the vintage Victorian carousel spins in a warm halo of brass and painted horses."
+
+  - file: "DJI_20251112165505_0041_D.MP4"
+    start: 3.3
+    end: 13.0
+    caption: "FAIRGROUND SWEETS // FUDGE & NOUGAT"
+    voiceover: "Beside the rides, open counters of handmade fudge and warm churros draw crowds out of the chilly Leicestershire[[Lester-sheer]] evening."
+
+  - file: "DJI_20251112170230_0047_D.MP4"
+    start: 26.5
+    end: 36.2
+    scene_split:
+      threshold: 0.42
+      min_scene_duration: 9.2
+      mode: "best"
+    caption: "THE BIG WHEEL // ABOVE THE ROOFTOPS"
+    voiceover: "Rising high above the Georgian brick facades, the giant Ferris wheel turns through drifting clouds of fairground steam."
+
+  # Act III: Neon Kinetic Rides & Evening Crowd
+  - file: "DJI_20251112171009_0054_D.MP4"
+    start: 1.0
+    end: 13.2
+    speed: 1.2
+    caption: "ACT III // THE WALTZER IN MOTION"
+    voiceover: "As night deepens, the classic Waltzer and spinning cars turn the quiet weekday shopping street into a theatre of neon."
+
+  - file: "DJI_20251112173331_0063_D.MP4"
+    start: 11.5
+    end: 21.6
+    caption: "BUMPER CARS // EVENING RITUAL"
+    voiceover: "Under the glowing bumper-car canopy, students and families share the same unhurried ritual that has anchored the town for centuries."
+
+  - file: "DJI_20251112171814_0059_D.MP4"
+    start: 0.6
+    end: 10.0
+    caption: "SKYWARD ARCS // NIGHT THRILLS"
+    voiceover: "Overhead, the illuminated booster arms slice across the dark November sky while music echoes between the market arcades."
+
+  # Act IV: Panoramic Night Glow & Resolution
+  - file: "DJI_20251112173901_0064_D.MP4"
+    start: 1.0
+    end: 10.8
+    scene_split:
+      threshold: 0.42
+      min_scene_duration: 9.2
+      mode: "best"
+    caption: "ACT IV // STAR FLYER OVER CHARNWOOD"
+    voiceover: "Stepping back from the crowd, you see the emerald and violet flyers spinning high above the old town rooftops."
+
+  - file: "DJI_20251112173959_0065_D.MP4"
+    start: 1.0
+    end: 11.6
+    caption: "EIGHT HUNDRED YEARS // LIVING HERITAGE"
+    voiceover: "Eight centuries after its first royal charter, the fair still turns the darkest week of autumn into a celebration of light."
+
+  - file: "DJI_20251112174058_0066_D.MP4"
+    start: 5.0
+    end: 16.5
+    caption: "NOVEMBER LIGHTS // MARKET PLACE AT NIGHT"
+    voiceover: "Even on a cold November night, a small British market town feels alive when eight hundred years of tradition light up the square."

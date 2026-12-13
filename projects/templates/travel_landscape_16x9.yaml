@@ -1,0 +1,63 @@
+recipe_version: 2
+name: "Destination — First-Person Widescreen Film"
+description: "Reusable 16:9 widescreen travel film template with natural grading, 3-layer sound design, and voiceover."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+overlay_style: "diary"
+adaptive_color: true
+
+editorial:
+  audience:
+    primary: "Travel and visual storytelling viewers"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience the sights, sounds, and personal rhythm of the journey to Destination."
+  hook:
+    primary: "We set out just after dawn, chasing an open horizon away from the crowds."
+    alternatives:
+      - "What changes when you slow down and let the road set the pace."
+      - "Leaving the city noise behind for an unhurried morning on the road."
+  payoff: "By dusk, the destination mattered less than the quiet moments along the way."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "The best travel stories happen between the landmarks when you stay present."
+  target_duration_seconds: 75
+
+footage_dir: "raw_footage/my_trip/landscape"
+output_file: "edit/cinematic_16x9/my_trip_landscape.mp4"
+qc_file: "edit/verify/qc_sheet_my_trip_landscape.png"
+
+grade: "clean_landscape"
+lut: null
+voice_sample: "conversational"
+voiceover_speed: 0.93
+
+native_audio: true
+music: "happy_summer.mp3"
+sfx: "forest_birds_wind.mp3"
+music_rights:
+  asset: "happy_summer.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md"
+
+max_duration: 80.0
+title: "DESTINATION"
+subtitle: "A Personal Journey"
+outro_title: "WHERE NEXT?"
+outro_subtitle: "Thanks for watching"
+handle: ""
+
+shots:
+  - file: "CLIP_001.MP4"
+    start: 1.5
+    end: 8.0
+    speed_ramp: "fast_in"
+    caption: "DEPARTURE // EARLY MORNING"
+    voiceover: "We set out just after dawn, chasing an open horizon away from the crowds."
+  - file: "CLIP_002.MP4"
+    start: 2.0
+    end: 8.5
+    caption: "THE OPEN ROAD"
+    voiceover: "Every bend opened onto colder air, wider skies, and quieter roads ahead."

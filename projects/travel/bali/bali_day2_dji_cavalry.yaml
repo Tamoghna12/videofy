@@ -1,0 +1,227 @@
+recipe_version: 2
+name: "Bali Day 2 [DJI Action 5 Pro] — Cliffs & Waves of Nusa Penida"
+description: "First-person 16:9 live-action travel film of Nusa Penida shot entirely on DJI Osmo Action 5 Pro (10-bit 60fps), edited with cataloged peak trim windows, hardware speed ramps, 3-layer coastal sound design, and Cavalry animated motion graphics."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+overlay_style: "diary"
+adaptive_color: true
+
+cavalry:
+  enabled: true
+  replace_overlays: "auto"
+  bridge_url: "http://127.0.0.1:8787"
+  detect_beats: true
+  beat_tolerance_seconds: 0.35
+
+editorial:
+  audience:
+    primary: "Travelers, island explorers, and action-vlog viewers"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Feel the fast-boat spray, limestone cliff scale, and crashing turquoise waves across a day trip to Nusa Penida."
+  hook:
+    primary: "We stepped onto Sanur pier just after dawn, chasing an island wilder than mainland Bali."
+    alternatives:
+      - "Forty minutes across open turquoise water sits an island carved out of limestone cliffs."
+      - "From fast-boat spray off Sanur to four-hundred-meter cliff drops over Kelingking Bay."
+  payoff: "As night settled back on the mainland with acoustic guitar in the air, every mile still lingered."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Some horizons only open up when you leave quiet harbors behind for rough straits and steep cliffs."
+  target_duration_seconds: 78
+
+footage_dir: "D:/Bali/dji_shots/day2"
+output_file: "D:/Bali/day2/output/bali_day2_dji_cavalry.mp4"
+qc_file: "D:/Bali/day2/output/qc_sheet_bali_day2_dji_cavalry.png"
+
+grade: "maritime_film"
+lut: "auto"
+vignette: 0.20
+film_grain: 2.2
+smart_crop: false
+camera_motion: "none"
+optical_flow: false
+motion_blur: true
+
+voice_sample: "conversational"
+voiceover_speed: 0.93
+
+native_audio:
+  enabled: true
+  volume: 0.95
+  duck: 0.50
+  j_lead: 0.5
+  l_tail: 0.4
+  highpass_hz: 135
+  target_mean_db: -30.0
+  max_gain_db: 14.0
+  sfx_floor_ratio: 0.25
+  gap_fill: true
+
+music: "tropical_guitar_keys.mp3"
+music_volume: 0.68
+music_duck_ratio: 0.44
+music_lowshelf_db: -8.5
+sfx: "ocean_waves_crashing.mp3"
+sfx_volume: 0.14
+sfx_cues: true
+cue_volume: 0.72
+audio_qc: true
+music_rights:
+  asset: "tropical_guitar_keys.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog-bgm"
+max_duration: 82.0
+
+title: "NUSA PENIDA // DAY 2"
+subtitle: "DJI Action 5 Pro • Cliffs & Open Strait"
+outro_title: "NUSA PENIDA // DAY 2"
+outro_subtitle: "Next Stop: Uluwatu Fire Cliffs • @tamoghna.travels"
+handle: "@tamoghna.travels"
+
+shots:
+  # ACT I: HOOK & BADUNG STRAIT CROSSING
+  - place: "SANUR PIER // DAWN BOARDING"
+    date: "21 OCT 2026"
+    caption: "Leaving Mainland Bali Behind"
+    music: "tropical_guitar_keys.mp3"
+    music_speed: 1.06
+    music_mood: "bright"
+    voiceover: "We stepped onto Sanur pier just after dawn, chasing an island wilder than mainland Bali."
+    transition: "dissolve"
+    transition_duration: 0.4
+    clips:
+      - file: "DJI_20261021013351_0504_D.MP4"
+        start: 44.5
+        end: 51.0
+        speed_ramp: "fast_in"
+      - file: "DJI_20261021015609_0511_D.MP4"
+        start: 13.5
+        end: 18.0
+
+  - place: "BADUNG STRAIT // FAST BOAT"
+    date: "21 OCT 2026"
+    caption: "Cutting Across the Sapphire Channel"
+    transition: "whip_left"
+    transition_duration: 0.35
+    file: "DJI_20261021024237_0515_D.MP4"
+    start: 6.0
+    end: 11.2
+    speed_ramp: "smooth_decel"
+
+  - place: "NUSA PENIDA // HARBOR ARRIVAL"
+    date: "21 OCT 2026"
+    caption: "First Footsteps on the Island Jetty"
+    voiceover: "Forty minutes of open spray later, steep limestone silhouettes rose straight out of the blue."
+    transition: "dip_black"
+    transition_duration: 0.35
+    clips:
+      - file: "DJI_20261021025827_0518_D.MP4"
+        start: 5.5
+        end: 10.5
+      - file: "DJI_20261021034320_0521_D.MP4"
+        start: 0.6
+        end: 6.0
+        speed_ramp: "fast_in"
+
+  # ACT II: ISLAND ROADS & BROKEN BEACH
+  - place: "ANGEL'S BILLABONG // COAST"
+    date: "21 OCT 2026"
+    caption: "Walking Out Onto the Carved Coral Shelf"
+    music: "island_ukulele_breeze.mp3"
+    music_speed: 1.00
+    music_mood: "warm"
+    music_crossfade: 1.4
+    voiceover: "Along Pasih Uug's jagged coral shelf, every swell detonated into cool mist against our cheeks."
+    transition: "dissolve"
+    transition_duration: 0.35
+    clips:
+      - file: "DJI_20261021041826_0524_D.MP4"
+        start: 6.3
+        end: 11.3
+      - file: "DJI_20261021042805_0526_D.MP4"
+        start: 0.8
+        end: 5.8
+
+  - place: "BROKEN BEACH // SWELLS"
+    date: "21 OCT 2026"
+    caption: "Slow-Motion Foam Over Volcanic Ledges"
+    file: "DJI_20261021043617_0527_D.MP4"
+    start: 8.0
+    end: 11.5
+    speed_ramp: "hero_slowmo"
+    transition: "whip_left"
+    transition_duration: 0.35
+
+  - place: "PASIH UUG // LIMESTONE ARCH"
+    date: "21 OCT 2026"
+    caption: "Standing Above the Natural Sea Tunnel"
+    voiceover: "Looking through Broken Beach's natural stone arch felt like peering into an ancient ocean amphitheater."
+    transition: "dip_black"
+    transition_duration: 0.35
+    clips:
+      - file: "DJI_20261021044448_0529_D.MP4"
+        start: 3.2
+        end: 8.0
+      - file: "DJI_20261021045914_0531_D.MP4"
+        start: 7.8
+        end: 13.5
+
+  # ACT III: KELINGKING RIDGE & CRYSTAL BAY
+  - place: "KELINGKING // T-REX CLIFF"
+    date: "21 OCT 2026"
+    caption: "Four Hundred Meters Above Emerald Surf"
+    music: "bali_angklung_traditional.mp3"
+    music_speed: 0.96
+    music_mood: "warm"
+    music_crossfade: 1.5
+    voiceover: "At Kelingking ridge, the emerald cove dropped sheer below us, too vast for any single frame."
+    transition: "zoom_in"
+    transition_duration: 0.4
+    clips:
+      - file: "DJI_20261021060655_0532_D.MP4"
+        start: 7.9
+        end: 13.9
+      - file: "DJI_20261021074046_0534_D.MP4"
+        start: 16.5
+        end: 22.0
+        speed_ramp: "smooth_decel"
+
+  - place: "CRYSTAL BAY // SHORELINE"
+    date: "21 OCT 2026"
+    caption: "Quiet Volcanic Sand & Sheltered Tide"
+    music: "island_ukulele_warm.mp3"
+    music_speed: 0.94
+    music_mood: "warm"
+    music_crossfade: 1.6
+    grade: "warm_cinema"
+    voiceover: "After hours chasing cliff winds, dipping into Crystal Bay slowed the whole afternoon down."
+    transition: "dissolve"
+    transition_duration: 0.4
+    clips:
+      - file: "DJI_20261021081152_0536_D.MP4"
+        start: 14.0
+        end: 19.2
+      - file: "DJI_20261021081708_0537_D.MP4"
+        start: 5.1
+        end: 9.2
+        speed_ramp: "hero_slowmo"
+
+  # ACT IV: PAYOFF & MAINLAND NIGHT RETURN
+  - place: "MAINLAND BALI // ACOUSTIC NIGHT"
+    date: "21 OCT 2026"
+    caption: "Acoustic Guitar & Island Reflections"
+    stage: "payoff"
+    music: "sunset_lofi_guitar.mp3"
+    music_speed: 0.98
+    music_mood: "warm"
+    music_crossfade: 1.5
+    grade: "cinestill_night"
+    file: "DJI_20261021140039_0546_D.MP4"
+    start: 149.5
+    end: 158.0
+    voiceover: "As night settled back on the mainland with acoustic guitar in the air, every wild cliff mile still lingered."
+    transition: "dip_black"
+    transition_duration: 0.45

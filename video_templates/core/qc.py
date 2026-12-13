@@ -53,9 +53,11 @@ def generate_contact_sheet(video_path, output_png, num_frames=12, aspect="9:16")
         c = idx % cols
         img = Image.open(frame_path)
         sheet.paste(img, (c * tw, r * th))
-        draw.rectangle([c * tw, r * th + th - 28, c * tw + tw, r * th + th], fill=(0, 0, 0, 200))
         ts_val = timestamps[idx]
-        draw.text((c * tw + 10, r * th + th - 20), f"T = {ts_val:.1f}s", fill=(255, 255, 255))
+        # Position timestamp neatly in the top-left of the visual area without occluding top text
+        y_badge = r * th + 54 if is_portrait else r * th + 8
+        draw.rectangle([c * tw + 8, y_badge, c * tw + 80, y_badge + 20], fill=(0, 0, 0, 200))
+        draw.text((c * tw + 14, y_badge + 4), f"T = {ts_val:.1f}s", fill=(255, 255, 255))
 
     sheet.save(output_png, quality=90)
     

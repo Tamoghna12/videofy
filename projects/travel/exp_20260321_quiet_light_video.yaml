@@ -1,0 +1,89 @@
+recipe_version: 2
+name: "Quiet Light — 9:16 Editorial Portrait Study (Video)"
+description: "Restrained, natural-yet-artistic 9:16 video reel cut from the 20260321 natural window-light clips in H:/exp."
+preset: "cinematic_portrait_reel"
+aspect: "9:16"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "Photography, film, and visual storytelling enthusiasts on Reels and Shorts"
+    awareness: "cold"
+  content_pillar: "personal_essay_commentary"
+  viewer_promise: "A quiet, natural-light visual study with restrained film tones and calm pacing."
+  hook:
+    primary: "Afternoon window light, unhurried framing, and natural tones."
+    alternatives:
+      - "How natural window light looks with restrained film grading."
+      - "A quiet 25-second portrait study in March afternoon light."
+  payoff: "Leave with a calm, gallery-like visual rhythm free of overprocessed color."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Restraint in color and pacing lets natural light do the storytelling."
+  target_duration_seconds: 26
+
+footage_dir: "H:/exp"
+output_file: "edit/reels_9x16/exp_20260321_quiet_light_video.mp4"
+qc_file: "edit/_qc/qc_sheet_exp_20260321_quiet_light_video.png"
+
+grade: "editorial_natural"
+lut: null
+adaptive_color: false
+vignette: 0.25
+film_grain: 6.0
+
+music: "lofi_midnight_study.mp3"
+music_volume: 0.72
+sfx: "gentle_rain_ambience.mp3"
+sfx_volume: 0.14
+native_audio: false
+music_rights:
+  asset: "lofi_midnight_study.mp3"
+  license_type: "royalty_free"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md"
+max_duration: 28.0
+
+title: "QUIET LIGHT"
+subtitle: "MARCH 2026 // NATURAL LIGHT STUDY"
+outro_title: "END OF ROLL"
+outro_subtitle: "Natural light, restrained grade"
+handle: ""
+
+shots:
+  - file: "20260321_145901.mp4"
+    start: 4.0
+    end: 8.2
+    caption: "STUDY I // AFTERNOON WINDOW"
+
+  - file: "20260321_150433.mp4"
+    start: 5.0
+    end: 9.2
+    caption: "STUDY II // STILLNESS"
+
+  - file: "20260321_150738.mp4"
+    start: 2.5
+    end: 6.3
+    speed_ramp: "fast_in"
+    caption: "STUDY III // SHIFTING SHADOW"
+
+  - file: "20260321_150825.mp4"
+    start: 1.0
+    end: 4.5
+    caption: "STUDY IV // HARD SUNLIGHT"
+
+  - file: "20260321_150855.mp4"
+    start: 2.0
+    end: 5.8
+    caption: "STUDY V // PROFILE"
+
+  - file: "20260321_150922.mp4"
+    start: 1.5
+    end: 5.2
+    speed_ramp: "fast_in"
+    caption: "STUDY VI // GOLDEN BEAM"
+
+  - file: "20260321_151442.mp4"
+    start: 4.0
+    end: 8.2
+    caption: "STUDY VII // CLOSING LIGHT"

@@ -1,0 +1,22 @@
+{
+  "gate": "passed",
+  "recipe": "D:\\vlogging_automation\\phase3\\drift-workspaces\\arc_smoke_20261010.yaml",
+  "output": {
+    "path": "D:\\vlogging_automation\\phase3\\drift-workspaces\\arc_smoke_20261010.mp4",
+    "video_codec": "h264",
+    "video_encoder": "Lavc62.28.102 h264_qsv",
+    "audio_codec": "aac"
+  },
+  "checks": {
+    "deliverable": true,
+    "h264_qsv": true,
+    "aac_audio": true
+  },
+  "deliverable_validation": {
+    "valid": true,
+    "duration": 6.0,
+    "resolution": "1080x1920",
+    "fps": 24.0,
+    "size_mb": 3.82
+  }
+}

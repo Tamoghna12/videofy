@@ -1,0 +1,125 @@
+recipe_version: 2
+name: "Loughborough Campus Life: The Friday Fish & Chips Ritual"
+description: "A 16:9 Full HD campus day-in-the-life story at Loughborough University — stepping out of the research lab, riding the campus Sprint bus across green avenues, pausing for a classic British Fish & Chips lunch, and tapping back into the lab recharged."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "PhD researchers and international students curious about everyday UK university campus rituals"
+    awareness: "cold"
+  content_pillar: "practical_solo_living"
+  viewer_promise: "Follow a real midday break at Loughborough University from the research building and campus Sprint shuttle to a warm Fish & Chips lunch and return to the lab."
+  hook:
+    primary: "After five days of algorithms and lab screens, Friday lunch on campus hits differently."
+    alternatives:
+      - "The simplest campus tradition at Loughborough University."
+      - "Why stepping out of the lab for forty minutes saves the whole research week."
+  payoff: "Small midday rituals — a short bus ride, a warm plate, and a walk under campus trees — keep long research journeys sustainable."
+  viewer_value:
+    type: "practical_action"
+    takeaway: "Anchor intense academic weeks with a simple, non-negotiable midday break away from your desk."
+  target_duration_seconds: 82
+
+footage_dir: "raw_footage/lboro_fish_n_chips_day"
+output_file: "edit/cinematic_16x9/lboro_fish_n_chips_day_full_story.mp4"
+qc_file: "edit/verify/qc_sheet_lboro_fish_n_chips_day_full_story.png"
+
+# Color Grading & Film Tone
+grade: "clean_landscape"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Cloned Voice Archetype
+voice_sample: "conversational"
+voiceover_speed: 0.95
+
+# Audio Architecture
+music: "satie_gymnopedie_no1.mp3"
+sfx: "forest_birds_wind.mp3"
+music_rights:
+  asset: "satie_gymnopedie_no1.mp3"
+  license_type: "public_domain_recording"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 86.0
+
+# Typography & Framing
+title: "FRIDAY CAMPUS RITUAL"
+subtitle: "LOUGHBOROUGH UNIVERSITY // FISH & CHIPS DAY"
+outro_title: "BACK TO THE LAB"
+outro_subtitle: "Loughborough University • Leicestershire 📍"
+handle: "@tamoghna.travels"
+
+# 4-Act Visual Timeline & Spoken Story Narration
+shots:
+  # Act I: Stepping Out of the Lab
+  - file: "DJI_20260911144436_0329_D.MP4"
+    start: 1.0
+    end: 9.0
+    caption: "ACT I // STEPPING OUT OF THE LAB"
+    voiceover: "After hours of staring at simulation logs and research papers, stepping outside into the campus air feels like a reset."
+
+  - file: "DJI_20260911144600_0330_D.MP4"
+    start: 1.0
+    end: 9.0
+    caption: "CAMPUS AVENUE // MIDDAY BREEZE"
+    voiceover: "Here at Loughborough[[Luff-bruh]] University, Friday midday has its own quiet rhythm across the avenues."
+
+  # Act II: The Campus Sprint Shuttle
+  - file: "DJI_20260911144645_0332_D.MP4"
+    start: 0.5
+    end: 6.5
+    caption: "ACT II // BOARDING THE SPRINT"
+    voiceover: "You hop onto the yellow Sprint bus, letting someone else do the navigating for a few minutes."
+
+  - file: "DJI_20260911144849_0333_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "FRONT DECK VIEW // GREEN LANES"
+    voiceover: "Watching the tree-lined campus roads roll past the front window while the week's deadlines fade into the background."
+
+  - file: "DJI_20260911145030_0337_D.MP4"
+    start: 1.0
+    end: 9.0
+    caption: "COURTYARD WALK // TOWARD THE HALL"
+    voiceover: "A short walk across the open courtyard brings you straight to the heart of a classic British Friday tradition."
+
+  # Act III: Fish & Chips Friday
+  - file: "DJI_20260911145143_0338_D.MP4"
+    start: 0.5
+    end: 5.8
+    caption: "ACT III // THE DINING HALL"
+    voiceover: "Stepping through the doors, where the warm scent of the kitchen greets you immediately."
+
+  - file: "DJI_20260911145555_0340_D.MP4"
+    start: 0.2
+    end: 4.0
+    caption: "THE FRIDAY PLATE // WARM COMFORT"
+    voiceover: "Golden battered fish, thick-cut chips, warm curry sauce, and a wedge of lemon on the table."
+
+  - file: "DJI_20260911150538_0346_D.MP4"
+    start: 2.0
+    end: 11.0
+    caption: "UNHURRIED LUNCH // QUIET RECHARGE"
+    voiceover: "Sitting down without a laptop screen in front of you — just twenty quiet minutes to recharge."
+
+  # Act IV: Return to the Lab
+  - file: "DJI_20260911152103_0348_D.MP4"
+    start: 1.0
+    end: 9.5
+    caption: "ACT IV // THE WALK BACK"
+    voiceover: "Walking back through the quiet brick courtyards and green lawns, your mind feels clear again."
+
+  - file: "DJI_20260911152522_0350_D.MP4"
+    start: 0.5
+    end: 8.5
+    caption: "CAMPUS ARCHITECTURE // AFTERNOON SKY"
+    voiceover: "Sometimes the best way to solve a stubborn problem in the lab is simply to step away for lunch."
+
+  - file: "DJI_20260911152858_0352_D.MP4"
+    start: 0.5
+    end: 6.8
+    caption: "CARD TAP // BACK TO RESEARCH"
+    voiceover: "One tap of the access card, and you are back inside — ready for the afternoon chapter."
+

@@ -1,0 +1,66 @@
+name: "Christmas in Canterbury Part 2: Canterbury by Candlelight"
+preset: "cinematic_landscape"
+title: "CANTERBURY BY CANDLELIGHT"
+subtitle: "PART 2: HIGH STREET ILLUMINATIONS // THE HOLIDAY PROMENADE"
+outro_title: "PART 2: CANTERBURY BY CANDLELIGHT"
+outro_subtitle: "Christmas Evening in Canterbury • Kent 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbury_in_chirstmas"
+output_file: "edit/cinematic_16x9/canterbury_xmas_part2_candlelight.mp4"
+qc_file: "edit/verify/qc_sheet_xmas_part2.png"
+
+grade: "christmas_warmth"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+music: "solas_jamie_duffy.mp3"
+black_bars: true
+max_duration: 80.0
+
+shots:
+  - file: "DJI_20251229154623_0083_D.MP4"
+    start: 0.5
+    end: 4.5
+    caption: "HIGH STREET ENTRANCE // HOLIDAY ARCADES"
+    voiceover: "As twilight deepens, Canterbury transforms into a corridor of golden light."
+
+  - file: "DJI_20251229160032_0084_D.MP4"
+    start: 1.0
+    end: 12.0
+    caption: "CANOPY OF STARS // FESTIVE SHOPPING"
+    voiceover: "Strands of glowing stars suspend overhead, illuminating the evening crowds."
+
+  - file: "DJI_20251229160032_0084_D.MP4"
+    start: 12.0
+    end: 23.0
+    caption: "WINTER BUSTLE // ILLUMINATED PLAZA"
+    voiceover: "Families, shoppers, and travellers drifting through the crisp winter air."
+
+  - file: "DJI_20251229161403_0086_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "THE OLD WEAVERS // CANAL LIGHTS"
+    voiceover: "Past ancient timbered shops beside the quiet Stour river."
+
+  - file: "DJI_20251229161909_0087_D.MP4"
+    start: 2.0
+    end: 13.0
+    caption: "TAVERN ARCADES // WARM INVITATION"
+    voiceover: "Windows glowing amber in the dusk, promising shelter and good cheer."
+
+  - file: "DJI_20251229162101_0088_D.MP4"
+    start: 2.0
+    end: 13.0
+    caption: "CANDLELIT PASSAGES // THE EVENING STRIDE"
+    voiceover: "Every brick alley echoes with the soft murmur of Christmas celebration."
+
+  - file: "DJI_20251229162332_0090_D.MP4"
+    start: 1.0
+    end: 11.0
+    caption: "HISTORIC PROMENADE // GOLDEN REFLECTIONS"
+    voiceover: "A celebration not of spectacle, but of belonging and timeless heritage."
+
+  - file: "DJI_20251229162729_0094_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "CITY KITCHEN // THE GLOWING CORRIDOR"
+    voiceover: "Where the town settles peacefully into the winter night."

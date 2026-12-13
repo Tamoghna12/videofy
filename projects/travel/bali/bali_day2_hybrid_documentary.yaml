@@ -1,0 +1,343 @@
+recipe_version: 2
+name: "Bali Day 2 — The Cliffs & Waves of Nusa Penida"
+description: "A 16:9 first-person hybrid travel documentary across Nusa Penida featuring Angel's Billabong, Broken Beach, the iconic Kelingking T-Rex Cliff, Crystal Bay, and sunset over Mount Agung."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+overlay_style: "diary"
+adaptive_color: true
+
+editorial:
+  audience:
+    primary: "Travelers, coastal explorers, and adventure seekers discovering Nusa Penida"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience the raw limestone cliffs, surging turquoise waters, and sacred horizons of Nusa Penida through an authentic first-person travel story."
+  hook:
+    primary: "We boarded the fast boat early from Sanur, racing across open sapphire water toward the rugged cliffs of Nusa Penida."
+    alternatives:
+      - "Crossing the Badung Strait to the wild limestone ridges of Nusa Penida."
+      - "From the fast boat spray to the 400-meter drop of Kelingking cliff."
+  payoff: "We made it back to the mainland as the sunset turned the sky golden, carrying the salt and wind of the islands with us."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Some places are too immense for photographs; you have to stand on the cliff edge and feel the ocean spray on your face."
+  target_duration_seconds: 130
+
+footage_dir: "D:/Bali/day2/output/_staged_slides"
+output_file: "D:/Bali/day2/output/bali_day2_hybrid_documentary.mp4"
+qc_file: "D:/Bali/day2/output/qc_sheet_bali_day2_hybrid.png"
+
+grade: "maritime_film"
+lut: "auto"
+vignette: 0.24
+film_grain: 2.8
+smart_crop: true
+border_style: "cinema"
+camera_motion: "auto"
+optical_flow: true
+motion_blur: true
+
+voice_sample: "conversational"
+voiceover_speed: 0.93
+
+native_audio:
+  enabled: true
+  volume: 0.95
+  duck: 0.55
+  j_lead: 0.5
+  l_tail: 0.4
+  highpass_hz: 135
+  target_mean_db: -30.0
+  max_gain_db: 16.0
+  sfx_floor_ratio: 0.22
+  gap_fill: true
+
+music: "tropical_guitar_keys.mp3"
+music_volume: 0.78
+music_duck_ratio: 0.45
+music_lowshelf_db: -8.5
+sfx: "ocean_waves_crashing.mp3"
+sfx_volume: 0.14
+sfx_cues: true
+cue_volume: 0.72
+audio_qc: true
+music_rights:
+  asset: "tropical_guitar_keys.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog-bgm"
+max_duration: 132.0
+
+title: "NUSA PENIDA // DAY 2"
+subtitle: "The Cliffs & Waves of the Badung Strait 🌊"
+outro_title: "NUSA PENIDA ADVENTURE"
+outro_subtitle: "Follow the journey • @tamoghna.travels"
+handle: "@tamoghna.travels"
+
+shots:
+  # =========================================================================
+  # ACT I: SANUR DEPARTURE & CROSSING THE BADUNG STRAIT (0s - 23s)
+  # =========================================================================
+  - file: "slide_01.jpg"
+    duration: 11.5
+    place: "SANUR // MORNING DEPARTURE"
+    date: "21 OCT 2026"
+    caption: "Sanur Harbor Espresso & Early Light"
+    music: "tropical_guitar_keys.mp3"
+    music_speed: 1.06
+    music_mood: "bright"
+    music_crossfade: 1.6
+    voiceover: "We boarded the fast boat early from Sanur, racing across open sapphire water toward the rugged cliffs of Nusa Penida."
+
+  - file: "slide_02.jpg"
+    duration: 2.6
+    place: "BADUNG STRAIT // FAST BOAT"
+    date: "21 OCT 2026"
+    caption: "Speedboat Crossing the Sapphire Strait"
+
+  # Companion Video Moment: Speedboat cutting across open ocean with wake spray
+  - file: "D:/Bali/day2/vids/20261021_084544.mp4"
+    start: 2.0
+    end: 6.2
+    duration: 4.2
+    place: "BADUNG STRAIT // OPEN OCEAN"
+    date: "21 OCT 2026"
+    caption: "Live Boat Wake • Ocean Roar & Sea Spray"
+    speed_ramp: "fast_in"
+    native_audio: true
+    native_volume: 1.0
+
+  - file: "slide_03.jpg"
+    duration: 2.6
+    place: "NUSA PENIDA // HARBOR ARRIVAL"
+    date: "21 OCT 2026"
+    caption: "Parents on the Ocean Pier • Sunny Horizons"
+
+  - file: "slide_04.jpg"
+    duration: 2.6
+    place: "NUSA PENIDA // HARBOR ARRIVAL"
+    date: "21 OCT 2026"
+    caption: "Straw Hats & Coastal Breeze on the Pier"
+
+  - file: "slide_05.jpg"
+    duration: 2.8
+    place: "NUSA PENIDA // YELLOW FAST BOATS"
+    date: "21 OCT 2026"
+    caption: "Mother Smiling by the Island Ferry"
+    transition: "dip_black"
+    transition_duration: 0.4
+
+  # =========================================================================
+  # ACT II: NATURAL WONDERS — ANGEL'S BILLABONG & BROKEN BEACH (23s - 54s)
+  # =========================================================================
+  - file: "slide_06.jpg"
+    duration: 10.5
+    place: "ANGEL'S BILLABONG // NATURAL POOL"
+    date: "21 OCT 2026"
+    caption: "Family on the Ledge • Emerald Rock Infinity Pool"
+    music: "island_ukulele_breeze.mp3"
+    music_speed: 1.05
+    music_mood: "bright"
+    music_crossfade: 1.6
+    voiceover: "Walking along the limestone edge, the turquoise ocean surged through a massive natural stone arch carved by centuries of waves."
+
+  - file: "slide_07.jpg"
+    duration: 2.6
+    place: "ANGEL'S BILLABONG // LIMESTONE COVE"
+    date: "21 OCT 2026"
+    caption: "Perched Above the Volcanic Tidal Pool"
+
+  - file: "slide_08.jpg"
+    duration: 2.6
+    place: "PASIH UUG // CLIFF WALK"
+    date: "21 OCT 2026"
+    caption: "Mother Overlooking the Roaring Ocean"
+
+  - file: "slide_09.jpg"
+    duration: 2.6
+    place: "PASIH UUG // COASTAL SURF"
+    date: "21 OCT 2026"
+    caption: "Ocean Swell Crashing on Jagged Cliffs"
+
+  - file: "slide_10.jpg"
+    duration: 2.6
+    place: "BROKEN BEACH // OVERLOOK"
+    date: "21 OCT 2026"
+    caption: "Family Portrait Above the Natural Cove"
+
+  - file: "slide_11.jpg"
+    duration: 2.6
+    place: "BROKEN BEACH // PASIH UUG"
+    date: "21 OCT 2026"
+    caption: "The Massive Natural Stone Arch Tunnel"
+
+  # Companion Video Moment: Crashing turquoise swell through Broken Beach arch
+  - file: "D:/Bali/day2/vids/20261021_104059.mp4"
+    start: 1.0
+    end: 5.5
+    duration: 4.5
+    place: "BROKEN BEACH // NATURAL TUNNEL"
+    date: "21 OCT 2026"
+    caption: "Live Ocean Surge • Crashing Arch Swells"
+    music: "island_ukulele_breeze.mp3"
+    music_speed: 0.96
+    music_mood: "warm"
+    music_crossfade: 1.4
+    speed_ramp: "hero_slowmo"
+    native_audio: true
+    native_volume: 1.0
+
+  - file: "slide_12.jpg"
+    duration: 2.8
+    place: "BROKEN BEACH // PANORAMA"
+    date: "21 OCT 2026"
+    caption: "Turquoise Bay Surrounded by Sheer Cliffs"
+    transition: "dip_black"
+    transition_duration: 0.4
+
+  # =========================================================================
+  # ACT III: THE JURASSIC VISTA — KELINGKING T-REX CLIFF (54s - 83s)
+  # =========================================================================
+  - file: "slide_13.jpg"
+    duration: 11.2
+    place: "KELINGKING // JURASSIC VISTA"
+    date: "21 OCT 2026"
+    caption: "The Legendary T-Rex Cliff & Sapphire Cove"
+    music: "bali_angklung_traditional.mp3"
+    music_speed: 0.95
+    music_mood: "warm"
+    music_crossfade: 1.8
+    grade: "summer_radiance"
+    voiceover: "Standing at the edge of Kelingking cliff, looking down at the iconic T-Rex head formation... photos will never do this scale justice."
+
+  - file: "slide_14.jpg"
+    duration: 2.6
+    place: "KELINGKING // CLIFF EDGE"
+    date: "21 OCT 2026"
+    caption: "Parents Looking Over the 400-Meter Drop"
+
+  - file: "slide_15.jpg"
+    duration: 2.6
+    place: "KELINGKING // MEMORY RIDGE"
+    date: "21 OCT 2026"
+    caption: "Mother & Creator Smiling with the T-Rex Head"
+
+  - file: "slide_16.jpg"
+    duration: 2.6
+    place: "KELINGKING // HIGHLAND RIDGE"
+    date: "21 OCT 2026"
+    caption: "Father Portrait Overlooking the Coastal Drop"
+
+  - file: "slide_17.jpg"
+    duration: 2.6
+    place: "KELINGKING // HIGHLAND RIDGE"
+    date: "21 OCT 2026"
+    caption: "Mother Portrait Above the Turquoise Surf"
+
+  # Companion Video Moment: Panning over Kelingking T-Rex cliff and white surf
+  - file: "D:/Bali/day2/vids/20261021_120056.mp4"
+    start: 0.5
+    end: 4.7
+    duration: 4.2
+    place: "KELINGKING // HIGH-ALTITUDE CLIFF"
+    date: "21 OCT 2026"
+    caption: "Live Cliff Panorama • Roaring Coastal Surf"
+    speed_ramp: "smooth_decel"
+    native_audio: true
+    native_volume: 1.0
+
+  - file: "slide_18.jpg"
+    duration: 2.8
+    place: "KELINGKING // COASTAL SPINE"
+    date: "21 OCT 2026"
+    caption: "Crashing White Waves on Pristine White Sand"
+    transition: "dissolve"
+    transition_duration: 0.5
+
+  # =========================================================================
+  # ACT IV: ISLAND SERENITY — CRYSTAL BAY & MOUNT AGUNG (83s - 109s)
+  # =========================================================================
+  - file: "slide_19.jpg"
+    duration: 2.6
+    place: "NUSA PENIDA // HINDU SHRINES"
+    date: "21 OCT 2026"
+    caption: "Traditional Pelinggih Shrines Under the Tree"
+    music: "island_ukulele_warm.mp3"
+    music_speed: 0.94
+    music_mood: "warm"
+    music_crossfade: 1.8
+
+  - file: "slide_20.jpg"
+    duration: 12.2
+    place: "CRYSTAL BAY // WHITE SAND"
+    date: "21 OCT 2026"
+    caption: "Father Walking on the Quiet Shoreline"
+    voiceover: "After hours on cliff ridges, dipping our feet into the quiet crystal waters while Mount Agung loomed across the strait felt surreal."
+
+  - file: "slide_21.jpg"
+    duration: 2.6
+    place: "CRYSTAL BAY // ISLAND SHORE"
+    date: "21 OCT 2026"
+    caption: "Gentle Turquoise Surf Lapping on Sand"
+
+  - file: "slide_22.jpg"
+    duration: 2.6
+    place: "NUSA PENIDA // HARBOR SHORE"
+    date: "21 OCT 2026"
+    caption: "Harbor Pier & Crystal Clear Water"
+
+  - file: "slide_23.jpg"
+    duration: 3.0
+    place: "NUSA PENIDA // VOLCANO HORIZON"
+    date: "21 OCT 2026"
+    caption: "Moored Speedboats & Majestic Mount Agung"
+    transition: "fade"
+    transition_duration: 0.5
+
+  # =========================================================================
+  # ACT V: RETURN, SUNSET & NEON DOWNTOWN (109s - 128s)
+  # =========================================================================
+  - file: "slide_24.jpg"
+    duration: 2.6
+    place: "SANUR // PIER RETURN"
+    date: "21 OCT 2026"
+    caption: "Walking the Wooden Jetty to Mainland Bali"
+    music: "sunset_lofi_guitar.mp3"
+    music_speed: 0.98
+    music_mood: "warm"
+    music_crossfade: 1.8
+
+  - file: "slide_25.jpg"
+    duration: 3.0
+    place: "KUTA // GATOTKACA MONUMENT"
+    date: "21 OCT 2026"
+    caption: "White Marble Chariot & Warrior in Sunset Light"
+    grade: "kodak_gold_hour"
+
+  # Companion Video Moment: Live evening street drive through Kuta nightlife
+  - file: "D:/Bali/day2/vids/20261021_192332.mp4"
+    start: 10.0
+    end: 14.5
+    duration: 4.5
+    place: "KUTA // NIGHT STREETS"
+    date: "21 OCT 2026"
+    caption: "Live Night Drive • Evening Street Bustle"
+    music: "sunset_lofi_chill_melody.mp3"
+    music_speed: 1.06
+    music_mood: "driving"
+    music_crossfade: 1.5
+    grade: "cinestill_night"
+    speed_ramp: "fast_in"
+    native_audio: true
+    native_volume: 1.0
+
+  - file: "slide_26.jpg"
+    duration: 11.8
+    place: "DOWNTOWN // NEON NIGHT"
+    date: "21 OCT 2026"
+    caption: "I Love Bali Downtown • Glowing Purple Wings"
+    grade: "cinestill_night"
+    voiceover: "We made it back to the mainland as the sunset turned the sky golden, carrying the salt and wind of the islands with us."
+    transition: "fade"
+    transition_duration: 0.5

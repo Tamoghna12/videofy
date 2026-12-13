@@ -3,7 +3,8 @@ accel.py - Multi-Vendor GPU Hardware Acceleration Engine
 Supports NVIDIA NVENC, Intel Arc QSV, Apple Silicon VideoToolbox, Linux VAAPI, and CPU fallback.
 """
 
-import subprocess
+# FFmpeg uses an argv list, never a shell.
+import subprocess  # nosec B404
 import sys
 
 
@@ -22,7 +23,7 @@ def test_encoder(encoder_name, extra_args=None):
     cmd.extend(["-f", "null", "-"])
 
     try:
-        res = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+        res = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)  # nosec B603
         return res.returncode == 0
     except Exception:
         return False
@@ -57,6 +58,9 @@ def detect_hardware_encoder(preference="auto"):
         if test_encoder("h264_vaapi"):
             _ENCODER_CACHE[preference] = ("h264_vaapi", "vaapi")
             return _ENCODER_CACHE[preference]
+
+    if preference != "auto":
+        raise RuntimeError(f"Requested {preference} encoder is unavailable. Check FFmpeg, GPU driver, and device access.")
 
     # 'auto' auto-probing in order of performance
     # 1. NVIDIA NVENC

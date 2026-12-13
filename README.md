@@ -1,404 +1,190 @@
 # 🎬 Videofy
 
-> **Production-Grade Automated Video Editing & Templating Engine**  
-> Build viral social reels (9:16) and cinematic widescreen films (16:9) with AI beat-sync, dynamic smart-cropping, 3D LUT color grading, kinetic motion graphics, and multi-vendor GPU acceleration.
+> **Declarative, FFmpeg-Based Video Production Studio**  
+> Turn raw camera folders or YAML recipes into mastered 16:9 widescreen films, 9:16 vertical reels, and Lightroom-style photo carousels — with multi-vendor GPU acceleration, automatic HLG HDR-to-BT.709 tone mapping, zero-shot voice cloning, 3-layer broadcast soundscapes, Cavalry motion graphics, and round-trip OpenReel Desktop MCP editing.
 
 [![CI Pipeline](https://github.com/Tamoghna12/videofy/actions/workflows/ci.yml/badge.svg)](https://github.com/Tamoghna12/videofy/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![FFmpeg](https://img.shields.io/badge/FFmpeg-5.0+-green.svg)](https://ffmpeg.org/)
-[![Hardware Acceleration](https://img.shields.io/badge/GPU-NVENC%20%7C%20Intel%20QSV%20%7C%20Apple%20VT-orange.svg)](#-multi-vendor-gpu-hardware-acceleration)
+[![Hardware Acceleration](https://img.shields.io/badge/GPU-NVENC%20%7C%20Intel%20QSV%20%7C%20Apple%20VT-orange.svg)](#-hardware-acceleration)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
 
-## 📸 Visual Showcase
+## ⚡ Quick Start (Install & Run Anywhere)
 
-| 9:16 Instagram Catchy Reel | 9:16 York Heritage Travel Reel |
-| :---: | :---: |
-| ![Dunluce Castle Reel Preview](docs/images/qc_sheet_dunluce_template.png) | ![York Day 1 Reel Preview](docs/images/qc_sheet_york_day1_part1.png) |
-
----
-
-## 🌟 Highlights
-
-- ⚡ **1-Click Video Production**: Turn raw footage folders into polished, social-ready reels and widescreen films without manual timeline editing.
-- 🚀 **Multi-Vendor GPU Acceleration**: Native hardware encoding for **NVIDIA NVENC** (`h264_nvenc`), **Intel Arc & Core Ultra Quick Sync** (`h264_qsv` / `h264_vaapi`), and **Apple Silicon** (`h264_videotoolbox`) with automatic CPU fallback.
-- 🎵 **AI Beat-Drop Synchronization**: Analyzes audio transients and rhythm downbeats to snap video cuts, photo card reveals, and shutter flashes directly to musical beat drops.
-- 🎯 **AI Smart Cropping & Auto-Framing**: Detects faces and visual saliency via OpenCV to dynamically pan the 9:16 crop window across 16:9 footage, ensuring subjects are always centered.
-- 🎨 **250+ Curated 3D LUTs**: Universal `.cube` grading profiles including legendary Hollywood print stocks (*Kodak 2383, Fujifilm 3513DI*), Golden Hour warmth, Teal & Orange, and camera Log profiles (*Sony S-Log3, DJI D-Log, Panasonic V-Log, ARRI LogC*).
-- 📸 **Dynamic Polaroid Motion Graphics**: Generates realistic Polaroid photo cards with auto EXIF orientation correction, dynamic tilt angles, drop shadows, 0.14s white shutter flashes, and ambient blurred background drift.
-- 📊 **Kinetic Overlays & Typography**: Smooth animated gold progress bars, glassmorphism title badges, dynamic lower-third location pills, and outro call-to-action cards.
-- 🎧 **Broadcast Audio Mastering**: Enforces strict **EBU R128** loudness normalization (**-16 LUFS** for reels, **-14 LUFS** for landscape) with automated background music ducking under ambient field audio.
-- 🎙️ **AI Zero-Shot Cloned Voiceover**: Generates personal narrative storytelling on local GPU via Qwen3-TTS using your voice sample, with automated broadcast-grade sidechain music ducking (-15dB).
-- 🔍 **Automated Visual QC**: Generates high-resolution multi-frame visual contact sheets for instant visual inspection.
-
----
-
-## 🚀 Quick Start & Multi-Device Setup
-
-Clone the repository to any machine (Linux, macOS, Windows with WSL2):
+Videofy installs as a standalone Python package exposing the `videofy` CLI (`python -m video_templates` and legacy `python render_template.py` remain 100% supported):
 
 ```bash
 git clone https://github.com/Tamoghna12/videofy.git
 cd videofy
+
+python -m venv .venv
+# Linux / macOS: source .venv/bin/activate
+# Windows PowerShell: .\.venv\Scripts\Activate.ps1
+
+python -m pip install -e .
 ```
 
-### 1. Prerequisites
-
-Ensure **FFmpeg** and **Python 3.9+** are installed:
+Verify your toolchain (FFmpeg HDR, GPU encoder, TTS/Whisper, Cavalry, OpenReel MCP):
 
 ```bash
-# Ubuntu / Debian
-sudo apt update && sudo apt install -y ffmpeg fonts-liberation
-
-# macOS
-brew install ffmpeg
-
-# Install Core Python Dependencies
-pip install -r requirements.txt
+videofy doctor
 ```
 
-### 2. (Optional) Intel Arc GPU Acceleration (XPU)
-
-If running on an **Intel Arc GPU** (e.g. Arc A770, A750, A380, B580, or Intel Core Ultra Arc integrated graphics):
+Configure your creator defaults once (optional — stored in local `videofy.toml` or `~/.config/videofy/config.toml`):
 
 ```bash
-# Install Intel Level-Zero compute runtime
-sudo apt install -y intel-opencl-icd intel-level-zero-gpu
-
-# Install PyTorch with native Intel XPU support
-pip install torch torchvision --index-url https://download.pytorch.org/whl/xpu
+videofy config --init --handle "@your.handle"
+videofy config
 ```
 
-### 3. Check System Hardware Acceleration
-
-Check your active GPU encoder, hardware acceleration, and voiceover engine:
+Scaffold, inspect, preview, and master your first project in 5 commands:
 
 ```bash
-python3 render_template.py --info
-```
+# 1. Rank clips + auto-export an annotated visual storyboard PNG
+videofy catalog /path/to/raw_clips --catalog-limit 24
 
-Example output:
-```text
-⚡ System & Hardware Acceleration Status:
-======================================================================
-  Active Encoder     : h264_nvenc (NVENC)
-  Available Encoders :
-    • h264_nvenc (NVIDIA)                 : ✅ YES
-    • h264_qsv (Intel Arc / QuickSync)    : ❌ NO
-    • h264_videotoolbox (Apple Silicon)   : ❌ NO
-    • h264_vaapi (Linux VAAPI)            : ❌ NO
-    • libx264 (Universal CPU)             : ✅ YES
-======================================================================
-```
+# 2. Scaffold a schema-v2 YAML recipe
+videofy init --name "Kyoto Dawn" --footage /path/to/raw_clips --output projects/kyoto_dawn.yaml
 
-### 4. Inspect Available Presets & 3D LUTs
+# 3. Validate media paths, shot timings, editorial fields, and music rights
+videofy validate projects/kyoto_dawn.yaml
+videofy plan projects/kyoto_dawn.yaml
 
-```bash
-# List all built-in video presets
-python3 render_template.py --list-presets
+# 4. Fast 540p draft preview (writes *.preview.mp4, populates segment cache)
+videofy render projects/kyoto_dawn.yaml --preview
 
-# List all 250+ available 3D LUTs
-python3 render_template.py --list-luts
-
-# List categorized open-source background music tracks
-python3 render_template.py --list-music
-
-# List studio-grade sound effects (transitions, foley, ambience)
-python3 render_template.py --list-sfx
-
-# Automatically download and synthesize the complete audio library (100% offline & CC0/Open Source)
-python3 render_template.py --download-audio
-```
-
-### 5. Declarative Project Recipes (Recommended for 100% Reproducibility)
-
-Instead of passing dozens of CLI flags or writing ad-hoc Python scripts, define your videos as declarative **YAML recipes** in the `projects/` directory:
-
-```bash
-# Validate project configuration, shot timing, and media paths without rendering
-python3 render_template.py --project projects/loughborough_campus_journey.yaml --validate
-
-# Render the complete film with GPU acceleration, letterbox frames, and voiceover
-python3 render_template.py --project projects/loughborough_campus_journey.yaml
-
-# Batch render multiple projects simultaneously
-python3 render_template.py --project projects/bradford_*.yaml
-```
-
-#### Example Project Recipe (`projects/loughborough_campus_journey.yaml`):
-```yaml
-name: "Loughborough University Campus Journey"
-preset: "cinematic_landscape"
-title: "LOUGHBOROUGH UNIVERSITY"
-subtitle: "LEICESTERSHIRE • CAMPUS WALK"
-outro_title: "LOUGHBOROUGH UNIVERSITY"
-outro_subtitle: "Where Passion Shapes the Future 📍"
-handle: "@tamoghna.travels"
-
-footage_dir: "01_raw_footage/lboro_university"
-output_file: "edit/cinematic_16x9/lboro_university_campus_journey.mp4"
-qc_file: "edit/verify/qc_sheet_lboro_journey.png"
-
-grade: "odyssey"     # 2001: A Space Odyssey 70mm balanced filmic look
-music: "beethoven_symphony_no6_pastoral.mp3"
-sfx: "forest_birds_wind.mp3"
-black_bars: true
-
-voiceover:
-  speed: 0.91
-  text: >-
-    There is a quiet clarity in the morning air when you start walking towards campus... |
-    Passing down Epinal Way, you are greeted by Loughborough University...
-
-shots:
-  - file: "DJI_20251027141310_0022_D.MP4"
-    start: 0.5
-    end: 6.0
-    caption: "MORNING COMMUTE // LEICESTERSHIRE APPROACH"
-  - file: "DJI_20251027142035_0025_D.MP4"
-    start: 0.5
-    end: 9.5
-    caption: "LOUGHBOROUGH UNIVERSITY // MAIN GATEWAY"
+# 5. Full HD final master (reuses unchanged cached segments)
+videofy render projects/kyoto_dawn.yaml
 ```
 
 ---
 
-### 6. Ad-hoc CLI Flag Rendering Commands
+## 🧭 Command Reference
 
-```bash
-# Render an Instagram Catchy Reel with AI Beat-Sync & GPU Acceleration
-python3 render_template.py \
-  --preset insta_catchy_reel \
-  --footage "path/to/raw_footage" \
-  --title "DUNLUCE CASTLE" \
-  --subtitle "Medieval Coastal Fortress" \
-  --duration 35 \
-  --music "happy_summer.mp3" \
-  --lut "CINECOLOR_GOLDEN_HOUR.CUBE" \
-  --accel auto \
-  --beat-sync \
-  --smart-crop \
-  --output "edit/dunluce_castle_reel.mp4" \
-  --qc "edit/verify/qc_dunluce.png"
+| Command | Purpose |
+| :--- | :--- |
+| `videofy ui [--app] [--project <recipe.yaml>]` | Launch the local **Dark Cinema NLE Studio UI** (Visual Storyboard, clip scrub/trim modal, live Story Plan beat bar, audio auditioning, integrated OpenReel Desktop MCP studio, and SSE render/QC console) |
+| `videofy doctor [--json]` | Unified preflight check for Python, FFmpeg HDR (`zscale`+`tonemap`), Intel Arc/NVENC/VT, TTS/Whisper, Cavalry (`:8787`), and OpenReel Desktop MCP |
+| `videofy init --name <title> --footage <dir> -o <recipe.yaml>` | Scaffold a valid `recipe_version: 2` YAML project (or pass `--config` to generate `videofy.toml`) |
+| `videofy catalog <recipe.yaml \| footage_dir>` | Score clips, detect lighting/scene mood tags, stream progress, and export an annotated visual storyboard PNG |
+| `videofy validate <recipe...>` | Side-effect-free preflight gate (non-zero exit on invalid timing, missing media, or missing music rights) |
+| `videofy plan <recipe...>` | Print narrative beat timeline, spoken word budget, hook/payoff alignment, and Cavalry cue exports |
+| `videofy render <recipe...> [--preview] [--openreel] [--cavalry]` | Render final master, fast half-res preview, or push an un-burned rough cut live to OpenReel Desktop |
+| `videofy sync <recipe.yaml> [--in-place]` | Pull trimmed/reordered clips back from OpenReel Desktop into `<recipe>.synced.yaml` (or update in-place with `.bak.yaml`) |
+| `videofy photos <dir> [--categorize] [--carousel-style gallery_matte]` | Automated Lightroom-style batch photo enhancement + 4:5 / 1:1 social carousel builder |
+| `videofy list {presets\|luts\|music\|sfx\|concepts\|templates}` | Browse built-in presets, 3D LUTs, CC0/royalty-free audio, narrative concepts, and starter YAML templates |
+| `videofy cache {status\|prune\|clean-partials}` | Inspect disk usage or LRU-prune `.videofy_cache` |
+| `videofy audit-audio <media.mp4>` | Measure integrated LUFS, true peak, spectral balance, silence gaps, and export an audio QC spectrogram PNG |
+| `videofy config [--init] [--json]` | Inspect or initialize `videofy.toml` workspace configuration |
+| `videofy info` / `videofy version` | Show detected GPU encoders or active Videofy version |
 
-# Render a 16:9 Widescreen Film (Kodak 2383 Print Stock & Orchestral Crescendo)
-python3 render_template.py \
-  --preset cinematic_landscape \
-  --footage "path/to/landscape_footage" \
-  --title "GIANT’S CAUSEWAY" \
-  --subtitle "Wonders of the Antrim Coast" \
-  --lut "Rec709 Kodak 2383 D65.cube" \
-  --music "experience_einaudi.mp3" \
-  --output "edit/causeway_cinematic.mp4"
+> **Backward Compatibility**: Every legacy flag command (`python render_template.py --project ... --validate --plan --catalog --preview --openreel --sync-openreel --studio-check`) continues to work identically.
 
-# Render a Lifestyle Vlog (Warm culinary tone curve & chill acoustic reset)
-python3 render_template.py \
-  --preset lifestyle_vlog \
-  --footage "path/to/vlog_footage" \
-  --title "BRADFORD EVENING" \
-  --subtitle "Curry Capital Dining & City Stroll" \
-  --grade "culinary_warm" \
-  --music "debussy_clair_de_lune.mp3" \
-  --output "edit/bradford_lifestyle.mp4"
+---
 
-# Render a Storytelling Reel with AI Cloned Voiceover & Music Ducking
-python3 render_template.py \
-  --preset insta_catchy_reel \
-  --footage "raw_footage/york/day1_part1" \
-  --title "YORK IN THE RAIN" \
-  --subtitle "A Journey Through Time" \
-  --voiceover "They spent two hundred and fifty years building York Minster. Standing under these stones in the afternoon rain, watching the cobblestones glisten, you realize some places don't belong to the past. They're just waiting for you to slow down." \
-  --music "solas_jamie_duffy" \
-  --sfx "gentle_rain_ambience" \
-  --lut "CINECOLOR_GOLDEN_HOUR.CUBE" \
-  --accel auto \
-  --beat-sync \
-  --output "edit/reels_9x16/york_voiceover_story_reel.mp4" \
-  --qc "edit/verify/qc_york_voiceover.png"
+## ⚙️ Configuration & Portability (`videofy.toml`)
 
-# Render a Fast Cuts Short (15–20s rapid-fire TikTok / Shorts micro-reel)
-python3 render_template.py \
-  --preset fast_cuts_short \
-  --footage "path/to/footage" \
-  --title "YORK QUICK" \
-  --subtitle "15 Seconds of Heritage" \
-  --music "memory_reboot.mp3" \
-  --duration 18 \
-  --output "edit/york_short.mp4"
+Videofy resolves settings in deterministic priority order:
+
+1. CLI flags / explicit Python arguments
+2. Environment variables (`VIDEOFY_HOME`, `VIDEOFY_ASSETS_DIR`, `VIDEOFY_CACHE_DIR`, `VIDEOFY_OUTPUT_DIR`, `VIDEOFY_PROJECTS_DIR`, `VIDEOFY_HANDLE`, `VIDEOFY_VOICE_SAMPLE`, `VIDEOFY_ACCEL`, `VIDEOFY_CAVALRY_URL`, `VIDEOFY_OPENREEL_ENDPOINT`, `VIDEOFY_CONFIG`)
+3. Nearest `videofy.toml` (walking up from current working directory), workspace `videofy.toml`, or `~/.config/videofy/config.toml`
+4. Portable defaults
+
+See [`videofy.toml.example`](videofy.toml.example) for a documented configuration template.
+
+---
+
+## 🐍 Reusable Python SDK
+
+Use Videofy programmatically from your own scripts, notebooks, or automation pipelines:
+
+```python
+import video_templates as videofy
+
+cfg = videofy.get_config()
+recipe = videofy.scaffold_project_recipe(
+    name="Coastal Morning",
+    footage_dir="raw_footage/coast",
+    preset="cinematic_landscape",
+    grade="maritime_film",
+)
+recipe_path = videofy.write_project_recipe("projects/coastal_morning.yaml", recipe)
+loaded = videofy.load_project_file(recipe_path)
+assert videofy.validate_project(loaded)
 ```
 
 ---
 
-## ⚡ Multi-Vendor GPU Hardware Acceleration
+## 🎞️ Interactive Companion Workflows
 
-Videofy automatically detects your system's hardware configuration and routes encoding to the optimal hardware encoder:
-
-| GPU / Platform | Encoder | CLI Flag | Benefits |
-| :--- | :--- | :--- | :--- |
-| **NVIDIA GeForce / RTX** | `h264_nvenc` | `--accel nvenc` | 5&times;–10&times; faster encoding, low CPU overhead |
-| **Intel Arc / Core Ultra** | `h264_qsv` / `h264_vaapi` | `--accel qsv` or `--accel vaapi` | Dedicated Quick Sync hardware, extreme 1080p/4K throughput |
-| **Apple Silicon (M1–M4)** | `h264_videotoolbox` | `--accel videotoolbox` | Native Apple Media Engine hardware encoding |
-| **AMD Radeon** | `h264_vaapi` | `--accel vaapi` | Linux kernel VAAPI hardware encoding |
-| **Universal Fallback** | `libx264` | `--accel cpu` | Runs anywhere with standard CPU threads |
-
-*By default, `--accel auto` selects the fastest available hardware encoder automatically.*
-
----
-
-## 🎵 AI Beat-Drop Synchronization
-
-Using audio transient analysis and spectral flux onset detection, the `--beat-sync` flag aligns your timeline with the music:
-- Computes rhythmic BPM and energy transients.
-- Nudges clip cut points and photo card inserts so transitions snap directly to the downbeats.
-- Synchronizes the 0.14s white camera shutter flash with snare and kick transients.
-
----
-
-## 🎯 AI Smart Cropping & Subject Auto-Framing
-
-When converting 16:9 landscape video into 9:16 vertical reels, static center cropping often cuts off subjects on the edges. The `--smart-crop` engine:
-- Scans video frames for faces and visual saliency via OpenCV.
-- Dynamically centers the crop window around the active focal point.
-- Applies a temporal smoothing filter so camera movement feels like an intentional, smooth cinematic pan.
+- **OpenReel Desktop (Visual NLE Round-Trip via MCP)**:
+  1. Launch OpenReel Desktop with local asset fetching enabled (`scripts/launch_openreel.ps1` on Windows) and enable *Settings -> MCP -> Trusted local*.
+  2. Push an un-burned 1080p rough cut + separate audio stems + SRT captions: `videofy render projects/my_film.yaml --openreel`.
+  3. Visually trim or reorder clips on OpenReel's timeline, then sync changes back into YAML: `videofy sync projects/my_film.yaml`.
+- **Cavalry Desktop (Motion Graphics Title Cards)**:
+  Export `cavalry_cues.json` + JS bridge scripts with `videofy plan projects/my_film.yaml --cavalry-cues` and composite alpha-channel renders via `--cavalry-cards <dir>` or `--cavalry-trigger`.
+- **Drift Headless Finishing**: See [`docs/DRIFT.md`](docs/DRIFT.md) and [`docs/PHASE4.md`](docs/PHASE4.md).
 
 ---
 
 ## 📦 Preset Catalog
 
-| Preset | Aspect Ratio | Target Duration | Visual Design & Motion Graphics | Sound & Grading |
-| :--- | :---: | :---: | :--- | :--- |
-| **`insta_catchy_reel`** | 9:16 (1080&times;1920) | 25–45s | Interwoven Polaroid photo cards, EXIF auto-rotation, 0.14s white shutter flashes, animated gold progress bar, frosted glass cards | Upbeat music (`solas` / `summer_pop`), ambient waves ducking, EBU R128 (-16 LUFS) |
-| **`cinematic_landscape`** | 16:9 (1920&times;1080) | 45–90s | Widescreen landscape, slow Ken Burns push-in, subtle bottom title pills, outro CTA card | Print film emulation (Kodak 2383 D65), orchestral crescendo (`experience_einaudi`) |
-| **`lifestyle_vlog`** | 9:16 (1080&times;1920) | 30–60s | Warm culinary curve, relaxed pacing, minimal typography, travel journal aesthetics | Chill piano / lo-fi (`debussy_clair_de_lune`), gentle wind |
-| **`fast_cuts_short`** | 9:16 (1080&times;1920) | 15–20s | Rapid-fire cuts (1.6–2.0s), punchy typography, high retention hook | Synthwave / beat drops (`memory_reboot`) |
+| Preset | Aspect Ratio | Best For |
+| :--- | :---: | :--- |
+| **`cinematic_landscape`** | `16:9` (`1920×1080`) | Widescreen travel documentaries, audio-driven shot pacing, 3-layer soundscapes, kinetic subtitles |
+| **`cinematic_portrait_reel`** | `9:16` (`1080×1920`) | Narrative Instagram Reels, TikTok, and YouTube Shorts with letterbox captions and word highlighting |
+| **`insta_catchy_reel`** | `9:16` (`1080×1920`) | Hybrid video + animated 3D Polaroid photo snaps with shutter flashes and beat-drop sync |
+| **`photo_trendy_reel`** | `9:16` (`1080×1920`) | Beat-synced photo-dump reels with alternating Ken Burns motion and shutter foley |
+| **`lifestyle_vlog`** | `9:16` (`1080×1920`) | Warm editorial daily vlogs with relaxed pacing and clean lower-thirds |
+| **`fast_cuts_short`** | `9:16` (`1080×1920`) | Rapid 15–20s beat-synced micro-montages |
 
 ---
 
-## 🎧 Open-Source Audio & Sound Effects Library (CapCut-Alternative)
+## ⚡ Hardware Acceleration
 
-Videofy includes a **100% open-source, fully transparent, royalty-free audio suite** with automated procedural DSP sound generation. Unlike proprietary editing apps (e.g. CapCut, Premiere) with opaque licensing terms, every audio asset in Videofy is clearly documented, attribution-ready, and safe for commercial monetization.
+| GPU / Platform | Encoder | Flag |
+| :--- | :--- | :--- |
+| **NVIDIA GeForce / RTX** | `h264_nvenc` | `--accel nvenc` |
+| **Intel Arc / Core Ultra** | `h264_qsv` / `h264_vaapi` | `--accel qsv` |
+| **Apple Silicon (M1–M4)** | `h264_videotoolbox` | `--accel videotoolbox` |
+| **AMD Radeon (Linux)** | `h264_vaapi` | `--accel vaapi` |
+| **Universal Fallback** | `libx264` | `--accel cpu` |
 
-### 1. Studio-Grade Procedural SFX (100% Public Domain CC0)
-Synthesized mathematically via pure DSP (`numpy`, `scipy.signal`) to studio-grade **320kbps MP3** at **-12 LUFS** impact normalization:
-- **Transitions**:
-  - `whoosh_fast`: Snappy 0.55s dynamic transition whoosh with exponential pitch dive.
-  - `whoosh_cinematic_deep`: Heavy 1.3s atmospheric trailer sub-whoosh.
-  - `whip_pan_swish`: Ultra-fast 0.35s high-velocity camera swish.
-  - `sub_bass_drop_boom`: 40Hz sub-bass impact drop with resonant decay.
-  - `cinematic_riser_tension`: 3.5s exponential frequency sweep and trailer buildup.
-  - `digital_glitch_stutter`: Modern sci-fi digital glitch with rhythmic stutter.
-- **Foley & Interface**:
-  - `camera_shutter_snap`: Mechanical DSLR dual-curtain click & release.
-  - `camera_shutter_burst`: 0.85s rapid-fire continuous motor-drive burst.
-  - `vintage_vinyl_crackle`: Warm 15s analog vinyl surface noise and dust crackle loop.
-  - `pop_bubble_ui`: Clean minimal acoustic UI bubble pop.
-  - `minimal_bell_chime`: Elegant harmonic brass bell chime (E6/B6).
-  - `paper_slide_flip`: Textured Polaroid paper slide and card rustle.
-  - `cozy_campfire_crackle`: 25s crackling wood hearth and amber flame ambience.
-
-### 2. Environmental Ambience Beds
-Broadcast-mastered field audio beds with multi-track auto-ducking (-20 LUFS):
-- `ocean_waves_crashing`: Atlantic coastal breaking surf.
-- `gentle_rain_ambience`: Calming rain on stone pavement.
-- `church_bells_cathedral`: Historic Gothic cathedral bells.
-- `train_rolling_ambience`: Vintage railway track rolling and rhythmic click-clack.
-- `forest_birds_wind`: Woodland breeze with gentle procedural bird chirps.
-
-### 3. Categorized Soundtrack Catalog
-Sorted by mood and tempo with BPM metadata:
-- **Travel & Upbeat**: `happy_summer` (118 BPM), `summer_pop_upbeat` (124 BPM)
-- **Cinematic & Epic**: `experience_einaudi` (92 BPM), `solas_jamie_duffy` (112 BPM), `interstellar_cornfield_chase` (100 BPM), `can_you_hear_the_music` (132 BPM)
-- **Electronic & Synth**: `future_bass_summer` (128 BPM), `memory_reboot` (130 BPM)
-- **Classical Heritage (Musopen CC0)**: `debussy_clair_de_lune`, `debussy_arabesque_no1`, `debussy_reverie`, `beethoven_pathetique_adagio`, `beethoven_moonlight_sonata`, `satie_gymnopedie_no1`, `vivaldi_winter_largo`, `bach_cello_suite_no1_prelude`
-
-### 4. Machine & Human-Readable Transparency
-- **Manifest**: [assets/audio/manifest.json](assets/audio/manifest.json) — structured metadata with IDs, categories, duration, BPM, licenses, and sources.
-- **Licensing Documentation**: [assets/audio/AUDIO_LICENSES.md](assets/audio/AUDIO_LICENSES.md) — full legal attribution declarations and usage guidelines.
-- **1-Click Automation**: Run `python3 download_audio_library.py` to regenerate or verify the complete library offline.
+On Windows Intel Arc 140V machines, see [`docs/INTEL_ARC.md`](docs/INTEL_ARC.md) and `scripts/render_arc.ps1`.
 
 ---
 
-## 🏗️ Step-by-Step Architecture & Production Hierarchy
+## 🏗️ Workspace Organization
 
-Videofy organizes the video editing lifecycle into an intuitive 4-step production hierarchy:
-
-```
+```text
 videofy/
-│
-├── projects/                                # [DECLARATIVE RECIPES (100% REPRODUCIBLE)]
-│   ├── loughborough_campus_journey.yaml     # 99.5s 16:9 film, 14 shots, Odyssey 70mm, Beethoven Pastoral
-│   ├── bradford_reel1_the_journey.yaml      # Yorkshire train commute & Victorian arches
-│   ├── bradford_reel2_solo_dining.yaml      # Window views, slow dining & evening reset
-│   ├── bradford_reel3_city_hall_twilight.yaml # City Hall & 220-ft clock tower at dusk
-│   ├── castlerock_causeway_coast.yaml       # Wild Antrim coast & sand dunes
-│   └── dunluce_castle.yaml                  # 1500 cliffside fortress ruins
-│
-├── 01_raw_footage/ -> raw_footage/          # [STEP 1: INGESTION]
-│   ├── bradford/                            # 4K Yorkshire city footage
-│   ├── Northern Ireland/                    # Causeway Coast, Dunluce Castle, Castlerock
-│   ├── scarboro/                            # Scarborough South Bay
-│   ├── whitby/                              # Whitby Abbey & Coastal Harbor
-│   ├── york/                                # Day 1 Parts 1 & 2
-│   └── incoming_archive/                    # Raw incoming camera clips (2026*.mp4)
-│
-├── 02_assets/ -> assets/                    # [STEP 2: CREATIVE ASSETS]
-│   ├── audio/                               # Open-Source Audio Suite
-│   │   ├── voice/                           # Bundled reference voice audio (tee_voice_16k.wav)
-│   │   ├── manifest.json                    # Machine-readable metadata, BPM & licenses
-│   │   ├── AUDIO_LICENSES.md                # Full legal attribution guide
-│   │   ├── sfx/                             # 18 Studio-grade SFX (transitions, foley_ui, ambience)
-│   │   └── bg_music/                        # 16 Curated tracks (travel, epic, synth, classic)
-│   ├── luts/                                # 250+ Curated 3D .cube LUT profiles
-│   └── photos/                              # Photography assets (Whitby, York, Scarboro)
-│
-├── 03_engine/ -> video_templates/           # [STEP 3: PRODUCTION ENGINE]
-│   ├── render_template.py                   # Unified CLI runner (-c/--project, --validate, etc.)
-│   ├── download_audio_library.py            # Automated procedural audio & SFX synthesizer
-│   ├── video_templates/                     # Core templating package
-│   │   ├── core/                            # Qwen-TTS (XPU/CUDA), AI beat-sync, smart crop, conformer, audio
-│   │   └── presets/                         # insta_catchy_reel, cinematic_landscape, lifestyle_vlog
-│   └── requirements.txt                     # Dependencies (Pillow, numpy, scipy, librosa, opencv, PyYAML, faster-whisper)
-│
-├── 04_deliverables/ -> edit/                # [STEP 4: FINISHED DELIVERABLES & QC]
-│   ├── reels_9x16/                          # Rendered vertical portrait reels (1080x1920)
-│   ├── cinematic_16x9/                      # Rendered widescreen films (1920x1080)
-│   └── verify/                              # Multi-frame visual QC contact sheets
-│
-└── _dump/                                   # [QUARANTINE ARCHIVE - Local Only]
-    ├── legacy_scripts/                      # Deprecated prototype scripts (auto_cut, insta_reel, etc.)
-    ├── temp_render_slices/                  # Temporary intermediate slices & concat lists
-    ├── legacy_cards/                        # Previous test polaroid cards
-    └── legacy_project_files/                # Old project metadata, edl.json & transcripts
+├── video_templates/          # Installable Python package (`config.py`, `app/`, `core/`, `presets/`, `integrations/`)
+├── render_template.py        # Thin backward-compatible CLI wrapper
+├── projects/
+│   ├── templates/            # Reusable starter recipe_version: 2 templates
+│   ├── trips/                # Personal trip recipes organized by destination
+│   └── *.yaml                # Curated showcase & editorial baseline recipes
+├── assets/                   # Open-source BGM/SFX library, voice samples, 250+ 3D LUTs
+├── scripts/                  # Reusable studio scripts (`scripts/trips/` for trip-specific helpers)
+├── docs/                     # Architecture, operations, testing, security & companion docs
+└── tests/                    # Automated unit, CLI, integration & FFmpeg smoke tests
 ```
 
 ---
 
-## 🎨 Creative Grading & 3D LUTs
+## 📚 Further Reading
 
-Over 250 industry-standard 3D `.cube` LUTs are organized under `assets/luts/`:
-- **Film Emulation**: `Rec709 Kodak 2383 D65.cube`, `Fujifilm 3513DI`, `Filmic Resolve`
-- **Creative Travel**: `CINECOLOR_GOLDEN_HOUR.CUBE`, `Summer_Vibes`, `Teal_and_Orange`
-- **Calibrated Built-In Curves**:
-  - `odyssey`: Balanced 70mm *2001: A Space Odyssey* aesthetic (Eastman 5254 look: unclipped highlight rolloff, clean neutral midtones, subtle shadow cooling, and contrast-adaptive sharpening).
-  - `summer_vibrant`: S-curve boost with +14% saturation and lifted midtones.
-  - `culinary_warm`: Warm gamma lift and gentle contrast for food & interiors.
-  - `clean_landscape`: High clarity, preserved natural blues and greens.
-  - `moody_contrast`: Crushed blacks and desaturated highlights for dramatic tones.
-
----
-
-## 🧩 Adding a Custom Preset
-
-Adding a new preset takes 3 simple steps:
-1. Create `video_templates/presets/my_custom_preset.py` implementing `def render(footage_dir, output_file, ...):`.
-2. Register it in `video_templates/presets/__init__.py`.
-3. The preset becomes immediately executable via `python3 render_template.py --preset my_custom_preset`.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for full developer documentation.
-
----
+- [Architecture](docs/ARCHITECTURE.md)
+- [Operations Runbook](docs/OPERATIONS.md)
+- [Personal Editing Workflow](docs/PERSONAL_WORKFLOW.md)
+- [Editorial Recipe Schema (v2)](docs/EDITORIAL_RECIPE_SCHEMA.md)
+- [Testing Strategy](docs/TESTING.md)
+- [Security Design](docs/SECURITY.md)
+- [Contributing Guide](CONTRIBUTING.md)
 
 ## 📜 License
 
-MIT License. See [LICENSE](LICENSE) for details.
+MIT License. See [LICENSE](LICENSE).

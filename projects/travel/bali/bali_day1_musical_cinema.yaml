@@ -1,0 +1,228 @@
+recipe_version: 2
+name: "Bali Day 1 — Sacred Waters & Highland Jungle Musical Cinema"
+description: "Pure visual and musical 16:9 film of Bali Day 1: royal Batubulan costumes, Pura Ulun Danu Beratan, Banyumala Twin Waterfalls, and Kuta lantern night, zero TTS voiceover."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+overlay_style: "diary"
+adaptive_color: true
+
+editorial:
+  audience:
+    primary: "Travelers and visual storytellers exploring authentic Bali"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Immerse in the lake temples, highland cascades, and Balinese traditions without synthetic voiceover."
+  hook:
+    primary: "Morning resort warmth to the sacred floating pagodas of Lake Beratan."
+    alternatives:
+      - "Batubulan royal stone gates, mist over Ulun Danu, and Banyumala twin cascades."
+      - "A pure highland and temple soundscape across Bali Day 1."
+  payoff: "Kuta night traffic and amber lanterns closing a lush highland day."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Highland mist, ancient stone portals, and bamboo angklung speak louder than commentary."
+  target_duration_seconds: 50
+
+footage_dir: "D:/Bali/day1/photos"
+output_file: "D:/Bali/day1/output/bali_day1_musical_cinema.mp4"
+qc_file: "D:/Bali/day1/output/qc_sheet_bali_day1_musical_cinema.png"
+
+grade: "summer_radiance"
+lut: "auto"
+vignette: 0.22
+film_grain: 2.6
+smart_crop: true
+border_style: "cinema"
+camera_motion: "auto"
+optical_flow: true
+motion_blur: true
+
+native_audio:
+  enabled: true
+  volume: 0.90
+  duck: 1.0
+  j_lead: 0.5
+  l_tail: 0.4
+  highpass_hz: 135
+  target_mean_db: -31.0
+  max_gain_db: 14.0
+  sfx_floor_ratio: 0.22
+  gap_fill: true
+
+music: "island_ukulele_breeze.mp3"
+music_volume: 0.96
+music_duck_ratio: 0.85
+music_lowshelf_db: -8.5
+sfx: "forest_birds_wind.mp3"
+sfx_volume: 0.14
+sfx_cues: true
+cue_volume: 0.85
+audio_qc: true
+music_rights:
+  asset: "island_ukulele_breeze.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog-bgm"
+max_duration: 54.0
+
+title: "BALI // DAY 1"
+subtitle: "Sacred Waters & Highland Jungle 🌴"
+outro_title: "BALI DAY ONE"
+outro_subtitle: "Follow the journey • @tamoghna.travels"
+handle: "@tamoghna.travels"
+
+shots:
+  - place: "DENPASAR // TROPICAL MORNING"
+    date: "20 OCT 2026"
+    caption: "RESORT SANCTUARY // FIRST BALI MORNING"
+    music: "island_ukulele_breeze.mp3"
+    music_speed: 1.06
+    music_mood: "bright"
+    music_crossfade: 1.6
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "summer_radiance"
+    cards:
+      - "20261020_074110.jpg"
+      - "20261020_083544.jpg"
+      - "20261020_113638.jpg"
+    start: 0.0
+    end: 4.8
+    transition: "dip_black"
+    transition_duration: 0.35
+
+  - place: "BATUBULAN // ROYAL HERITAGE"
+    date: "20 OCT 2026"
+    caption: "BATUBULAN // ROYAL REGALIA & SPLIT GATE"
+    music: "bali_angklung_traditional.mp3"
+    music_speed: 1.00
+    music_mood: "warm"
+    music_crossfade: 1.6
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "portra_portrait"
+    cards:
+      - "20261020_124303.jpg"
+      - "20261020_125112.jpg"
+      - "20261020_125202.jpg"
+    start: 0.0
+    end: 5.0
+    transition: "dissolve"
+    transition_duration: 0.4
+
+  - place: "BEDUGUL // LAKE BERATAN"
+    date: "20 OCT 2026"
+    caption: "ULUN DANU BERATAN // FLOATING PAGODAS"
+    music: "tropical_guitar_keys.mp3"
+    music_speed: 0.96
+    music_mood: "warm"
+    music_crossfade: 1.8
+    clips:
+      - file: "20261020_125909.jpg"
+        start: 0.0
+        end: 2.8
+        camera_motion: "pull_out"
+      - file: "20261020_130130.jpg"
+        start: 0.0
+        end: 2.6
+        camera_motion: "pan_right"
+      - file: "D:/Bali/day1/vids/20261020_131704.mp4"
+        start: 2.8
+        end: 6.6
+        speed_ramp: "hero_slowmo"
+
+  - place: "BEDUGUL // STONE PORTAL"
+    date: "20 OCT 2026"
+    caption: "BERATAN // CIRCULAR GARDEN GATEWAYS"
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "portra_portrait"
+    cards:
+      - "20261020_131506.jpg"
+      - "20261020_131549.jpg"
+      - "20261020_131610.jpg"
+    start: 0.0
+    end: 4.8
+    transition: "dissolve"
+    transition_duration: 0.4
+
+  - place: "BEDUGUL // SHORELINE BREEZE"
+    date: "20 OCT 2026"
+    caption: "LAKE BERATAN // CANNA FLOWERS & WATER"
+    music: "island_ukulele_warm.mp3"
+    music_speed: 0.95
+    music_mood: "warm"
+    music_crossfade: 1.6
+    clips:
+      - file: "20261020_131303.jpg"
+        start: 0.0
+        end: 2.8
+        camera_motion: "pan_left"
+      - file: "D:/Bali/day1/vids/20261020_132150.mp4"
+        start: 0.6
+        end: 4.6
+        speed_ramp: "smooth_decel"
+      - file: "D:/Bali/day1/vids/20261020_140404.mp4"
+        start: 1.8
+        end: 5.6
+        speed_ramp: "fast_out"
+
+  - place: "WANAGIRI // BANYUMALA FALLS"
+    date: "20 OCT 2026"
+    caption: "BANYUMALA // EMERALD TWIN WATERFALLS"
+    music: "bali_angklung_traditional.mp3"
+    music_speed: 1.05
+    music_mood: "bright"
+    music_crossfade: 1.6
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "summer_radiance"
+    cards:
+      - "20261020_160829.jpg"
+      - "20261020_161437.jpg"
+      - "20261020_162054.jpg"
+    start: 0.0
+    end: 5.2
+    transition: "dip_black"
+    transition_duration: 0.35
+
+  - place: "KUTA // NIGHT DRIVE"
+    date: "20 OCT 2026"
+    caption: "KUTA STREETS // LANTERN CRUISE"
+    music: "sunset_lofi_guitar.mp3"
+    music_speed: 0.98
+    music_mood: "warm"
+    music_crossfade: 1.8
+    grade: "cinestill_night"
+    vignette: 0.30
+    clips:
+      - file: "D:/Bali/day1/vids/20261020_205647.mp4"
+        start: 0.6
+        end: 4.1
+        speed_ramp: "smooth_decel"
+      - file: "D:/Bali/day1/vids/20261020_205818.mp4"
+        start: 9.5
+        end: 15.0
+        speed_ramp: "fast_in"
+    transition: "dip_black"
+    transition_duration: 0.35
+
+  - place: "TABANAN & KUTA // NIGHT MEMORIES"
+    date: "20 OCT 2026"
+    caption: "TANAH LOT PLAZA // MIDNIGHT DINNER"
+    music: "sunset_lofi_chill_melody.mp3"
+    music_speed: 1.03
+    music_mood: "driving"
+    music_crossfade: 1.5
+    layout: "diptych"
+    border_style: "cinema"
+    grade: "cinestill_night"
+    vignette: 0.30
+    cards:
+      - "20261020_190829.jpg"
+      - "20261020_211203.jpg"
+    start: 0.0
+    end: 4.8
+    transition: "dip_black"
+    transition_duration: 0.35

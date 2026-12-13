@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "phase": 4,
+  "gate": "passed",
+  "deployment": "personal-local-production",
+  "human_validation_required": false,
+  "measured_at": "2026-10-10T14:38:09.044802+05:30",
+  "recipe": "D:\\vlogging_automation\\phase3\\drift-workspaces\\arc_full_20261010.yaml",
+  "drift_project": "D:\\vlogging_automation\\phase3\\drift-workspaces\\arc_full_20261010_arc-full-gate.drift",
+  "checks": {
+    "project_saved_clean": true,
+    "segment_count": true,
+    "audio_tracks": true,
+    "subtitle_track": true,
+    "subtitle_cues": true,
+    "contact_sheet": true,
+    "qsv_offered": true,
+    "export_created": true,
+    "export_duration": true,
+    "export_video": true,
+    "export_audio": true,
+    "export_qsv": true,
+    "deliverable_validation": true
+  },
+  "project": {
+    "path": "D:\\vlogging_automation\\phase3\\drift-workspaces\\arc_full_20261010_arc-full-gate.drift",
+    "counts": {
+      "video_tracks": 1,
+      "audio_tracks": 3,
+      "subtitle_tracks": 1,
+      "video_clips": 8,
+      "subtitle_cues": 8
+    },
+    "revision": 0
+  },
+  "export": {
+    "path": "D:\\vlogging_automation\\phase3\\drift-workspaces\\arc_full_20261010_arc-full-gate_export.mp4",
+    "duration_seconds": 40.458,
+    "width": 1080,
+    "height": 1920,
+    "fps": "11652/485",
+    "video_codec": "h264",
+    "video_encoder": null,
+    "audio_codec": "aac"
+  },
+  "export_request": {
+    "video_encoder": "h264_qsv",
+    "drift_offered_encoder": true,
+    "container_encoder_tag": null
+  },
+  "deliverable_validation": {
+    "valid": true,
+    "duration": 40.458,
+    "resolution": "1080x1920",
+    "fps": 24.0,
+    "size_mb": 49.92
+  }
+}

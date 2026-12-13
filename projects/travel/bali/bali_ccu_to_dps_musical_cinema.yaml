@@ -1,0 +1,175 @@
+recipe_version: 2
+name: "Bali Prologue — CCU to DPS Flight & Island Arrival Musical Cinema"
+description: "Pure visual and musical 16:9 travel film from midnight departure in Kolkata through Kuala Lumpur layover to landing at Ngurah Rai International Airport in Bali, zero TTS voiceover."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+overlay_style: "diary"
+adaptive_color: true
+
+editorial:
+  audience:
+    primary: "Travelers and international flyers capturing cross-continent transit"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Feel the midnight boarding anticipation, layover rhythm, and warm tropical arrival stepping into Bali."
+  hook:
+    primary: "Boarding a midnight jet out of Kolkata toward the warm night air of Bali."
+    alternatives:
+      - "From Kolkata midnight tarmac through Kuala Lumpur to Ngurah Rai arrival."
+      - "Crossing continents overnight until warm island gates welcome us to Bali."
+  payoff: "Stepping beneath the carved gates of Ngurah Rai airport as our Bali adventure begins."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Every long-haul journey is part of the magic when dawn over the Malay Peninsula turns into Bali."
+  target_duration_seconds: 34
+
+footage_dir: "D:/Bali/ccu_to_dps"
+output_file: "D:/Bali/ccu_to_dps/output/bali_ccu_to_dps_musical_cinema.mp4"
+qc_file: "D:/Bali/ccu_to_dps/output/qc_sheet_bali_ccu_to_dps_musical_cinema.png"
+
+grade: "moody_teal_orange"
+lut: "auto"
+vignette: 0.24
+film_grain: 2.6
+smart_crop: true
+border_style: "cinema"
+camera_motion: "auto"
+optical_flow: true
+motion_blur: true
+
+native_audio:
+  enabled: true
+  volume: 0.90
+  duck: 1.0
+  j_lead: 0.5
+  l_tail: 0.4
+  highpass_hz: 135
+  target_mean_db: -31.0
+  max_gain_db: 14.0
+  sfx_floor_ratio: 0.22
+  gap_fill: true
+
+music: "sunset_lofi_guitar.mp3"
+music_volume: 0.96
+music_duck_ratio: 0.85
+music_lowshelf_db: -8.5
+sfx: "rain_ambient_loop.mp3"
+sfx_volume: 0.10
+sfx_cues: true
+cue_volume: 0.82
+audio_qc: true
+music_rights:
+  asset: "sunset_lofi_guitar.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog-bgm"
+max_duration: 38.0
+
+title: "CCU - KUL - DPS"
+subtitle: "Crossing Continents to the Island of the Gods ✈️"
+outro_title: "ARRIVED IN BALI"
+outro_subtitle: "Follow the journey • @tamoghna.travels"
+handle: "@tamoghna.travels"
+
+shots:
+  - place: "KOLKATA // MIDNIGHT TARMAC"
+    date: "18 OCT 2026"
+    caption: "CCU DEPARTURE // MIDNIGHT BOARDING"
+    music: "sunset_lofi_guitar.mp3"
+    music_speed: 0.96
+    music_mood: "warm"
+    music_crossfade: 1.6
+    grade: "cinestill_night"
+    vignette: 0.30
+    clips:
+      - file: "20261019_000143.jpg"
+        start: 0.0
+        end: 2.6
+        camera_motion: "pan_right"
+      - file: "20261018_235945.mp4"
+        start: 24.5
+        end: 29.0
+        speed_ramp: "fast_in"
+      - file: "20261019_000254.mp4"
+        start: 24.0
+        end: 28.0
+        speed_ramp: "smooth_decel"
+
+  - place: "KUALA LUMPUR // LAYOVER"
+    date: "19 OCT 2026"
+    caption: "KLIA TRANSIT // HERITAGE & CABIN SMILES"
+    music: "tropical_guitar_keys.mp3"
+    music_speed: 1.04
+    music_mood: "bright"
+    music_crossfade: 1.6
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "portra_portrait"
+    cards:
+      - "20261019_004854.jpg"
+      - "20261019_134913.jpg"
+      - "20261019_134923.jpg"
+    start: 0.0
+    end: 5.0
+    transition: "dip_black"
+    transition_duration: 0.35
+
+  - place: "KLIA // GATE DEPARTURE"
+    date: "19 OCT 2026"
+    caption: "MALAYSIA AIRLINES // FINAL LEG TO BALI"
+    grade: "clean_landscape"
+    transition: "whip_left"
+    transition_duration: 0.35
+    clips:
+      - file: "20261019_141946.mp4"
+        start: 16.0
+        end: 20.5
+        speed_ramp: "fast_in"
+      - file: "20261019_184429.jpg"
+        start: 0.0
+        end: 2.8
+        camera_motion: "pull_out"
+
+  - place: "DENPASAR // NGURAH RAI ARRIVAL"
+    date: "19 OCT 2026"
+    caption: "NGURAH RAI // ISLAND WELCOME HALL"
+    music: "island_ukulele_breeze.mp3"
+    music_speed: 1.06
+    music_mood: "bright"
+    music_crossfade: 1.6
+    grade: "summer_radiance"
+    transition: "dissolve"
+    transition_duration: 0.4
+    clips:
+      - file: "20261019_192243.mp4"
+        start: 5.5
+        end: 9.2
+        speed_ramp: "smooth_decel"
+      - file: "20261019_192605.mp4"
+        start: 6.2
+        end: 10.2
+        speed_ramp: "fast_in"
+      - file: "20261019_192734.mp4"
+        start: 9.8
+        end: 13.8
+        speed_ramp: "smooth_decel"
+
+  - place: "BALI // FIRST NIGHT"
+    date: "19 OCT 2026"
+    caption: "TEMPLE GATES // TOUCHDOWN IN BALI"
+    music: "sunset_lofi_chill_melody.mp3"
+    music_speed: 1.03
+    music_mood: "driving"
+    music_crossfade: 1.5
+    layout: "triptych"
+    border_style: "cinema"
+    grade: "portra_portrait"
+    cards:
+      - "20261019_192408.jpg"
+      - "20261019_192845.jpg"
+      - "20261019_193004.jpg"
+    start: 0.0
+    end: 5.0
+    transition: "dip_black"
+    transition_duration: 0.35

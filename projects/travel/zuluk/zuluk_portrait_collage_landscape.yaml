@@ -1,0 +1,195 @@
+recipe_version: 2
+name: "Zuluk — 70-Photo Landscape Collage (High-Beat)"
+description: "A high-energy 16:9 widescreen collage showcase featuring 70 curated portrait photographs from East Sikkim, Aritar, and the Old Silk Route."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: false
+
+editorial:
+  audience:
+    primary: "Travelers, photographers, and adventure lovers"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience seventy moments from the Old Silk Route in an energetic widescreen photo collage."
+  hook:
+    primary: "Seventy moments from the Old Silk Route in an energetic widescreen photo collage."
+    alternatives:
+      - "Exploring the winding roads of East Sikkim through seventy framed mountain memories."
+      - "From misty foothills to snow-covered switchbacks at 11,200 feet."
+  payoff: "The full journey to Thambi captured in seventy mountain memories."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Every corner of the Himalayas holds a memory worth framing."
+  target_duration_seconds: 40
+
+footage_dir: "F:/Mobile photos/zuluk/output/_collage_slides"
+output_file: "F:/Mobile photos/zuluk/output/zuluk_portrait_collage_landscape.mp4"
+qc_file: "F:/Mobile photos/zuluk/output/qc_sheet_zuluk_portrait_collage.png"
+
+grade: null
+lut: null
+
+voice_sample: null
+voiceover_speed: 1.0
+
+# Continuous 3-Layer Audio Design
+music: "summer_pop_upbeat.mp3"
+sfx: "forest_birds_wind.mp3"
+native_audio: false
+music_rights:
+  asset: "summer_pop_upbeat.mp3"
+  license_type: "royalty_free"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#travel_upbeat"
+
+max_duration: 44.0
+
+title: null
+subtitle: null
+outro_title: null
+outro_subtitle: null
+handle: null
+
+shots:
+  - file: "collage_01.jpg"
+    start: 0.0
+    end: 2.5
+    zoom_rate: 0.0
+    caption: ""
+
+  - file: "collage_02.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_03.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_04.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_05.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_06.jpg"
+    start: 0.0
+    end: 2.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_07.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_08.jpg"
+    start: 0.0
+    end: 2.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_09.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_10.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_11.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_12.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_13.jpg"
+    start: 0.0
+    end: 2.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_14.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_15.jpg"
+    start: 0.0
+    end: 2.5
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_16.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_17.jpg"
+    start: 0.0
+    end: 2.4
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+
+  - file: "collage_18.jpg"
+    start: 0.0
+    end: 2.8
+    zoom_rate: 0.0
+    transition: "fade"
+    transition_duration: 0.3
+    caption: ""
+

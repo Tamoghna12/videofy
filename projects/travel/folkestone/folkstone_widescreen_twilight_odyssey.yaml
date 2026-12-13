@@ -1,0 +1,92 @@
+name: "Folkestone & Historic Town: Twilight Odyssey"
+description: "A 16:9 widescreen cinematic film capturing the clifftops of Folkestone over the English Channel at dusk and the warm festive cobblestone streets on New Year's Eve/Day."
+preset: "cinematic_landscape"
+aspect: "16:9"
+
+footage_dir: "D:/vlogging_automation/raw_footage/folkstone_town"
+output_file: "edit/widescreen_16x9/folkstone_widescreen_twilight_odyssey_final.mp4"
+qc_file: "edit/widescreen_16x9/folkstone_widescreen_twilight_odyssey_final_qc.png"
+
+# Color Grading & Aesthetic
+grade: "maritime_film"
+lut: null
+black_bars: false
+
+# Audio Architecture
+music: "solas_jamie_duffy.mp3"
+sfx: "none"
+max_duration: 75.0
+
+# Typography & Framing (Widescreen 16:9 Scope)
+title: "THE WINTER COASTLINE"
+subtitle: "FOLKESTONE TO CANTERBURY // A VISUAL ESSAY"
+outro_title: "THE WALK STAYS WITH YOU"
+outro_subtitle: "FOLKESTONE TO CANTERBURY"
+handle: "@tamoghna.travels"
+
+# Curated Storyboard Sequence (11 Cinematic Cuts)
+shots:
+  - file: "DJI_20251231162846_0102_D.MP4"
+    start: 2.0
+    end: 8.5
+    caption: "THE LEAS PROMENADE // CLIFFTOP TWILIGHT"
+    voiceover: "At Folkestone, winter light stretches across the Channel."
+
+  - file: "DJI_20251231164255_0104_D.MP4"
+    start: 3.0
+    end: 9.2
+    caption: "PULHAMITE CAVES // ZIG ZAG PASSAGE"
+    voiceover: "A steep path leads down through chalk and stone."
+
+  - file: "DJI_20251231165446_0107_D.MP4"
+    start: 2.0
+    end: 9.0
+    caption: "SANDGATE STRAND // CRIMSON HORIZON"
+    voiceover: "At the water's edge, the last color holds for a moment."
+
+  - file: "DJI_20251231173955_0109_D.MP4"
+    start: 5.0
+    end: 11.5
+    caption: "FOLKESTONE TOWN // FESTIVE CANOPY"
+    voiceover: "As evening falls, the town answers with blue light."
+
+  - file: "DJI_20251231174749_0110_D.MP4"
+    start: 4.0
+    end: 10.5
+    caption: "PRECINCT PROMENADE // YEAR'S END"
+    voiceover: "The streets grow brighter as the winter evening deepens."
+
+  - file: "DJI_20260101165421_0112_D.MP4"
+    start: 2.0
+    end: 8.5
+    caption: "MEDIEVAL STREET // NEW YEAR'S DUSK"
+    voiceover: "Across Kent, old streets glow beneath the winter sky."
+
+  - file: "DJI_20260101165624_0114_D.MP4"
+    start: 4.0
+    end: 10.5
+    caption: "COBBLESTONE ALLEY // LIVING ARCHIVES"
+    voiceover: "Here, history sits beside the everyday rhythm of the town."
+
+  - file: "DJI_20260101170043_0116_D.MP4"
+    start: 2.0
+    end: 8.5
+    caption: "ST GEORGE'S WAY // WINTER LIGHT"
+
+  - file: "DJI_20260101170206_0117_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "THE OLD WEAVERS // ESTABLISHED 1500"
+    voiceover: "At the Old Weavers House, timber frames centuries of stories."
+
+  - file: "DJI_20260101170421_0118_D.MP4"
+    start: 3.0
+    end: 9.5
+    caption: "THE BLACK GRIFFIN // HISTORIC APPROACH"
+    voiceover: "Past the Black Griffin, the evening opens onto another street."
+
+  - file: "DJI_20260101170715_0121_D.MP4"
+    start: 2.0
+    end: 9.0
+    caption: "TOWN DEPARTURE // CARRYING THE LIGHT"
+    voiceover: "The lights fade behind us; the feeling of the walk stays."

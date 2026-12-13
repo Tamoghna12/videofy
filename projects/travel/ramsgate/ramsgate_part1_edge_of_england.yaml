@@ -1,0 +1,56 @@
+name: "Ramsgate Part 1: The Edge of England"
+preset: "cinematic_portrait_reel"
+aspect: "9:16"
+title: "THE EDGE OF ENGLAND"
+subtitle: "PART 1: RAMSGATE ROYAL HARBOUR // WHERE LAND MEETS SEA"
+outro_title: "PART 1: THE EDGE OF ENGLAND"
+outro_subtitle: "Ramsgate Royal Harbour & East Pier • Kent 📍"
+handle: "@tamoghna.travels"
+
+footage_dir: "raw_footage/canterbury_to_ramsgate"
+output_file: "edit/instagram_9x16/ramsgate_part1_edge_of_england.mp4"
+qc_file: "edit/verify/qc_sheet_ramsgate_part1.png"
+
+grade: "maritime_film"
+lut: null
+music: "solas_jamie_duffy.mp3"
+sfx: "ocean_waves_crashing.mp3"
+black_bars: true
+max_duration: 65.0
+
+shots:
+  - file: "DJI_20260307165523_0231_D.MP4"
+    start: 1.0
+    end: 10.0
+    caption: "RAMSGATE EAST PIER // TOWARD THE LIGHTHOUSE"
+    voiceover: "When you spend your weeks buried in doctoral research and abstract questions, you forget what physical boundaries feel like."
+
+  - file: "DJI_20260307170254_0234_D.MP4"
+    start: 0.5
+    end: 8.5
+    caption: "ROYAL HARBOUR BASIN // PANORAMIC VIEW"
+    voiceover: "Out here at Ramsgate, on the eastern tip of Kent, the edge of England opens straight into the Channel."
+
+  - file: "DJI_20260307165856_0232_D.MP4"
+    start: 1.0
+    end: 9.0
+    caption: "PILOT VESSELS // WORKING WATERWAYS"
+    voiceover: "The tide doesn't rush to prove anything; it moves with patient, unrelenting purpose."
+
+  - file: "DJI_20260307170109_0233_D.MP4"
+    start: 1.0
+    end: 9.0
+    caption: "THE MOORED MARINA // REFLECTED SHADOWS"
+    voiceover: "Looking at these pilot boats and yachts resting on the water, you realize enduring work isn't rushed."
+
+  - file: "DJI_20260307165523_0231_D.MP4"
+    start: 12.0
+    end: 20.0
+    caption: "THE OUTER BREAKWATER // DEFENDING THE SHORE"
+    voiceover: "It's built like this granite breakwater—block by heavy block, quietly taking the weight of every wave."
+
+  - file: "DJI_20260307165523_0231_D.MP4"
+    start: 22.0
+    end: 30.0
+    caption: "THE ENGLISH CHANNEL // ENDLESS HORIZON"
+    voiceover: "Sometimes, leaving the laboratory behind and standing by the sea is the only way to find your clarity."

@@ -1,0 +1,323 @@
+recipe_version: 2
+name: "Bali Day 1 — The Sacred Waters & Highland Jungle [Cavalry Option B]"
+description: "A 16:9 first-person hybrid travel documentary combining fine-art photography and live video cutaways from Bedugul, Lake Beratan, Banyumala Twin Waterfalls, and Pura Luhur Tanah Lot."
+preset: "cinematic_landscape"
+aspect: "16:9"
+black_bars: true
+overlay_style: "diary"
+cavalry:
+  enabled: true
+  replace_overlays: "auto"
+  bridge_url: "http://127.0.0.1:8787"
+  detect_beats: true
+  beat_tolerance_seconds: 0.35
+adaptive_color: true
+
+editorial:
+  audience:
+    primary: "Travelers, culture enthusiasts, and island adventurers exploring authentic Bali"
+    awareness: "cold"
+  content_pillar: "reflective_local_travel"
+  viewer_promise: "Experience the sights, sacred heritage, and hidden waterfalls of Bali Day 1 through an authentic first-person travel story."
+  hook:
+    primary: "Stepping out into the warmth of Bali, the tropical air smelled faintly of frangipani and incense."
+    alternatives:
+      - "Crossing the equator to the island of the gods, where ancient stone meets tropical mist."
+      - "From the morning resort pool to the sacred water pagodas of Lake Beratan."
+  payoff: "Ending day one under warm amber lanterns, with the rhythm of Bali carrying into the tropical night."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "The soul of Bali isn't in crowded tourist strips; it's in the quiet morning incense, sacred lake temples, and jungle cascades."
+  target_duration_seconds: 109
+
+footage_dir: "D:/Bali/day1/output/_staged_slides"
+output_file: "D:/Bali/day1/output/bali_day1_cavalry.mp4"
+qc_file: "D:/Bali/day1/output/qc_sheet_bali_day1_cavalry.png"
+
+grade: "summer_radiance"
+lut: "auto"
+vignette: 0.22
+film_grain: 2.6
+smart_crop: true
+border_style: "cinema"
+camera_motion: "auto"
+optical_flow: true
+motion_blur: true
+
+voice_sample: "conversational"
+voiceover_speed: 0.93
+
+native_audio:
+  enabled: true
+  volume: 0.95
+  duck: 0.55
+  j_lead: 0.5
+  l_tail: 0.4
+  highpass_hz: 135
+  target_mean_db: -30.0
+  max_gain_db: 16.0
+  sfx_floor_ratio: 0.22
+  gap_fill: true
+
+music: "island_ukulele_breeze.mp3"
+music_volume: 0.62
+music_duck_ratio: 0.45
+music_lowshelf_db: -8.5
+sfx: "forest_birds_wind.mp3"
+sfx_volume: 0.14
+sfx_cues: true
+cue_volume: 0.80
+audio_qc: true
+music_rights:
+  asset: "island_ukulele_breeze.mp3"
+  license_type: "cc0"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog-bgm"
+max_duration: 110.0
+
+title: "BALI // DAY 1"
+subtitle: "The Sacred Waters & Highland Jungle 🌴"
+outro_title: "BALI ADVENTURE"
+outro_subtitle: "Follow the journey • @tamoghna.travels"
+handle: "@tamoghna.travels"
+
+shots:
+  # =========================================================================
+  # ACT I: MORNING DEPARTURE & TROPICAL ARRIVAL (0s - 14s)
+  # =========================================================================
+  - file: "slide_01.jpg"
+    duration: 9.0
+    place: "DENPASAR // RESORT SANCTUARY"
+    date: "20 OCT 2026"
+    caption: "Morning Pool & Stone Waterfall"
+    music: "island_ukulele_breeze.mp3"
+    music_speed: 1.04
+    music_mood: "bright"
+    music_crossfade: 1.6
+    camera_motion: "push_in"
+    voiceover: "Stepping out into the warmth of Bali, the tropical air smelled faintly of frangipani and incense."
+
+  - file: "slide_02.jpg"
+    duration: 2.6
+    place: "DENPASAR // TROPICAL ARRIVAL"
+    date: "20 OCT 2026"
+    caption: "Bougainvillea Blossoms & Island Warmth"
+
+  - file: "slide_03.jpg"
+    duration: 2.8
+    place: "BATUBULAN // SACRED THRESHOLD"
+    date: "20 OCT 2026"
+    caption: "Candi Bentar • The Ancient Split Stone Gate"
+    transition: "dip_black"
+    transition_duration: 0.4
+
+  # =========================================================================
+  # ACT II: TRADITIONAL BALINESE ROYAL HERITAGE (14s - 32s)
+  # =========================================================================
+  - file: "slide_04.jpg"
+    duration: 9.8
+    place: "BATUBULAN // ROYAL HERITAGE"
+    date: "20 OCT 2026"
+    caption: "Royal Gold Thrones & Barong Dancers"
+    music: "bali_angklung_traditional.mp3"
+    music_speed: 1.00
+    music_mood: "warm"
+    music_crossfade: 1.6
+    grade: "portra_portrait"
+    voiceover: "Dressed in traditional Balinese golden headdresses, we stepped through the ancient split stone gates of the temple."
+
+  - file: "slide_05.jpg"
+    duration: 2.6
+    place: "BATUBULAN // ROYAL HERITAGE"
+    date: "20 OCT 2026"
+    caption: "Golden Gelungan Crowns & Royal Batik"
+
+  - file: "slide_06.jpg"
+    duration: 2.6
+    place: "BATUBULAN // BARONG CEREMONY"
+    date: "20 OCT 2026"
+    caption: "Sacred Lion Mask & Gilded Headband"
+
+  - file: "slide_07.jpg"
+    duration: 2.8
+    place: "BATUBULAN // SACRED TRADITION"
+    date: "20 OCT 2026"
+    caption: "Generations in Balinese Royal Regalia"
+    transition: "dissolve"
+    transition_duration: 0.5
+
+  # =========================================================================
+  # ACT III: PURA ULUN DANU BERATAN WATER TEMPLE & LAKE (32s - 66s)
+  # =========================================================================
+  - file: "slide_08.jpg"
+    duration: 2.6
+    place: "BEDUGUL // LAKE BERATAN"
+    date: "20 OCT 2026"
+    caption: "Stone Embankment & Mountain Horizons"
+    music: "tropical_guitar_keys.mp3"
+    music_speed: 0.96
+    music_mood: "warm"
+    music_crossfade: 1.8
+
+  - file: "slide_09.jpg"
+    duration: 9.6
+    place: "BEDUGUL // PURA ULUN DANU"
+    date: "20 OCT 2026"
+    caption: "Iconic Water Pagoda Rising Over Lake"
+    voiceover: "Out on Lake Beratan, the sacred pagoda towers rose silently out of the mist and blooming water lilies."
+
+  - file: "slide_10.jpg"
+    duration: 2.5
+    place: "BEDUGUL // PURA ULUN DANU"
+    date: "20 OCT 2026"
+    caption: "Eleven-Tiered Meru Tower Above Water"
+
+  - file: "slide_11.jpg"
+    duration: 2.5
+    place: "BEDUGUL // SACRED PAGODAS"
+    date: "20 OCT 2026"
+    caption: "Meru Rooflines in Mountain Air"
+
+  - file: "slide_12.jpg"
+    duration: 2.5
+    place: "BEDUGUL // ANCIENT ARCHITECTURE"
+    date: "20 OCT 2026"
+    caption: "Black Palm Fiber Thatch & Carved Timber"
+
+  - file: "slide_13.jpg"
+    duration: 2.5
+    place: "BEDUGUL // BOTANICAL TERRACE"
+    date: "20 OCT 2026"
+    caption: "Ulun Danu Beratan Floral Garden"
+
+  - file: "slide_14.jpg"
+    duration: 2.5
+    place: "BEDUGUL // TEMPLE PORTAL"
+    date: "20 OCT 2026"
+    caption: "Circular Stone Gateway Over the Lake"
+
+  - file: "slide_15.jpg"
+    duration: 2.5
+    place: "BEDUGUL // LAKE BERATAN"
+    date: "20 OCT 2026"
+    caption: "Solitary Vista Inside the Stone Portal"
+
+  - file: "slide_16.jpg"
+    duration: 2.6
+    place: "BEDUGUL // HIGHLAND VISTA"
+    date: "20 OCT 2026"
+    caption: "Orange Cannas & Sacred Water Temple"
+
+  # Companion Video Moment: Live Lake Beratan Ripple & Mountain Breeze
+  - file: "D:/Bali/day1/vids/20261020_132150.mp4"
+    start: 2.0
+    end: 6.2
+    duration: 4.2
+    place: "BEDUGUL // LAKE BERATAN"
+    date: "20 OCT 2026"
+    caption: "Live Water Breeze • Lake Beratan Shoreline"
+    speed_ramp: "smooth_decel"
+    native_audio: true
+    native_volume: 1.0
+    transition: "dip_black"
+    transition_duration: 0.4
+
+  # =========================================================================
+  # ACT IV: BALINESE CULTURE & BANYUMALA TWIN WATERFALLS (66s - 89s)
+  # =========================================================================
+  - file: "slide_17.jpg"
+    duration: 2.6
+    place: "BEDUGUL // SACRED OFFERINGS"
+    date: "20 OCT 2026"
+    caption: "Mossy Ganesha & Canang Sari Floral Offering"
+    music: "bali_angklung_traditional.mp3"
+    music_speed: 1.05
+    music_mood: "bright"
+    music_crossfade: 1.8
+
+  - file: "slide_18.jpg"
+    duration: 2.6
+    place: "HIGHLAND TABLE // LOCAL CUISINE"
+    date: "20 OCT 2026"
+    caption: "Balinese Lunch • Ayam Goreng & Sambal"
+
+  - file: "slide_19.jpg"
+    duration: 2.6
+    place: "WANAGIRI // JUNGLE TRAIL"
+    date: "20 OCT 2026"
+    caption: "Wild Purple Orchids Clinging to Rain Canopy"
+
+  - file: "slide_20.jpg"
+    duration: 2.6
+    place: "WANAGIRI // JUNGLE OVERLOOK"
+    date: "20 OCT 2026"
+    caption: "Woven Teardrop Nest Above the Valley"
+
+  - file: "slide_21.jpg"
+    duration: 9.6
+    place: "WANAGIRI // BANYUMALA WATERFALLS"
+    date: "20 OCT 2026"
+    caption: "Twin Cascades Falling Over Emerald Cliffs"
+    voiceover: "Deep in the northern jungle, we reached the twin waterfalls cascading down a vertical wall of emerald moss."
+
+  - file: "slide_22.jpg"
+    duration: 2.6
+    place: "WANAGIRI // BANYUMALA POOL"
+    date: "20 OCT 2026"
+    caption: "Standing at the Base of the Roaring Falls"
+
+  - file: "slide_23.jpg"
+    duration: 2.8
+    place: "WANAGIRI // BOTANICAL DETAILS"
+    date: "20 OCT 2026"
+    caption: "Vibrant Heliconia Lobster Claw in Afternoon Sun"
+    transition: "fade"
+    transition_duration: 0.5
+
+  # =========================================================================
+  # ACT V: NIGHT PILGRIMAGE & TANAH LOT PAYOFF (89s - 108s)
+  # =========================================================================
+  - file: "slide_24.jpg"
+    duration: 3.0
+    place: "TABANAN // PURA LUHUR TANAH LOT"
+    date: "20 OCT 2026"
+    caption: "Illuminated Temple Gates Under Night Sky"
+    music: "sunset_lofi_guitar.mp3"
+    music_speed: 0.96
+    music_mood: "warm"
+    music_crossfade: 1.8
+    grade: "cinestill_night"
+
+  - file: "slide_25.jpg"
+    duration: 3.0
+    place: "TABANAN // PURA LUHUR TANAH LOT"
+    date: "20 OCT 2026"
+    caption: "Carved Stone Plaque • Pura Luhur Tanah Lot"
+    grade: "cinestill_night"
+
+  # Companion Video Moment: Live Night Drive & Illuminated Street Ambiance
+  - file: "D:/Bali/day1/vids/20261020_205818.mp4"
+    start: 14.0
+    end: 18.2
+    duration: 4.2
+    place: "KUTA // NIGHT STREETS"
+    date: "20 OCT 2026"
+    caption: "Live Night Drive • Discovery Plaza Lanterns"
+    music: "sunset_lofi_chill_melody.mp3"
+    music_speed: 1.04
+    music_mood: "driving"
+    music_crossfade: 1.5
+    grade: "cinestill_night"
+    speed_ramp: "fast_in"
+    native_audio: true
+    native_volume: 1.0
+
+  - file: "slide_26.jpg"
+    duration: 9.5
+    place: "KUTA // EVENING RESET"
+    date: "20 OCT 2026"
+    caption: "Steaming Indonesian Spiced Dinner"
+    grade: "warm_cinema"
+    voiceover: "Ending day one under warm amber lanterns, with the rhythm of Bali carrying into the tropical night."
+    transition: "fade"
+    transition_duration: 0.5

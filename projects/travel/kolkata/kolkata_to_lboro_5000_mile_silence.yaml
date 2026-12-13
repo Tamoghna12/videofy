@@ -1,0 +1,109 @@
+recipe_version: 2
+name: "The 5,000-Mile Silence: Migration & The Scholar's Suitcase"
+description: "A deeply personal 9:16 vertical travel essay documenting the 5,000-mile journey of an Indian PhD scholar from Kolkata across Dubai and London to Loughborough, reflecting on displacement, courage, and finding purpose in the quiet."
+preset: "cinematic_portrait_reel"
+concept: "migration_culture_shock_diaspora"
+aspect: "9:16"
+black_bars: true
+
+editorial:
+  audience:
+    primary: "International students preparing for or adjusting to a major move away from home"
+    awareness: "cold"
+  content_pillar: "migration_identity"
+  viewer_promise: "Name the emotional silence that follows relocation and show how it can become constructive."
+  hook:
+    primary: "I moved 5,000 miles; the hardest part came after landing."
+    alternatives:
+      - "Nobody warned me about the silence after moving abroad."
+      - "Two suitcases carried my life, but they could not carry home."
+  payoff: "The quiet of relocation can become space for rebuilding identity rather than proof of failure."
+  viewer_value:
+    type: "emotional_insight"
+    takeaway: "Early isolation after moving abroad is a normal transition, not a personal failure."
+  target_duration_seconds: 55
+
+footage_dir: "raw_footage/kolkata_to_lboro"
+output_file: "edit/instagram_9x16/kolkata_to_lboro_5000_mile_silence.mp4"
+qc_file: "C:/Users/tamog/.gemini/antigravity-ide/brain/1442ecfd-563d-4b41-bd91-ca81acff2c87/qc_sheet_kolkata_5000_mile_silence.png"
+
+# Color Grading & Film Tone
+grade: "moody_contrast"
+lut: "JD_DLOG_M_CONVERSION_0.CUBE"
+
+# Multi-Emotional Voice Cloned Archetype
+voice_sample: "earnest"
+voiceover_speed: 1.0
+
+# Audio Architecture
+music: "experience_einaudi.mp3"
+sfx: "train_rolling_ambience.mp3"
+music_rights:
+  asset: "experience_einaudi.mp3"
+  license_type: "royalty_free"
+  commercial_use: true
+  evidence: "assets/audio/AUDIO_LICENSES.md#background-music-catalog"
+max_duration: 75.0
+
+# Typography & Framing
+title: "THE 5,000-MILE SILENCE"
+subtitle: "KOLKATA TO LOUGHBOROUGH // THE SCHOLAR'S SUITCASE"
+outro_title: "THE JOURNEY BEGINS"
+outro_subtitle: "Kolkata ➔ Dubai ➔ London ➔ Loughborough 📍"
+handle: "@tamoghna.travels"
+
+# Visual Timeline & 1st-Person Spoken Narration (Audio-Driven Sync)
+shots:
+  - file: "DJI_20251022175421_0084_D.MP4"
+    start: 0.5
+    end: 7.5
+    caption: "CCU AIRPORT // TAGORE SCRIPT CANOPY"
+    voiceover: "Nobody prepares you for the silence... when your entire life, fits into two suitcases."
+
+  - file: "DJI_20251022190433_0085_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "DEPARTURE GATE // FINAL CALL"
+    voiceover: "Leaving Kolkata behind... means discovering who you are, when nobody from your past is in the room."
+
+  - file: "DJI_20251022201838_0090_D.MP4"
+    start: 0.5
+    end: 7.5
+    caption: "LONG-HAUL CABIN // 35,000 FEET"
+    voiceover: "Cruising at thirty-five thousand feet into the night... watching the world shrink behind you."
+
+  - file: "DJI_20251023020526_0094_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "DUBAI INTERNATIONAL // MIDNIGHT TRANSIT"
+    voiceover: "Midnight layover in Dubai... A whirlwind of marble and glass, where wanderers intersect."
+
+  - file: "DJI_20251023130416_0096_D.MP4"
+    start: 0.5
+    end: 7.5
+    caption: "LONDON GATWICK // TOUCHDOWN UK"
+    voiceover: "Touching down in England... Cold morning air, and the sudden weight of being on your own."
+
+  - file: "DJI_20251023131000_0102_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "AIRPORT APRON SHUTTLE // TOWARD RAIL"
+    voiceover: "Gliding past foreign aircraft on the shuttle... taking your first steps into the unknown."
+
+  - file: "DJI_20251023131852_0105_D.MP4"
+    start: 0.5
+    end: 7.5
+    caption: "THAMESLINK PLATFORM // NORTHBOUND RAILS"
+    voiceover: "Standing on the railway platform... breathing in the damp, quiet scent of autumn."
+
+  - file: "DJI_20251023142559_0106_D.MP4"
+    start: 1.0
+    end: 7.5
+    caption: "ST PANCRAS INTERNATIONAL // HEADING NORTH"
+    voiceover: "Boarding the train north to Loughborough... The anxiety, slowly giving way to quiet resolve."
+
+  - file: "DJI_20251023142559_0106_D.MP4"
+    start: 7.5
+    end: 14.5
+    caption: "THE NEW BEGINNING // 5,000 MILES"
+    voiceover: "Because you realize: solitude isn't an emptiness... It is where deep thinking is born."

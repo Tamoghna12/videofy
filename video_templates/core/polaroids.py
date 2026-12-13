@@ -4,12 +4,20 @@ Generates high-res styled photo cards with EXIF transposition,
 soft drop shadows, and animated motion graphics segments.
 """
 
+import os
 import subprocess
 from pathlib import Path
 from PIL import Image, ImageOps, ImageDraw, ImageFont, ImageFilter
 
-FONT_BOLD = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
-FONT_REG = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
+from .accel import get_encoder_args
+from .render_cache import preview_encoder_args
+
+if os.name == "nt":
+    FONT_BOLD = "C:/Windows/Fonts/arialbd.ttf"
+    FONT_REG = "C:/Windows/Fonts/arial.ttf"
+else:
+    FONT_BOLD = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+    FONT_REG = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
 
 
 def create_polaroid_card(photo_path, title, subtitle, angle, out_png, canvas_size=(1080, 1920)):
@@ -66,7 +74,16 @@ def create_polaroid_card(photo_path, title, subtitle, angle, out_png, canvas_siz
     return out_png
 
 
-def render_photo_motion_segment(card_png, original_photo, duration=2.4, out_video=None, canvas_res="1080x1920", fps=24):
+def render_photo_motion_segment(
+    card_png,
+    original_photo,
+    duration=2.4,
+    out_video=None,
+    canvas_res="1080x1920",
+    fps=24,
+    accel="auto",
+    preview=False,
+):
     """Render motion graphic: blurred photo background + Ken Burns card drift + 0.14s shutter flash."""
     w, h = [int(x) for x in canvas_res.split("x")]
     tmp_bg = out_video.parent / f"bg_{out_video.stem}.jpg"
@@ -80,17 +97,20 @@ def render_photo_motion_segment(card_png, original_photo, duration=2.4, out_vide
         f"[bg][fg]overlay=0:0[comp];"
         f"[comp]fade=t=in:st=0:d=0.14:color=white[v]"
     )
+    enc_args = preview_encoder_args() if preview else get_encoder_args(preference=accel, crf=19, is_segment=True)
     cmd = [
         "ffmpeg", "-y", "-v", "error",
         "-loop", "1", "-t", f"{duration}", "-i", str(tmp_bg),
         "-loop", "1", "-t", f"{duration}", "-i", str(card_png),
         "-filter_complex", expr,
         "-map", "[v]",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
-        "-pix_fmt", "yuv420p", "-r", str(fps),
+    ]
+    cmd.extend(enc_args)
+    cmd.extend([
+        "-r", str(fps),
         "-t", f"{duration}",
         str(out_video)
-    ]
+    ])
     subprocess.run(cmd, check=True)
     tmp_bg.unlink(missing_ok=True)
     return out_video
