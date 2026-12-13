@@ -7,12 +7,16 @@ import sys
 from pathlib import Path
 from unittest.mock import patch
 
+import pytest
 import yaml
-from fastapi.testclient import TestClient
 from PIL import Image
 
-from video_templates.config import load_config
-from video_templates.ui.server import create_app
+pytest.importorskip("fastapi")
+pytest.importorskip("httpx")
+from fastapi.testclient import TestClient  # noqa: E402
+
+from video_templates.config import load_config  # noqa: E402
+from video_templates.ui.server import create_app  # noqa: E402
 
 
 def _make_test_env(tmp_path: Path):
