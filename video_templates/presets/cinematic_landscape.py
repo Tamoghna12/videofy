@@ -257,7 +257,6 @@ def render(
     max_duration=60.0,
     video_clip_duration=5.5,
     accel="auto",
-    beat_sync=False,
     smart_crop=False,
     voiceover_text=None,
     voiceover_speed=0.92,
@@ -300,17 +299,6 @@ def render(
     vox_speed = voiceover_speed if voiceover_speed != 1.15 else 0.92
     vox_dir = tmp_dir / "voiceover"
     vox_data = None
-
-    # Resolve audio & optional beat transients for musical synchronization
-    music_file = resolve_audio(music_track) or resolve_audio("experience_einaudi.mp3")
-    waves_file = resolve_audio(sfx_track, is_sfx=True) or resolve_audio("ocean_waves_crashing.mp3", is_sfx=True)
-
-    detected_beats = []
-    if beat_sync and music_file:
-        print("🎵 Analyzing audio rhythm and downbeats for widescreen cinematic cuts...")
-        beat_info = detect_beats(music_file, duration=max_duration)
-        detected_beats = beat_info.get("beats", [])
-        print(f"   Detected {len(detected_beats)} beat transients (Estimated {beat_info.get('tempo_estimate_bpm')} BPM)")
 
     if shots:
         shots = expand_shots_with_scenes(
@@ -1054,24 +1042,10 @@ def render(
         if not vids:
             raise ValueError(f"No video files found in {footage_dir}")
 
-        planned_vids = []
-        raw_durations = []
-        temp_total = 0.0
         v_idx = 0
-        while temp_total < max_duration and v_idx < len(vids):
+        seg_counter = 0
+        while curr_total < max_duration and v_idx < len(vids):
             v_path = vids[v_idx]
-            dur = min(video_clip_duration, max_duration - temp_total)
-            planned_vids.append(v_path)
-            raw_durations.append(dur)
-            temp_total += dur
-            v_idx += 1
-
-        if beat_sync and detected_beats:
-            planned_durations, _ = snap_timeline_to_beats(raw_durations, detected_beats)
-        else:
-            planned_durations = raw_durations
-
-        for seg_counter, (v_path, dur) in enumerate(zip(planned_vids, planned_durations)):
             seg_out = tmp_dir / f"seg_{seg_counter:02d}.mp4"
             req_dur = min(video_clip_duration, max_duration - curr_total)
             win = select_best_window(v_path, target_duration=req_dur, cache_dir=cache_dir)
@@ -1135,8 +1109,8 @@ def render(
                 "source": {"path": str(v_path.resolve()), "start": round(st, 3), "end": round(et, 3)},
             })
             curr_total += dur
-            if max_duration and curr_total >= max_duration:
-                break
+            v_idx += 1
+            seg_counter += 1
 
     # Assemble timeline segments (using copy concat demuxer for cuts, xfade for transitions)
     raw_master = tmp_dir / "raw_master.mp4"
